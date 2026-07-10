@@ -95,6 +95,9 @@ ros2 launch summit_xl_foxy_sim summit_xl_house.launch.py gui:=false rviz:=false
 ```
 
 Verify: `ros2 topic hz /image_raw` ≈ 15 Hz, `ros2 topic echo /odom --once`.
+Foxy QoS gotcha: the camera publishes BEST-EFFORT; if `hz` shows nothing,
+retry with `ros2 topic hz /image_raw --qos-profile sensor_data` (the
+preflight tool already subscribes with the right QoS).
 
 ## 2. Clone this repo
 
