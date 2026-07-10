@@ -118,19 +118,29 @@ modes are coordinated with PC B (its Sec. 3).
 
 **Crossing (50)** — drive A→B through the boundary, 60 s records:
 
-| Mode | Runs | Setup |
+| Mode | Runs | Setup (who does what) |
 |------|------|-------|
 | clean | 30 | both edges healthy |
-| no_alt | 12 | edge-B relay server STOPPED for the whole run (no alternative edge) |
-| degraded | 8 | edge B impaired with `tc netem` (delay 250ms ± 50ms, loss 15%) |
+| no_alt | 12 | edge-B relay server STOPPED for the whole run (PC B: docker stop / start) |
+| degraded | 8 | SIM PC shapes its egress toward IP_B with `tc netem` (delay 250ms ± 50ms, loss 15%) |
 
 **Hovering (50)** — oscillate at the boundary, 40 s records, hover window
 `[10, 20]` s after the hover phase starts:
 
-| Mode | Runs | Setup |
+| Mode | Runs | Setup (who does what) |
 |------|------|-------|
 | clean | 40 | both edges healthy (boundary oscillation is the stressor) |
-| jitter | 10 | edge B with `tc netem` delay 120ms ± 80ms (adds QoE flicker) |
+| jitter | 10 | SIM PC shapes its egress toward IP_B with `tc netem` delay 120ms ± 80ms |
+
+**Fault-injection architecture (updated):** all `tc netem` shaping runs on
+the SIM PC (Linux) with per-destination-IP filters — it only affects
+traffic toward the chosen edge, works regardless of the edge machines' OS
+(the Surface/Windows middleware included), and delaying/dropping the uplink
+images observably delays/drops that edge's results.  `no_alt` remains a
+PC-B action (stopping the relay server container works fine on Windows).
+Recommended role assignment: **the Surface = edge B** (its only duty is
+docker stop/start), the stationary Linux box = edge A (must stay healthy).
+Exact commands: `AGENT_SIM_PC.md` Sec. 5c.
 
 Between runs: robot repositioned by the driver automatically; if Gazebo
 misbehaves, respawn (SUMMIT README) and repeat the run.  A run is INVALID if
@@ -193,6 +203,31 @@ Everything downstream (recorder, benchmark) is unchanged.  Note gotchas:
 `WAIT_UNTIL_AVAILABLE_TO` (not `WAIT_TIMEOUT`); `EXTENDED_MEASURING` is
 enabled by ANY value (leave unset to disable); compression fields must be
 identical on both relay sides.
+
+## Appendix B2 — Wi-Fi characterization walks (recommended, 30 min)
+
+The default netem numbers (250 ms / 15 %) are placeholders.  To ground them
+in reality: BEFORE the campaign, carry the (portable) Surface to 2-3
+weak-Wi-Fi spots of the house while the stack idles, and record 60 s of
+`/res_B` arrival with the recorder (or a sustained ping) at each spot.
+From those traces read the typical degraded delay/jitter/loss and put THOSE
+numbers into the fault commands.  One methodology sentence for the paper:
+"fault-injection parameters were calibrated from Wi-Fi degradation traces
+measured in a domestic environment."  The machines stay STATIONARY during
+all benchmark runs — physical movement is never a run-time variable.
+
+## Appendix C — position-coupled netem (optional, advanced)
+
+`ros2_bridge/dca_netem_coupler.py` couples REAL network impairment to the
+VIRTUAL robot position: it reads /odom, computes each edge's radial signal,
+and continuously adjusts per-destination netem (delay/jitter/loss grow as
+the robot leaves that edge's coverage).  With it, latency/loss in the
+recorded streams are both real AND position-dependent in every run — not
+only in fault runs.  If used: start it before the driver in EVERY run (all
+100, for comparability), calibrate its --max-* ceilings from Appendix B2,
+and note its use in the lab log.  Requires passwordless sudo for tc on the
+sim PC (one-time):
+`echo "$USER ALL=(root) NOPASSWD: $(command -v tc)" | sudo tee /etc/sudoers.d/dca-tc`
 
 ## Appendix B — per-message relay latency (advanced)
 

@@ -140,6 +140,38 @@ python3 ros2_bridge/dca_stream_recorder.py \
     --out experiments/streams_real/hovering_$(printf %03d $N)_<mode>.csv
 ```
 
+**5c. Fault injection (YOU run these — the tc shaping moved to this PC).**
+The middleware PC B may be a Windows Surface, where tc cannot shape the
+NIC; therefore all netem shaping runs HERE, on your egress, filtered by
+destination IP so only the chosen edge is affected.  One-time setup:
+
+```bash
+IFACE=$(ip route get IP_B | grep -oP 'dev \K\S+')
+echo "$USER ALL=(root) NOPASSWD: $(command -v tc)" | sudo tee /etc/sudoers.d/dca-tc
+```
+
+Apply BEFORE the run starts, clear right after it ends:
+
+```bash
+# degraded (crossing): only traffic toward IP_B is shaped
+sudo tc qdisc add dev $IFACE root handle 1: prio bands 4 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sudo tc qdisc add dev $IFACE parent 1:4 handle 40: netem delay 250ms 50ms loss 15%
+sudo tc filter add dev $IFACE parent 1: protocol ip prio 1 u32 match ip dst IP_B/32 flowid 1:4
+
+# jitter (hovering): same setup but:  netem delay 120ms 80ms
+
+# clear (ALWAYS after the run; verify with: sudo tc qdisc show dev $IFACE)
+sudo tc qdisc del dev $IFACE root
+```
+
+`no_alt` runs stay a PC-B duty (its agent stops/starts the relay server).
+NEVER leave a qdisc active between runs — a forgotten rule invalidates
+every subsequent clean run.  Log every apply/clear with run number.
+If the campaign uses the OPTIONAL position-coupled netem
+(`ros2_bridge/dca_netem_coupler.py`, protocol Appendix C), start it before
+the driver in EVERY run and skip the manual degraded/jitter commands above
+for those runs it replaces.
+
 Campaign plan (order them however is practical, but LOG the order):
 - crossing: 30 clean, 12 no_alt, 8 degraded
 - hovering: 40 clean, 10 jitter
