@@ -1,0 +1,6 @@
+mechanism,PHR,MOS,FCR,n_crossing,n_hovering,tag
+Global utility,0.740,5.42,1.000,50,50,synthetic
+QoS hysteresis,0.740,5.08,1.000,50,50,synthetic
+DCA-NS,1.000,0.00,0.000,50,50,synthetic
+DCA-RR,0.940,1.46,0.000,50,50,synthetic
+Runtime assurance,0.000,0.12,NA,50,50,synthetic

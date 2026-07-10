@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+experiments/streams_synthetic/
+experiments/results/*/logs/

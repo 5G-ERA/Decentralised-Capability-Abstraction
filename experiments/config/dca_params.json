@@ -1,0 +1,16 @@
+{
+  "_comment": "Calibration of the DCA runtime contract (paper Sec. V). Strict boundaries / envelopes come from prior knowledge + nominal trials + boundary stress trials; re-calibrate for the real recording campaign before running the benchmark on real streams (see protocol/TESTING_PROTOCOL.md, Phase 2).",
+  "hysteresis": 0.15,
+  "dca": {
+    "C_edge_A": {
+      "attention": [0.35, 0.25, 0.15, 0.15, 0.10],
+      "eps_base": 0.08,
+      "lambda_g": 0.35
+    },
+    "C_edge_B": {
+      "attention": [0.35, 0.25, 0.15, 0.15, 0.10],
+      "eps_base": 0.08,
+      "lambda_g": 0.35
+    }
+  }
+}

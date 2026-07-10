@@ -1,0 +1,69 @@
+% Algorithm 1 — Principle 2 (Necessary Stability): regret-corrected strict
+% certification.  Drop-in float for the DCA paper (uses the algorithm +
+% algpseudocode packages already loaded in the manuscript preamble).
+% Suggested placement: Section V, after Sec. V-D (strict arbitration).
+\begin{algorithm}[!t]
+\caption{Necessary Stability: regret-corrected strict certification
+(Principle~2, grounding of Secs.~V-B--V-D)}
+\label{alg:necessary_stability}
+\begin{algorithmic}[1]
+\Require shared experience $e_t$; QoE evidence $Q_t$; candidates
+$\Omega_t$; per-capability calibration
+$\langle\alpha_i,\theta_{\tau,i},\theta_{\gamma,i},\theta_{u,i},
+\theta_{\epsilon,i},\epsilon_i^{\mathrm{base}},\zeta_i^{G,\max}\rangle$;
+score bound $L_G$; single-candidate limits
+$\theta_S,\theta_{\epsilon,i^\star}$; governance history $\mathcal{G}_{t-W:t}$
+\Ensure strict decision $d_t$ with $\kappa_t$, or \textsc{Unavailable}
+\For{$i \in \Omega_t$} \Comment{local evaluators $L_i$, in parallel}
+  \State $\Delta_{i,t} \gets [d_{ip}(m_{pt},Q_i)]_{p=1}^{k}$;
+         \quad $\tau^0_{i,t} \gets \alpha_i^\top \Delta_{i,t}$
+  \State $\mathrm{Regret}_{i,t}^{(W)} \gets$ window features of
+         $\mathcal{G}_{t-W:t}$ \Comment{switch-over, margin collapse, fallback}
+  \State $\zeta^G_{i,t} \gets
+         \min\{\zeta_i^{G,\max},\,
+         \beta\,\zeta^G_{i,t-1} + g\,\mathrm{Regret}_{i,t}^{(W)}\}$
+         \Comment{bounded, smoothing, monotone}
+  \State $\tilde{\tau}_{i,t} \gets
+         \operatorname{clip}(\tau^0_{i,t}+\zeta^G_{i,t},\,0,\,\tau_i^{\max})$;
+         \quad $\epsilon_{i,t} \gets
+         \epsilon_i^{\mathrm{base}} + \lambda_G\,\zeta^G_{i,t}$
+  \State $\rho^Q_{i,t} \gets \min\!\left\{
+         \frac{\theta_{\tau,i}}{\tilde{\tau}_{i,t}},
+         \frac{\gamma_{i,t}}{\theta_{\gamma,i}},
+         \frac{\theta_{u,i}}{u_{i,t}},
+         \frac{\theta_{\epsilon,i}}{\epsilon_{i,t}}\right\}$
+         \Comment{local QoE reserve}
+  \State $b_{i,t} \gets
+         \mathbf{1}\{\rho^Q_{i,t}\geq 1 \wedge G_i(e_t)=1\}$;
+         \quad $S_{i,t} \gets w_\gamma\gamma_{i,t} - w_\tau\tilde{\tau}_{i,t}
+         - w_u u_{i,t} - w_\epsilon \epsilon_{i,t} - w_\ell \ell_{i,t}$
+\EndFor
+\State $\Omega_t^{\mathrm{strict}} \gets \{i:\,b_{i,t}=1\}$
+\If{$|\Omega_t^{\mathrm{strict}}| \geq 2$}
+  \State $i^\star \gets \arg\max_{i\in\Omega_t^{\mathrm{strict}}} S_{i,t}$;
+         \quad $J_t \gets \Omega_t^{\mathrm{strict}}\setminus\{i^\star\}$
+  \State $\mu_t \gets S_{i^\star,t} - \max_{j\in J_t} S_{j,t}$;
+         \quad $R_t^{\mathrm{DCA}} \gets
+         \mu_t \,/\, \big(L_G \max_{j\in J_t}
+         (\epsilon_{i^\star,t}+\epsilon_{j,t})\big)$
+  \If{$R_t^{\mathrm{DCA}} > 1$} \Comment{margin dominates exposed uncertainty}
+    \State \Return $d_t \gets \mathrm{keep}/\mathrm{switch}(i^\star)$,\;
+           $\eta_t \gets \mathrm{CM}$,\; $q_t \gets \mathrm{strict}$
+  \Else
+    \State record $\eta_t \gets \mathrm{MC}$
+           \Comment{margin collapse $\Rightarrow$ Alg.~\ref{alg:relaxed_stability}}
+  \EndIf
+\ElsIf{$|\Omega_t^{\mathrm{strict}}| = 1$}
+  \If{$S_{i^\star,t}\geq\theta_S \wedge
+       \epsilon_{i^\star,t}\leq\theta_{\epsilon,i^\star}$}
+    \State \Return $d_t \gets \mathrm{keep}/\mathrm{switch}(i^\star)$,\;
+           $\eta_t \gets \mathrm{CS}$,\; $q_t \gets \mathrm{strict}$
+  \Else
+    \State record $\eta_t \gets \mathrm{SU}$
+           \Comment{single uncertified $\Rightarrow$ Alg.~\ref{alg:relaxed_stability}}
+  \EndIf
+\EndIf
+\State \Return \textsc{Unavailable}
+       \Comment{strict certification not claimable at $t$}
+\end{algorithmic}
+\end{algorithm}

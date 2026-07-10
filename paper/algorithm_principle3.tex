@@ -1,0 +1,70 @@
+% Algorithm 2 — Principle 3 (Observable Relaxed Stability): risk-bounded
+% relaxed operation + GovernanceResponse.  Drop-in float for the DCA paper.
+% Suggested placement: Section V, after Sec. V-E/V-F.
+\begin{algorithm}[!t]
+\caption{Observable Relaxed Stability and GovernanceResponse
+(Principle~3, grounding of Secs.~V-E--V-F); invoked when
+Alg.~\ref{alg:necessary_stability} returns \textsc{Unavailable}}
+\label{alg:relaxed_stability}
+\begin{algorithmic}[1]
+\Require claims $Z_t$; active capability $i_{t-1}$; relaxed envelopes
+$\bar{\chi}^R_i$ with sustained-exceedance time $T_{\mathrm{RSV}}$;
+semantic-map zone prior $\pi_{\mathrm{zone}}(x_t)$; regime state
+$q_{t-1}$; strict set $\Omega_t^{\mathrm{strict}}$ and collapse code from
+Alg.~\ref{alg:necessary_stability}; stability band $\delta_{\mathrm{RS}}$;
+observable strain window $W$
+\Ensure decision $d_t$ with $\langle\eta_t,q_t\rangle$
+\For{$i \in \Omega_t$}
+  \State $\mathrm{Risk}_{i,t}^{(W)} \gets
+         w_v\,\mathrm{vol}^{(W)}_{i,t}
+         + w_f\,m_{\mathrm{fresh},t}
+         + w_a\,m_{\mathrm{act},t}
+         + w_z\,\pi_{\mathrm{zone}}(x_t)$
+         \Comment{observable strain; prior knowledge covers the unexpected}
+  \State $\chi^R_{i,t} \gets
+         [\tilde{\tau}_{i,t},\,u_{i,t},\,
+          |\dot{\tilde{\tau}}_{i,t}|,\,|\dot{u}_{i,t}|,\,
+          \mathrm{Risk}_{i,t}^{(W)}]^\top$
+  \State $b^{\mathrm{rel}}_{i,t} \gets
+         \mathbf{1}\{G_i(e_t)=1 \,\wedge\,
+         \neg\,\mathrm{sustained}_{T_{\mathrm{RSV}}}
+         (\chi^R_{i,t} \npreceq \bar{\chi}^R_i)\}$
+         \Comment{transient excursions tolerated; $G_i$ fails immediately}
+\EndFor
+\If{$q_{t-1} = \mathrm{GR} \wedge \Omega_t^{\mathrm{strict}} = \emptyset$}
+  \State $b^{\mathrm{rel}}_{i,t} \gets 0 \;\; \forall i$
+  \Comment{GR exits on recovered local strict admissibility, not on
+           marginal relaxed admissibility}
+\EndIf
+\State $\Omega_t^{\mathrm{rel}} \gets \{i:\,b^{\mathrm{rel}}_{i,t}=1\}$
+\If{$\Omega_t^{\mathrm{rel}} \neq \emptyset$}
+  \Comment{margin-certified scoring suspended: defensive posture}
+  \State $i^\star \gets \arg\min_{i\in\Omega_t^{\mathrm{rel}}}
+         \tilde{\tau}_{i,t}$
+  \If{$i_{t-1} \in \Omega_t^{\mathrm{rel}} \wedge
+       \tilde{\tau}_{i_{t-1},t} - \tilde{\tau}_{i^\star,t} <
+       \delta_{\mathrm{RS}}$}
+    \State $i^\star \gets i_{t-1}$
+    \Comment{handoff requires tension dominance by the calibrated
+             stability band $\delta_{\mathrm{RS}}$; $\delta_{\mathrm{RS}}
+             \!=\! 0$ recovers the unbanded argmin}
+  \EndIf
+  \State \Return $d_t \gets \mathrm{keep}/\mathrm{switch}(i^\star)$,\;
+         $\eta_t \gets \mathrm{RS}$,\; $q_t \gets \mathrm{RS}$
+\EndIf
+\State $\eta_t \gets
+       \begin{cases}
+         \mathrm{MC}/\mathrm{SU} & \text{strict arbitration collapsed
+                                    (carried from Alg.~\ref{alg:necessary_stability})}\\
+         \mathrm{RSV} & \exists i:\,G_i(e_t)=1 \wedge
+                        \chi^R_{i,t}\npreceq\bar{\chi}^R_i\\
+         \mathrm{NA}  & \text{otherwise}
+       \end{cases}$
+\State $q_t \gets \mathrm{GR}$;\quad select
+       $d_t \in \mathcal{D}_{\mathrm{govresp}} =
+       \{\mathrm{fallback},\mathrm{help},\mathrm{insufficient},
+         \mathrm{defer},\mathrm{evidence},\mathrm{refine}\}$
+\State \Return $d_t$ \Comment{e.g.\ fallback to $C_{\mathrm{local}}$;
+       hard limits remain with downstream runtime assurance}
+\end{algorithmic}
+\end{algorithm}

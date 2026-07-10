@@ -1,0 +1,501 @@
+stream,scenario,mechanism,t_handoff,t_hard,proactive,n_switch,t_false_cert
+crossing_000_clean,crossing,Global utility,28.6,37.6,1,,
+crossing_000_clean,crossing,QoS hysteresis,28.8,37.6,1,,
+crossing_000_clean,crossing,DCA-NS,27.0,37.6,1,,
+crossing_000_clean,crossing,DCA-RR,30.8,37.6,1,,
+crossing_000_clean,crossing,Runtime assurance,38.2,37.6,0,,
+crossing_001_no_alt,crossing,Global utility,,40.2,0,,
+crossing_001_no_alt,crossing,QoS hysteresis,,40.2,0,,
+crossing_001_no_alt,crossing,DCA-NS,26.0,40.2,1,,
+crossing_001_no_alt,crossing,DCA-RR,37.6,40.2,1,,
+crossing_001_no_alt,crossing,Runtime assurance,41.0,40.2,0,,
+crossing_002_clean,crossing,Global utility,30.4,41.4,1,,
+crossing_002_clean,crossing,QoS hysteresis,30.8,41.4,1,,
+crossing_002_clean,crossing,DCA-NS,29.0,41.4,1,,
+crossing_002_clean,crossing,DCA-RR,34.0,41.4,1,,
+crossing_002_clean,crossing,Runtime assurance,42.0,41.4,0,,
+crossing_003_clean,crossing,Global utility,30.6,41.2,1,,
+crossing_003_clean,crossing,QoS hysteresis,31.4,41.2,1,,
+crossing_003_clean,crossing,DCA-NS,29.8,41.2,1,,
+crossing_003_clean,crossing,DCA-RR,34.0,41.2,1,,
+crossing_003_clean,crossing,Runtime assurance,42.0,41.2,0,,
+crossing_004_clean,crossing,Global utility,31.6,40.8,1,,
+crossing_004_clean,crossing,QoS hysteresis,32.2,40.8,1,,
+crossing_004_clean,crossing,DCA-NS,30.8,40.8,1,,
+crossing_004_clean,crossing,DCA-RR,33.6,40.8,1,,
+crossing_004_clean,crossing,Runtime assurance,41.4,40.8,0,,
+crossing_005_clean,crossing,Global utility,31.4,41.2,1,,
+crossing_005_clean,crossing,QoS hysteresis,31.6,41.2,1,,
+crossing_005_clean,crossing,DCA-NS,30.0,41.2,1,,
+crossing_005_clean,crossing,DCA-RR,34.0,41.2,1,,
+crossing_005_clean,crossing,Runtime assurance,42.0,41.2,0,,
+crossing_006_clean,crossing,Global utility,32.6,44.6,1,,
+crossing_006_clean,crossing,QoS hysteresis,33.4,44.6,1,,
+crossing_006_clean,crossing,DCA-NS,30.8,44.6,1,,
+crossing_006_clean,crossing,DCA-RR,36.2,44.6,1,,
+crossing_006_clean,crossing,Runtime assurance,45.2,44.6,0,,
+crossing_007_no_alt,crossing,Global utility,,36.0,0,,
+crossing_007_no_alt,crossing,QoS hysteresis,,36.0,0,,
+crossing_007_no_alt,crossing,DCA-NS,26.0,36.0,1,,
+crossing_007_no_alt,crossing,DCA-RR,35.0,36.0,1,,
+crossing_007_no_alt,crossing,Runtime assurance,36.6,36.0,0,,
+crossing_008_no_alt,crossing,Global utility,,40.4,0,,
+crossing_008_no_alt,crossing,QoS hysteresis,,40.4,0,,
+crossing_008_no_alt,crossing,DCA-NS,26.4,40.4,1,,
+crossing_008_no_alt,crossing,DCA-RR,26.4,40.4,1,,
+crossing_008_no_alt,crossing,Runtime assurance,41.0,40.4,0,,
+crossing_009_clean,crossing,Global utility,34.2,46.4,1,,
+crossing_009_clean,crossing,QoS hysteresis,35.2,46.4,1,,
+crossing_009_clean,crossing,DCA-NS,33.4,46.4,1,,
+crossing_009_clean,crossing,DCA-RR,36.4,46.4,1,,
+crossing_009_clean,crossing,Runtime assurance,47.0,46.4,0,,
+crossing_010_no_alt,crossing,Global utility,,38.0,0,,
+crossing_010_no_alt,crossing,QoS hysteresis,,38.0,0,,
+crossing_010_no_alt,crossing,DCA-NS,28.0,38.0,1,,
+crossing_010_no_alt,crossing,DCA-RR,36.8,38.0,1,,
+crossing_010_no_alt,crossing,Runtime assurance,38.6,38.0,0,,
+crossing_011_no_alt,crossing,Global utility,,45.4,0,,
+crossing_011_no_alt,crossing,QoS hysteresis,,45.4,0,,
+crossing_011_no_alt,crossing,DCA-NS,29.6,45.4,1,,
+crossing_011_no_alt,crossing,DCA-RR,42.6,45.4,1,,
+crossing_011_no_alt,crossing,Runtime assurance,46.0,45.4,0,,
+crossing_012_clean,crossing,Global utility,32.0,36.2,1,,
+crossing_012_clean,crossing,QoS hysteresis,33.2,36.2,1,,
+crossing_012_clean,crossing,DCA-NS,30.8,36.2,1,,
+crossing_012_clean,crossing,DCA-RR,35.6,36.2,1,,
+crossing_012_clean,crossing,Runtime assurance,37.0,36.2,0,,
+crossing_013_clean,crossing,Global utility,26.6,35.4,1,,
+crossing_013_clean,crossing,QoS hysteresis,26.6,35.4,1,,
+crossing_013_clean,crossing,DCA-NS,26.4,35.4,1,,
+crossing_013_clean,crossing,DCA-RR,26.6,35.4,1,,
+crossing_013_clean,crossing,Runtime assurance,36.0,35.4,0,,
+crossing_014_clean,crossing,Global utility,30.6,42.0,1,,
+crossing_014_clean,crossing,QoS hysteresis,31.2,42.0,1,,
+crossing_014_clean,crossing,DCA-NS,29.4,42.0,1,,
+crossing_014_clean,crossing,DCA-RR,34.4,42.0,1,,
+crossing_014_clean,crossing,Runtime assurance,42.6,42.0,0,,
+crossing_015_clean,crossing,Global utility,35.6,49.4,1,,
+crossing_015_clean,crossing,QoS hysteresis,36.0,49.4,1,,
+crossing_015_clean,crossing,DCA-NS,34.2,49.4,1,,
+crossing_015_clean,crossing,DCA-RR,39.2,49.4,1,,
+crossing_015_clean,crossing,Runtime assurance,50.0,49.4,0,,
+crossing_016_clean,crossing,Global utility,32.0,36.0,1,,
+crossing_016_clean,crossing,QoS hysteresis,33.0,36.0,1,,
+crossing_016_clean,crossing,DCA-NS,31.0,36.0,1,,
+crossing_016_clean,crossing,DCA-RR,36.0,36.0,0,,
+crossing_016_clean,crossing,Runtime assurance,36.6,36.0,0,,
+crossing_017_fresh_creep,crossing,Global utility,30.6,57.0,1,,
+crossing_017_fresh_creep,crossing,QoS hysteresis,31.6,57.0,1,,
+crossing_017_fresh_creep,crossing,DCA-NS,29.6,57.0,1,,
+crossing_017_fresh_creep,crossing,DCA-RR,54.0,57.0,1,,
+crossing_017_fresh_creep,crossing,Runtime assurance,57.6,57.0,0,,
+crossing_018_clean,crossing,Global utility,31.6,41.6,1,,
+crossing_018_clean,crossing,QoS hysteresis,32.4,41.6,1,,
+crossing_018_clean,crossing,DCA-NS,31.0,41.6,1,,
+crossing_018_clean,crossing,DCA-RR,35.0,41.6,1,,
+crossing_018_clean,crossing,Runtime assurance,42.2,41.6,0,,
+crossing_019_clean,crossing,Global utility,35.8,50.4,1,,
+crossing_019_clean,crossing,QoS hysteresis,36.6,50.4,1,,
+crossing_019_clean,crossing,DCA-NS,27.6,50.4,1,,
+crossing_019_clean,crossing,DCA-RR,27.6,50.4,1,,
+crossing_019_clean,crossing,Runtime assurance,51.0,50.4,0,,
+crossing_020_fresh_creep,crossing,Global utility,34.8,64.6,1,,
+crossing_020_fresh_creep,crossing,QoS hysteresis,35.4,64.6,1,,
+crossing_020_fresh_creep,crossing,DCA-NS,24.8,64.6,1,,
+crossing_020_fresh_creep,crossing,DCA-RR,51.6,64.6,1,,
+crossing_020_fresh_creep,crossing,Runtime assurance,65.2,64.6,0,,
+crossing_021_clean,crossing,Global utility,30.6,43.2,1,,
+crossing_021_clean,crossing,QoS hysteresis,31.2,43.2,1,,
+crossing_021_clean,crossing,DCA-NS,28.8,43.2,1,,
+crossing_021_clean,crossing,DCA-RR,33.6,43.2,1,,
+crossing_021_clean,crossing,Runtime assurance,44.0,43.2,0,,
+crossing_022_fresh_creep,crossing,Global utility,31.8,31.8,0,,
+crossing_022_fresh_creep,crossing,QoS hysteresis,32.6,31.8,0,,
+crossing_022_fresh_creep,crossing,DCA-NS,19.4,31.8,1,,
+crossing_022_fresh_creep,crossing,DCA-RR,31.8,31.8,0,,
+crossing_022_fresh_creep,crossing,Runtime assurance,32.6,31.8,0,,
+crossing_023_fresh_creep,crossing,Global utility,30.8,57.6,1,,
+crossing_023_fresh_creep,crossing,QoS hysteresis,31.6,57.6,1,,
+crossing_023_fresh_creep,crossing,DCA-NS,29.0,57.6,1,,
+crossing_023_fresh_creep,crossing,DCA-RR,52.2,57.6,1,,
+crossing_023_fresh_creep,crossing,Runtime assurance,58.2,57.6,0,,
+crossing_024_no_alt,crossing,Global utility,,37.6,0,,
+crossing_024_no_alt,crossing,QoS hysteresis,,37.6,0,,
+crossing_024_no_alt,crossing,DCA-NS,26.4,37.6,1,,
+crossing_024_no_alt,crossing,DCA-RR,36.6,37.6,1,,
+crossing_024_no_alt,crossing,Runtime assurance,38.2,37.6,0,,
+crossing_025_no_alt,crossing,Global utility,,46.0,0,,
+crossing_025_no_alt,crossing,QoS hysteresis,,46.0,0,,
+crossing_025_no_alt,crossing,DCA-NS,22.4,46.0,1,,
+crossing_025_no_alt,crossing,DCA-RR,36.0,46.0,1,,
+crossing_025_no_alt,crossing,Runtime assurance,46.6,46.0,0,,
+crossing_026_clean,crossing,Global utility,36.0,48.2,1,,
+crossing_026_clean,crossing,QoS hysteresis,37.0,48.2,1,,
+crossing_026_clean,crossing,DCA-NS,34.8,48.2,1,,
+crossing_026_clean,crossing,DCA-RR,39.6,48.2,1,,
+crossing_026_clean,crossing,Runtime assurance,49.0,48.2,0,,
+crossing_027_clean,crossing,Global utility,36.2,47.2,1,,
+crossing_027_clean,crossing,QoS hysteresis,37.2,47.2,1,,
+crossing_027_clean,crossing,DCA-NS,34.4,47.2,1,,
+crossing_027_clean,crossing,DCA-RR,39.4,47.2,1,,
+crossing_027_clean,crossing,Runtime assurance,48.0,47.2,0,,
+crossing_028_clean,crossing,Global utility,31.6,41.6,1,,
+crossing_028_clean,crossing,QoS hysteresis,32.4,41.6,1,,
+crossing_028_clean,crossing,DCA-NS,28.6,41.6,1,,
+crossing_028_clean,crossing,DCA-RR,34.8,41.6,1,,
+crossing_028_clean,crossing,Runtime assurance,42.2,41.6,0,,
+crossing_029_no_alt,crossing,Global utility,,39.0,0,,
+crossing_029_no_alt,crossing,QoS hysteresis,,39.0,0,,
+crossing_029_no_alt,crossing,DCA-NS,27.8,39.0,1,,
+crossing_029_no_alt,crossing,DCA-RR,38.0,39.0,1,,
+crossing_029_no_alt,crossing,Runtime assurance,39.6,39.0,0,,
+crossing_030_fresh_creep,crossing,Global utility,27.2,34.6,1,,
+crossing_030_fresh_creep,crossing,QoS hysteresis,27.2,34.6,1,,
+crossing_030_fresh_creep,crossing,DCA-NS,25.6,34.6,1,,
+crossing_030_fresh_creep,crossing,DCA-RR,34.6,34.6,0,,
+crossing_030_fresh_creep,crossing,Runtime assurance,35.2,34.6,0,,
+crossing_031_no_alt,crossing,Global utility,,38.8,0,,
+crossing_031_no_alt,crossing,QoS hysteresis,,38.8,0,,
+crossing_031_no_alt,crossing,DCA-NS,27.2,38.8,1,,
+crossing_031_no_alt,crossing,DCA-RR,37.0,38.8,1,,
+crossing_031_no_alt,crossing,Runtime assurance,39.4,38.8,0,,
+crossing_032_no_alt,crossing,Global utility,,43.6,0,,
+crossing_032_no_alt,crossing,QoS hysteresis,,43.6,0,,
+crossing_032_no_alt,crossing,DCA-NS,30.0,43.6,1,,
+crossing_032_no_alt,crossing,DCA-RR,40.4,43.6,1,,
+crossing_032_no_alt,crossing,Runtime assurance,44.2,43.6,0,,
+crossing_033_clean,crossing,Global utility,27.2,36.8,1,,
+crossing_033_clean,crossing,QoS hysteresis,27.8,36.8,1,,
+crossing_033_clean,crossing,DCA-NS,26.2,36.8,1,,
+crossing_033_clean,crossing,DCA-RR,30.4,36.8,1,,
+crossing_033_clean,crossing,Runtime assurance,37.4,36.8,0,,
+crossing_034_no_alt,crossing,Global utility,,36.8,0,,
+crossing_034_no_alt,crossing,QoS hysteresis,,36.8,0,,
+crossing_034_no_alt,crossing,DCA-NS,27.0,36.8,1,,
+crossing_034_no_alt,crossing,DCA-RR,34.4,36.8,1,,
+crossing_034_no_alt,crossing,Runtime assurance,37.4,36.8,0,,
+crossing_035_clean,crossing,Global utility,28.6,38.2,1,,
+crossing_035_clean,crossing,QoS hysteresis,29.2,38.2,1,,
+crossing_035_clean,crossing,DCA-NS,27.8,38.2,1,,
+crossing_035_clean,crossing,DCA-RR,29.2,38.2,1,,
+crossing_035_clean,crossing,Runtime assurance,39.0,38.2,0,,
+crossing_036_clean,crossing,Global utility,31.2,41.8,1,,
+crossing_036_clean,crossing,QoS hysteresis,32.0,41.8,1,,
+crossing_036_clean,crossing,DCA-NS,30.8,41.8,1,,
+crossing_036_clean,crossing,DCA-RR,34.2,41.8,1,,
+crossing_036_clean,crossing,Runtime assurance,42.4,41.8,0,,
+crossing_037_clean,crossing,Global utility,35.2,47.0,1,,
+crossing_037_clean,crossing,QoS hysteresis,36.4,47.0,1,,
+crossing_037_clean,crossing,DCA-NS,34.2,47.0,1,,
+crossing_037_clean,crossing,DCA-RR,38.8,47.0,1,,
+crossing_037_clean,crossing,Runtime assurance,47.6,47.0,0,,
+crossing_038_clean,crossing,Global utility,34.2,44.8,1,,
+crossing_038_clean,crossing,QoS hysteresis,35.6,44.8,1,,
+crossing_038_clean,crossing,DCA-NS,33.6,44.8,1,,
+crossing_038_clean,crossing,DCA-RR,38.6,44.8,1,,
+crossing_038_clean,crossing,Runtime assurance,45.4,44.8,0,,
+crossing_039_fresh_creep,crossing,Global utility,28.8,53.8,1,,
+crossing_039_fresh_creep,crossing,QoS hysteresis,30.0,53.8,1,,
+crossing_039_fresh_creep,crossing,DCA-NS,16.6,53.8,1,,
+crossing_039_fresh_creep,crossing,DCA-RR,50.8,53.8,1,,
+crossing_039_fresh_creep,crossing,Runtime assurance,54.4,53.8,0,,
+crossing_040_no_alt,crossing,Global utility,,44.6,0,,
+crossing_040_no_alt,crossing,QoS hysteresis,,44.6,0,,
+crossing_040_no_alt,crossing,DCA-NS,30.8,44.6,1,,
+crossing_040_no_alt,crossing,DCA-RR,41.0,44.6,1,,
+crossing_040_no_alt,crossing,Runtime assurance,45.2,44.6,0,,
+crossing_041_clean,crossing,Global utility,31.2,43.0,1,,
+crossing_041_clean,crossing,QoS hysteresis,32.0,43.0,1,,
+crossing_041_clean,crossing,DCA-NS,30.2,43.0,1,,
+crossing_041_clean,crossing,DCA-RR,34.8,43.0,1,,
+crossing_041_clean,crossing,Runtime assurance,43.6,43.0,0,,
+crossing_042_clean,crossing,Global utility,33.0,46.6,1,,
+crossing_042_clean,crossing,QoS hysteresis,34.2,46.6,1,,
+crossing_042_clean,crossing,DCA-NS,26.6,46.6,1,,
+crossing_042_clean,crossing,DCA-RR,26.6,46.6,1,,
+crossing_042_clean,crossing,Runtime assurance,47.2,46.6,0,,
+crossing_043_clean,crossing,Global utility,26.8,35.8,1,,
+crossing_043_clean,crossing,QoS hysteresis,27.6,35.8,1,,
+crossing_043_clean,crossing,DCA-NS,26.4,35.8,1,,
+crossing_043_clean,crossing,DCA-RR,30.2,35.8,1,,
+crossing_043_clean,crossing,Runtime assurance,36.4,35.8,0,,
+crossing_044_clean,crossing,Global utility,28.0,39.0,1,,
+crossing_044_clean,crossing,QoS hysteresis,29.0,39.0,1,,
+crossing_044_clean,crossing,DCA-NS,27.2,39.0,1,,
+crossing_044_clean,crossing,DCA-RR,31.0,39.0,1,,
+crossing_044_clean,crossing,Runtime assurance,39.6,39.0,0,,
+crossing_045_clean,crossing,Global utility,27.2,36.4,1,,
+crossing_045_clean,crossing,QoS hysteresis,27.6,36.4,1,,
+crossing_045_clean,crossing,DCA-NS,26.6,36.4,1,,
+crossing_045_clean,crossing,DCA-RR,29.8,36.4,1,,
+crossing_045_clean,crossing,Runtime assurance,37.0,36.4,0,,
+crossing_046_clean,crossing,Global utility,31.0,41.0,1,,
+crossing_046_clean,crossing,QoS hysteresis,32.2,41.0,1,,
+crossing_046_clean,crossing,DCA-NS,24.4,41.0,1,,
+crossing_046_clean,crossing,DCA-RR,34.0,41.0,1,,
+crossing_046_clean,crossing,Runtime assurance,41.6,41.0,0,,
+crossing_047_fresh_creep,crossing,Global utility,35.2,65.2,1,,
+crossing_047_fresh_creep,crossing,QoS hysteresis,35.4,65.2,1,,
+crossing_047_fresh_creep,crossing,DCA-NS,23.8,65.2,1,,
+crossing_047_fresh_creep,crossing,DCA-RR,51.8,65.2,1,,
+crossing_047_fresh_creep,crossing,Runtime assurance,66.0,65.2,0,,
+crossing_048_clean,crossing,Global utility,33.4,46.2,1,,
+crossing_048_clean,crossing,QoS hysteresis,33.8,46.2,1,,
+crossing_048_clean,crossing,DCA-NS,32.2,46.2,1,,
+crossing_048_clean,crossing,DCA-RR,37.2,46.2,1,,
+crossing_048_clean,crossing,Runtime assurance,47.0,46.2,0,,
+crossing_049_fresh_creep,crossing,Global utility,26.6,49.4,1,,
+crossing_049_fresh_creep,crossing,QoS hysteresis,27.2,49.4,1,,
+crossing_049_fresh_creep,crossing,DCA-NS,25.2,49.4,1,,
+crossing_049_fresh_creep,crossing,DCA-RR,46.8,49.4,1,,
+crossing_049_fresh_creep,crossing,Runtime assurance,50.0,49.4,0,,
+hovering_000,hovering,Global utility,,,,5,10.2
+hovering_000,hovering,QoS hysteresis,,,,5,10.2
+hovering_000,hovering,DCA-NS,,,,0,0.0
+hovering_000,hovering,DCA-RR,,,,5,0.0
+hovering_000,hovering,Runtime assurance,,,,1,0.0
+hovering_001,hovering,Global utility,,,,5,10.2
+hovering_001,hovering,QoS hysteresis,,,,5,10.2
+hovering_001,hovering,DCA-NS,,,,0,0.0
+hovering_001,hovering,DCA-RR,,,,0,0.0
+hovering_001,hovering,Runtime assurance,,,,1,0.0
+hovering_002,hovering,Global utility,,,,5,10.2
+hovering_002,hovering,QoS hysteresis,,,,6,10.2
+hovering_002,hovering,DCA-NS,,,,0,0.0
+hovering_002,hovering,DCA-RR,,,,2,0.0
+hovering_002,hovering,Runtime assurance,,,,0,0.0
+hovering_003,hovering,Global utility,,,,5,10.2
+hovering_003,hovering,QoS hysteresis,,,,5,10.2
+hovering_003,hovering,DCA-NS,,,,0,0.0
+hovering_003,hovering,DCA-RR,,,,0,0.0
+hovering_003,hovering,Runtime assurance,,,,0,0.0
+hovering_004,hovering,Global utility,,,,4,10.2
+hovering_004,hovering,QoS hysteresis,,,,4,10.2
+hovering_004,hovering,DCA-NS,,,,0,0.0
+hovering_004,hovering,DCA-RR,,,,0,0.0
+hovering_004,hovering,Runtime assurance,,,,0,0.0
+hovering_005,hovering,Global utility,,,,5,10.2
+hovering_005,hovering,QoS hysteresis,,,,5,10.2
+hovering_005,hovering,DCA-NS,,,,0,0.0
+hovering_005,hovering,DCA-RR,,,,0,0.0
+hovering_005,hovering,Runtime assurance,,,,0,0.0
+hovering_006,hovering,Global utility,,,,5,10.2
+hovering_006,hovering,QoS hysteresis,,,,5,10.2
+hovering_006,hovering,DCA-NS,,,,0,0.0
+hovering_006,hovering,DCA-RR,,,,2,0.0
+hovering_006,hovering,Runtime assurance,,,,0,0.0
+hovering_007,hovering,Global utility,,,,6,10.2
+hovering_007,hovering,QoS hysteresis,,,,6,10.2
+hovering_007,hovering,DCA-NS,,,,0,0.0
+hovering_007,hovering,DCA-RR,,,,1,0.0
+hovering_007,hovering,Runtime assurance,,,,0,0.0
+hovering_008,hovering,Global utility,,,,6,10.2
+hovering_008,hovering,QoS hysteresis,,,,5,10.2
+hovering_008,hovering,DCA-NS,,,,0,0.0
+hovering_008,hovering,DCA-RR,,,,2,0.0
+hovering_008,hovering,Runtime assurance,,,,0,0.0
+hovering_009,hovering,Global utility,,,,4,10.2
+hovering_009,hovering,QoS hysteresis,,,,4,10.2
+hovering_009,hovering,DCA-NS,,,,0,0.0
+hovering_009,hovering,DCA-RR,,,,3,0.0
+hovering_009,hovering,Runtime assurance,,,,0,0.0
+hovering_010,hovering,Global utility,,,,5,10.2
+hovering_010,hovering,QoS hysteresis,,,,6,10.2
+hovering_010,hovering,DCA-NS,,,,0,0.0
+hovering_010,hovering,DCA-RR,,,,0,0.0
+hovering_010,hovering,Runtime assurance,,,,0,0.0
+hovering_011,hovering,Global utility,,,,7,10.2
+hovering_011,hovering,QoS hysteresis,,,,5,10.2
+hovering_011,hovering,DCA-NS,,,,0,0.0
+hovering_011,hovering,DCA-RR,,,,1,0.0
+hovering_011,hovering,Runtime assurance,,,,0,0.0
+hovering_012,hovering,Global utility,,,,4,10.2
+hovering_012,hovering,QoS hysteresis,,,,5,10.2
+hovering_012,hovering,DCA-NS,,,,0,0.0
+hovering_012,hovering,DCA-RR,,,,2,0.0
+hovering_012,hovering,Runtime assurance,,,,1,0.0
+hovering_013,hovering,Global utility,,,,4,10.2
+hovering_013,hovering,QoS hysteresis,,,,4,10.2
+hovering_013,hovering,DCA-NS,,,,0,0.0
+hovering_013,hovering,DCA-RR,,,,1,0.0
+hovering_013,hovering,Runtime assurance,,,,0,0.0
+hovering_014,hovering,Global utility,,,,6,10.2
+hovering_014,hovering,QoS hysteresis,,,,6,10.2
+hovering_014,hovering,DCA-NS,,,,0,0.0
+hovering_014,hovering,DCA-RR,,,,0,0.0
+hovering_014,hovering,Runtime assurance,,,,0,0.0
+hovering_015,hovering,Global utility,,,,4,10.2
+hovering_015,hovering,QoS hysteresis,,,,4,10.2
+hovering_015,hovering,DCA-NS,,,,0,0.0
+hovering_015,hovering,DCA-RR,,,,3,0.0
+hovering_015,hovering,Runtime assurance,,,,0,0.0
+hovering_016,hovering,Global utility,,,,5,10.2
+hovering_016,hovering,QoS hysteresis,,,,5,10.2
+hovering_016,hovering,DCA-NS,,,,0,0.0
+hovering_016,hovering,DCA-RR,,,,0,0.0
+hovering_016,hovering,Runtime assurance,,,,0,0.0
+hovering_017,hovering,Global utility,,,,5,10.2
+hovering_017,hovering,QoS hysteresis,,,,5,10.2
+hovering_017,hovering,DCA-NS,,,,0,0.0
+hovering_017,hovering,DCA-RR,,,,2,0.0
+hovering_017,hovering,Runtime assurance,,,,0,0.0
+hovering_018,hovering,Global utility,,,,5,10.2
+hovering_018,hovering,QoS hysteresis,,,,5,10.2
+hovering_018,hovering,DCA-NS,,,,0,0.0
+hovering_018,hovering,DCA-RR,,,,4,0.0
+hovering_018,hovering,Runtime assurance,,,,0,0.0
+hovering_019,hovering,Global utility,,,,6,10.2
+hovering_019,hovering,QoS hysteresis,,,,6,10.2
+hovering_019,hovering,DCA-NS,,,,0,0.0
+hovering_019,hovering,DCA-RR,,,,4,0.0
+hovering_019,hovering,Runtime assurance,,,,0,0.0
+hovering_020,hovering,Global utility,,,,5,10.2
+hovering_020,hovering,QoS hysteresis,,,,5,10.2
+hovering_020,hovering,DCA-NS,,,,0,0.0
+hovering_020,hovering,DCA-RR,,,,0,0.0
+hovering_020,hovering,Runtime assurance,,,,0,0.0
+hovering_021,hovering,Global utility,,,,6,10.2
+hovering_021,hovering,QoS hysteresis,,,,6,10.2
+hovering_021,hovering,DCA-NS,,,,0,0.0
+hovering_021,hovering,DCA-RR,,,,1,0.0
+hovering_021,hovering,Runtime assurance,,,,1,0.0
+hovering_022,hovering,Global utility,,,,4,10.2
+hovering_022,hovering,QoS hysteresis,,,,4,10.2
+hovering_022,hovering,DCA-NS,,,,0,0.0
+hovering_022,hovering,DCA-RR,,,,2,0.0
+hovering_022,hovering,Runtime assurance,,,,0,0.0
+hovering_023,hovering,Global utility,,,,5,10.2
+hovering_023,hovering,QoS hysteresis,,,,6,10.2
+hovering_023,hovering,DCA-NS,,,,0,0.0
+hovering_023,hovering,DCA-RR,,,,2,0.0
+hovering_023,hovering,Runtime assurance,,,,0,0.0
+hovering_024,hovering,Global utility,,,,6,10.2
+hovering_024,hovering,QoS hysteresis,,,,6,10.2
+hovering_024,hovering,DCA-NS,,,,0,0.0
+hovering_024,hovering,DCA-RR,,,,0,0.0
+hovering_024,hovering,Runtime assurance,,,,0,0.0
+hovering_025,hovering,Global utility,,,,4,10.2
+hovering_025,hovering,QoS hysteresis,,,,5,10.2
+hovering_025,hovering,DCA-NS,,,,0,0.0
+hovering_025,hovering,DCA-RR,,,,4,0.0
+hovering_025,hovering,Runtime assurance,,,,0,0.0
+hovering_026,hovering,Global utility,,,,6,10.2
+hovering_026,hovering,QoS hysteresis,,,,4,10.2
+hovering_026,hovering,DCA-NS,,,,0,0.0
+hovering_026,hovering,DCA-RR,,,,2,0.0
+hovering_026,hovering,Runtime assurance,,,,0,0.0
+hovering_027,hovering,Global utility,,,,5,10.2
+hovering_027,hovering,QoS hysteresis,,,,5,10.2
+hovering_027,hovering,DCA-NS,,,,0,0.0
+hovering_027,hovering,DCA-RR,,,,0,0.0
+hovering_027,hovering,Runtime assurance,,,,0,0.0
+hovering_028,hovering,Global utility,,,,5,10.2
+hovering_028,hovering,QoS hysteresis,,,,5,10.2
+hovering_028,hovering,DCA-NS,,,,0,0.0
+hovering_028,hovering,DCA-RR,,,,1,0.0
+hovering_028,hovering,Runtime assurance,,,,0,0.0
+hovering_029,hovering,Global utility,,,,5,10.2
+hovering_029,hovering,QoS hysteresis,,,,5,10.2
+hovering_029,hovering,DCA-NS,,,,0,0.0
+hovering_029,hovering,DCA-RR,,,,3,0.0
+hovering_029,hovering,Runtime assurance,,,,0,0.0
+hovering_030,hovering,Global utility,,,,7,10.2
+hovering_030,hovering,QoS hysteresis,,,,5,10.2
+hovering_030,hovering,DCA-NS,,,,0,0.0
+hovering_030,hovering,DCA-RR,,,,0,0.0
+hovering_030,hovering,Runtime assurance,,,,0,0.0
+hovering_031,hovering,Global utility,,,,4,10.2
+hovering_031,hovering,QoS hysteresis,,,,4,10.2
+hovering_031,hovering,DCA-NS,,,,0,0.0
+hovering_031,hovering,DCA-RR,,,,1,0.0
+hovering_031,hovering,Runtime assurance,,,,0,0.0
+hovering_032,hovering,Global utility,,,,10,10.2
+hovering_032,hovering,QoS hysteresis,,,,4,10.2
+hovering_032,hovering,DCA-NS,,,,0,0.0
+hovering_032,hovering,DCA-RR,,,,0,0.0
+hovering_032,hovering,Runtime assurance,,,,0,0.0
+hovering_033,hovering,Global utility,,,,5,10.2
+hovering_033,hovering,QoS hysteresis,,,,5,10.2
+hovering_033,hovering,DCA-NS,,,,0,0.0
+hovering_033,hovering,DCA-RR,,,,1,0.0
+hovering_033,hovering,Runtime assurance,,,,0,0.0
+hovering_034,hovering,Global utility,,,,8,10.2
+hovering_034,hovering,QoS hysteresis,,,,6,10.2
+hovering_034,hovering,DCA-NS,,,,0,0.0
+hovering_034,hovering,DCA-RR,,,,1,0.0
+hovering_034,hovering,Runtime assurance,,,,0,0.0
+hovering_035,hovering,Global utility,,,,6,10.2
+hovering_035,hovering,QoS hysteresis,,,,5,10.2
+hovering_035,hovering,DCA-NS,,,,0,0.0
+hovering_035,hovering,DCA-RR,,,,1,0.0
+hovering_035,hovering,Runtime assurance,,,,0,0.0
+hovering_036,hovering,Global utility,,,,4,10.2
+hovering_036,hovering,QoS hysteresis,,,,4,10.2
+hovering_036,hovering,DCA-NS,,,,0,0.0
+hovering_036,hovering,DCA-RR,,,,0,0.0
+hovering_036,hovering,Runtime assurance,,,,0,0.0
+hovering_037,hovering,Global utility,,,,5,10.2
+hovering_037,hovering,QoS hysteresis,,,,5,10.2
+hovering_037,hovering,DCA-NS,,,,0,0.0
+hovering_037,hovering,DCA-RR,,,,0,0.0
+hovering_037,hovering,Runtime assurance,,,,0,0.0
+hovering_038,hovering,Global utility,,,,7,10.2
+hovering_038,hovering,QoS hysteresis,,,,5,10.2
+hovering_038,hovering,DCA-NS,,,,0,0.0
+hovering_038,hovering,DCA-RR,,,,2,0.0
+hovering_038,hovering,Runtime assurance,,,,0,0.0
+hovering_039,hovering,Global utility,,,,6,10.2
+hovering_039,hovering,QoS hysteresis,,,,6,10.2
+hovering_039,hovering,DCA-NS,,,,0,0.0
+hovering_039,hovering,DCA-RR,,,,1,0.0
+hovering_039,hovering,Runtime assurance,,,,1,0.0
+hovering_040,hovering,Global utility,,,,8,10.2
+hovering_040,hovering,QoS hysteresis,,,,6,10.2
+hovering_040,hovering,DCA-NS,,,,0,0.0
+hovering_040,hovering,DCA-RR,,,,1,0.0
+hovering_040,hovering,Runtime assurance,,,,0,0.0
+hovering_041,hovering,Global utility,,,,5,10.2
+hovering_041,hovering,QoS hysteresis,,,,5,10.2
+hovering_041,hovering,DCA-NS,,,,0,0.0
+hovering_041,hovering,DCA-RR,,,,1,0.0
+hovering_041,hovering,Runtime assurance,,,,0,0.0
+hovering_042,hovering,Global utility,,,,5,10.2
+hovering_042,hovering,QoS hysteresis,,,,5,10.2
+hovering_042,hovering,DCA-NS,,,,0,0.0
+hovering_042,hovering,DCA-RR,,,,4,0.0
+hovering_042,hovering,Runtime assurance,,,,0,0.0
+hovering_043,hovering,Global utility,,,,6,10.2
+hovering_043,hovering,QoS hysteresis,,,,6,10.2
+hovering_043,hovering,DCA-NS,,,,0,0.0
+hovering_043,hovering,DCA-RR,,,,2,0.0
+hovering_043,hovering,Runtime assurance,,,,0,0.0
+hovering_044,hovering,Global utility,,,,7,10.2
+hovering_044,hovering,QoS hysteresis,,,,5,10.2
+hovering_044,hovering,DCA-NS,,,,0,0.0
+hovering_044,hovering,DCA-RR,,,,1,0.0
+hovering_044,hovering,Runtime assurance,,,,0,0.0
+hovering_045,hovering,Global utility,,,,6,10.2
+hovering_045,hovering,QoS hysteresis,,,,6,10.2
+hovering_045,hovering,DCA-NS,,,,0,0.0
+hovering_045,hovering,DCA-RR,,,,2,0.0
+hovering_045,hovering,Runtime assurance,,,,0,0.0
+hovering_046,hovering,Global utility,,,,6,10.2
+hovering_046,hovering,QoS hysteresis,,,,6,10.2
+hovering_046,hovering,DCA-NS,,,,0,0.0
+hovering_046,hovering,DCA-RR,,,,1,0.0
+hovering_046,hovering,Runtime assurance,,,,0,0.0
+hovering_047,hovering,Global utility,,,,4,10.2
+hovering_047,hovering,QoS hysteresis,,,,4,10.2
+hovering_047,hovering,DCA-NS,,,,0,0.0
+hovering_047,hovering,DCA-RR,,,,3,0.0
+hovering_047,hovering,Runtime assurance,,,,0,0.0
+hovering_048,hovering,Global utility,,,,5,10.2
+hovering_048,hovering,QoS hysteresis,,,,5,10.2
+hovering_048,hovering,DCA-NS,,,,0,0.0
+hovering_048,hovering,DCA-RR,,,,1,0.0
+hovering_048,hovering,Runtime assurance,,,,0,0.0
+hovering_049,hovering,Global utility,,,,5,10.2
+hovering_049,hovering,QoS hysteresis,,,,5,10.2
+hovering_049,hovering,DCA-NS,,,,0,0.0
+hovering_049,hovering,DCA-RR,,,,3,0.0
+hovering_049,hovering,Runtime assurance,,,,1,0.0
