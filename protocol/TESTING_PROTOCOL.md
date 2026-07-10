@@ -92,7 +92,13 @@ directory).
    60 s each.  From the CSVs: boundary volatility (sets `volatility_ref` and
    the risk envelope `r_bar`), tension range (sets `tau_bar` so that the
    boundary regime is INSIDE the relaxed envelope but strict reserve is
-   marginal there).
+   marginal there).  Two arbitration limits are calibrated from the SAME
+   trials, in `dca_params.json` under `arbitrator`:
+   - `rs_hysteresis` (delta_RS) — strictly ABOVE the observed
+     boundary-oscillation tension swing (max |tau~_A - tau~_B|), so
+     anti-phase flicker can never justify a relaxed handoff;
+   - `theta_s` — above the boundary-region score range, so an oscillation
+     extreme cannot certify a single marginal candidate (CS).
 3. **Hard envelope**: confirm with the recorder that a killed edge (stop the
    NetApp) drives `latency → 1.0`, `available → 0` within ~3 s.  The
    ground-truth protection envelope in `dca/baselines.py:HardEnvelope`
@@ -152,8 +158,9 @@ python3 experiments/run_benchmark.py \
 ```
 
 Outputs in `experiments/results/real/`:
-- `table_iii.tex` — paste over the paper's Table III (remove the SYNTHETIC
-  suffix logic: `--tag real` already omits it).
+- `table_iii.tex` — paste over the paper's Table III (`--tag real` omits
+  the SYNTHETIC suffix).  `table_iii_scr.tex` adds the proposed SCR column
+  (service continuity — see paper/README.md point 4; recommended).
 - `results.csv`, `trials.csv` — aggregates + per-trial rows for statistics.
 - `logs/DCA-*/**.jsonl` — the replayable governance records `Log_t`
   (paper Sec. V-F); cite these as the traceability artefact.

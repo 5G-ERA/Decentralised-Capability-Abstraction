@@ -1,16 +1,34 @@
 {
-  "_comment": "Calibration of the DCA runtime contract (paper Sec. V). Strict boundaries / envelopes come from prior knowledge + nominal trials + boundary stress trials; re-calibrate for the real recording campaign before running the benchmark on real streams (see protocol/TESTING_PROTOCOL.md, Phase 2).",
+  "_comment": "Calibration of the DCA runtime contract (paper Sec. V). Strict boundaries / envelopes / arbitration limits come from prior knowledge + nominal trials + boundary stress trials; FREEZE this file in Phase 1 before any benchmark run (see protocol/TESTING_PROTOCOL.md). 'arbitrator.rs_hysteresis' (delta_RS) must sit ABOVE the boundary-oscillation tension swing observed in the stress trials; 'arbitrator.theta_s' must sit above the boundary-region score range.",
   "hysteresis": 0.15,
   "dca": {
     "C_edge_A": {
-      "attention": [0.35, 0.25, 0.15, 0.15, 0.10],
+      "attention": [
+        0.35,
+        0.25,
+        0.15,
+        0.15,
+        0.1
+      ],
       "eps_base": 0.08,
       "lambda_g": 0.35
     },
     "C_edge_B": {
-      "attention": [0.35, 0.25, 0.15, 0.15, 0.10],
+      "attention": [
+        0.35,
+        0.25,
+        0.15,
+        0.15,
+        0.1
+      ],
       "eps_base": 0.08,
       "lambda_g": 0.35
     }
+  },
+  "arbitrator": {
+    "l_g": 1.0,
+    "theta_s": 0.3,
+    "theta_eps_single": 0.45,
+    "rs_hysteresis": 0.35
   }
 }

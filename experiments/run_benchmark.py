@@ -48,8 +48,15 @@ HARD_PERSIST_S = 0.6           # debounce: violation must persist to count
 # mechanism factories: fresh state per trial (paper: trials are independent)   #
 # --------------------------------------------------------------------------- #
 def make_dca(variant: str, params: dict) -> DcaGovernor:
+    """Build a DCA governor from the frozen calibration file.  The optional
+    'arbitrator' section (l_g, theta_s, rs_hysteresis, ...) makes the
+    arbitration calibration freezable WITHOUT code edits — the house rule
+    forbids touching code once the campaign has started."""
+    from dca.arbitrator import ArbitratorConfig
     caps = [CapabilityConfig(name=e, **params.get(e, {})) for e in EDGES]
-    return DcaGovernor(GovernorConfig(capabilities=caps, variant=variant, fallback_capability=FALLBACK))
+    arb = ArbitratorConfig(**params.get("arbitrator", {}))
+    return DcaGovernor(GovernorConfig(capabilities=caps, variant=variant,
+                                      arbitrator=arb, fallback_capability=FALLBACK))
 
 
 def mechanisms(params: dict):

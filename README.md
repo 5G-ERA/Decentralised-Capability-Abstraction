@@ -20,16 +20,17 @@ Pure-stdlib Python (no dependencies) except the optional ROS 2 bridge.
 | GovernanceResponse + priority order (Sec. V-F/V-G) | [`dca/arbitrator.py`](dca/arbitrator.py) |
 | DCA-NS / DCA-RR variants, `e→Q→Z→B→kappa→d→Log` schema (Sec. IV-F, VI-D) | [`dca/governor.py`](dca/governor.py) |
 | Baselines: global utility, QoS hysteresis, runtime assurance (Sec. VI-D) | [`dca/baselines.py`](dca/baselines.py) |
-| PHR / MOS / FCR (Sec. VI-F) | [`dca/metrics.py`](dca/metrics.py) |
+| PHR / MOS / FCR (Sec. VI-F) + proposed SCR (service continuity) | [`dca/metrics.py`](dca/metrics.py) |
 | Table III generator (same streams for all mechanisms, Sec. VI-E) | [`experiments/run_benchmark.py`](experiments/run_benchmark.py) |
 | **Algorithm floats for the manuscript (Principles 2 & 3)** | [`paper/algorithm_principle2.tex`](paper/algorithm_principle2.tex), [`paper/algorithm_principle3.tex`](paper/algorithm_principle3.tex) |
 
 ## Quickstart (2 minutes, no ROS needed)
 
 ```bash
-python3 tests/test_contract.py          # 9 contract invariants of Sec. IV-V
+python3 tests/test_contract.py          # 10 contract invariants of Sec. IV-V
 python3 experiments/run_benchmark.py    # synthetic 100-trial Table III
-cat experiments/results/synthetic/table_iii.tex
+cat experiments/results/synthetic/table_iii.tex      # paper 3-column format
+cat experiments/results/synthetic/table_iii_scr.tex  # + proposed SCR column
 ```
 
 The synthetic run validates the entire pipeline (stream schema → mechanisms
@@ -68,9 +69,20 @@ ones: `python3 experiments/run_benchmark.py --streams experiments/streams_real -
   semantic-map problematic-zone prior — "the prior knowledge can actually
   solve the unexpected".
 - Relaxed-stability violations require SUSTAINED envelope exceedance
-  (transient spikes are tolerated); GovernanceResponse is sticky (re-entry
-  only via strict certification).  Both choices are documented at the point
-  of implementation.
+  (transient spikes are tolerated); the defensive relaxed selection is
+  argmin tension with a calibrated stability band delta_RS; re-entry from
+  GovernanceResponse requires a recovered strict set.  All three refinements
+  are documented at the point of implementation and as suggested paper
+  amendments in [`paper/README.md`](paper/README.md).
+- **SCR (Service Continuity Ratio)** is emitted alongside the paper's three
+  metrics: PHR/MOS/FCR share a blind spot (a policy that retreats to
+  fallback immediately and never returns scores a perfect 100/0/0 while
+  delivering zero edge service).  SCR = fraction of the hover window with an
+  edge capability actually deployed; it is what separates DCA-RR (99%) from
+  the maximally conservative DCA-NS (0%) at equal FCR.
+- All arbitration calibration (theta_S, delta_RS, L_G) is freezable in
+  [`experiments/config/dca_params.json`](experiments/config/dca_params.json)
+  — no code edits during a campaign.
 
 ## Related 5G-ERA repositories
 

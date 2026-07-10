@@ -29,7 +29,23 @@ so both floats are drop-in:
 3. Table III: after the real campaign (protocol/TESTING_PROTOCOL.md
    Phase 3), replace the manuscript's `tab:boundary_benchmark` table body
    with `experiments/results/real/table_iii.tex` (generated with the same
-   caption/label/format as the draft).
+   caption/label/format as the draft).  A 4-column variant with the
+   proposed SCR metric is generated alongside
+   (`table_iii_scr.tex`) — see point 4.
+
+4. **Recommended: report SCR (Service Continuity Ratio).**  PHR, MOS and
+   FCR share a blind spot: a mechanism that retreats to the local fallback
+   immediately and never returns scores a perfect 100% / 0 / 0% while
+   delivering zero edge service (this is how DCA-NS earns its zeros in
+   hovering).  SCR — the fraction of the hover window with an edge
+   capability actually deployed — closes it, and it is what makes DCA-RR's
+   contribution visible: baseline-level continuity (99% synthetic) with
+   zero false certification.  Either adopt the 4-column table or state SCR
+   in the text; otherwise a reviewer can raise exactly this objection.
+   Suggested one-sentence definition for Sec. VI-F: "The Service
+   Continuity Ratio (SCR) measures the fraction of the hovering window in
+   which an edge capability remains deployed, exposing the service cost of
+   conservative governance."
 
 **Suggested Sec. V-E/V-F amendments** (three runtime groundings that refine
 explicit paper statements; each is one sentence, and the code, the algorithm
