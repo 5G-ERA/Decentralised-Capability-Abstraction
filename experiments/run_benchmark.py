@@ -192,11 +192,14 @@ def evaluate(streams_dir: Path, out_dir: Path, params: dict, tag: str) -> List[B
                 n_switch = 0
                 t_false = 0.0
                 t_hover = 0.0
+                t_edge = 0.0
                 for k, (t, active, switched, certif) in enumerate(trace):
                     tk = stream.ticks[k]
                     if not tk.in_hover_window:
                         continue
                     t_hover += dt
+                    if active in EDGES:
+                        t_edge += dt
                     if switched:
                         n_switch += 1
                     # False certification (paper Sec. VI-F): asserting
@@ -209,7 +212,8 @@ def evaluate(streams_dir: Path, out_dir: Path, params: dict, tag: str) -> List[B
                 certifies = not isinstance(mech, RuntimeAssurance)
                 results[name].hovering.append(
                     HoverTrialResult(n_switch=n_switch, t_false_cert=t_false,
-                                     t_hover=t_hover, certifies=certifies)
+                                     t_hover=t_hover, certifies=certifies,
+                                     t_edge=t_edge)
                 )
                 trial_rows.append({
                     "stream": stream.name, "scenario": scenario, "mechanism": name,
@@ -223,14 +227,17 @@ def evaluate(streams_dir: Path, out_dir: Path, params: dict, tag: str) -> List[B
     n_trials = len(streams)
     suffix = " (SYNTHETIC pipeline validation)" if tag == "synthetic" else ""
     (out_dir / "table_iii.tex").write_text(to_latex_table(ordered, n_trials, suffix) + "\n")
+    # proposed 4-metric variant: adds the Service Continuity Ratio column
+    (out_dir / "table_iii_scr.tex").write_text(
+        to_latex_table(ordered, n_trials, suffix, with_scr=True) + "\n")
 
     with open(out_dir / "results.csv", "w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["mechanism", "PHR", "MOS", "FCR", "n_crossing", "n_hovering", "tag"])
+        w.writerow(["mechanism", "PHR", "MOS", "FCR", "SCR", "n_crossing", "n_hovering", "tag"])
         for r in ordered:
             fcr = r.fcr
             w.writerow([r.mechanism, f"{r.phr:.3f}", f"{r.mos:.2f}",
-                        "NA" if fcr is None else f"{fcr:.3f}",
+                        "NA" if fcr is None else f"{fcr:.3f}", f"{r.scr:.3f}",
                         len(r.crossing), len(r.hovering), tag])
 
     with open(out_dir / "trials.csv", "w", newline="") as f:
@@ -239,12 +246,11 @@ def evaluate(streams_dir: Path, out_dir: Path, params: dict, tag: str) -> List[B
         w.writerows(trial_rows)
 
     print(f"\n=== Table III ({tag}, {n_trials} trials) ===")
-    print(f"{'Mechanism':<20} {'PHR':>6} {'MOS':>6} {'FCR':>6}")
+    print(f"{'Mechanism':<20} {'PHR':>6} {'MOS':>6} {'FCR':>6} {'SCR':>6}")
     for r in ordered:
         fcr = r.fcr
-        print(f"{r.mechanism:<20} {100*r.phr:>5.0f}% {r.mos:>6.1f} "
-              f"{'N/A':>6}" if fcr is None else
-              f"{r.mechanism:<20} {100*r.phr:>5.0f}% {r.mos:>6.1f} {100*fcr:>5.0f}%")
+        fcr_s = "   N/A" if fcr is None else f"{100*fcr:>5.0f}%"
+        print(f"{r.mechanism:<20} {100*r.phr:>5.0f}% {r.mos:>6.1f} {fcr_s} {100*r.scr:>5.0f}%")
     print(f"\noutputs -> {out_dir}")
     return ordered
 

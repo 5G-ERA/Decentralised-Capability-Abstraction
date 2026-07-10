@@ -43,10 +43,14 @@ class ArbitratorConfig:
     relaxed_enabled: bool = True
     # RS re-selection hysteresis delta_RS: under relaxed stability the
     # defensive selection is argmin tau~, re-applied per tick, but a handoff
-    # from the active capability requires tension DOMINANCE by delta_RS
-    # (calibrated above the boundary oscillation swing).  delta_RS = 0
-    # recovers the paper's literal per-tick argmin.
-    rs_hysteresis: float = 0.25
+    # from the active capability requires tension DOMINANCE by delta_RS.
+    # CALIBRATION RULE (Phase 1, boundary stress trials): delta_RS must sit
+    # ABOVE the observed boundary-oscillation tension swing, so that
+    # anti-phase flicker can never justify a relaxed handoff; only a
+    # sustained, dominant tension gap can.  For the synthetic set the swing
+    # reaches ~0.31, hence 0.35.  delta_RS = 0 recovers the paper's literal
+    # per-tick argmin.
+    rs_hysteresis: float = 0.35
 
 
 class Arbitrator:

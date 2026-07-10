@@ -41,6 +41,8 @@ class HoverTrialResult:
     t_false_cert: float             # seconds asserting certified while !strict_ok
     t_hover: float                  # hover-window duration (seconds)
     certifies: bool = True          # False for mechanisms that never certify (RTA)
+    t_edge: float = 0.0             # seconds with an EDGE capability deployed
+                                    # (not fallback/help) inside the window
 
 
 @dataclass
@@ -62,6 +64,18 @@ class BenchmarkResult:
         return sum(r.n_switch for r in self.hovering) / len(self.hovering)
 
     @property
+    def scr(self) -> float:
+        """Service Continuity Ratio: fraction of the hover window in which an
+        edge capability was actually deployed.  NOT in the paper's Table III;
+        it closes the metric-suite blind spot that PHR/MOS/FCR share — a
+        policy that retreats to fallback immediately and never returns scores
+        perfectly on all three while delivering zero edge service."""
+        if not self.hovering:
+            return float("nan")
+        tot = sum(r.t_hover for r in self.hovering)
+        return (sum(r.t_edge for r in self.hovering) / tot) if tot > 0 else float("nan")
+
+    @property
     def fcr(self) -> Optional[float]:
         """None = N/A (mechanism issues no certificates)."""
         if not self.hovering:
@@ -80,11 +94,14 @@ class BenchmarkResult:
             "PHR": f"{100.0 * self.phr:.0f}\\%",
             "MOS": f"{self.mos:.1f}",
             "FCR": "N/A$^{\\dagger}$" if fcr is None else f"{100.0 * fcr:.0f}\\%",
+            "SCR": f"{100.0 * self.scr:.0f}\\%",
         }
 
 
-def to_latex_table(results: List[BenchmarkResult], n_trials: int, caption_suffix: str = "") -> str:
-    """Render Table III (paper \\label{tab:boundary_benchmark}) body."""
+def to_latex_table(results: List[BenchmarkResult], n_trials: int, caption_suffix: str = "",
+                   with_scr: bool = False) -> str:
+    """Render Table III (paper \\label{tab:boundary_benchmark}) body.
+    with_scr=True adds the proposed Service Continuity Ratio column."""
     lines = [
         "\\begin{table}[!t]",
         "\\centering",
@@ -93,14 +110,20 @@ def to_latex_table(results: List[BenchmarkResult], n_trials: int, caption_suffix
         "\\scriptsize",
         "\\setlength{\\tabcolsep}{2pt}",
         "\\renewcommand{\\arraystretch}{1.02}",
-        "\\begin{tabular}{@{}p{0.32\\columnwidth}ccc@{}}",
+        "\\begin{tabular}{@{}p{0.32\\columnwidth}cccc@{}}" if with_scr
+        else "\\begin{tabular}{@{}p{0.32\\columnwidth}ccc@{}}",
         "\\hline",
+        ("\\textbf{Mechanism} & \\textbf{PHR} & \\textbf{MOS} & \\textbf{FCR}"
+         " & \\textbf{SCR} \\\\") if with_scr else
         "\\textbf{Mechanism} & \\textbf{PHR} & \\textbf{MOS} & \\textbf{FCR} \\\\",
         "\\hline",
     ]
     for r in results:
         row = r.row()
-        lines.append(f"{row['mechanism']} & {row['PHR']} & {row['MOS']} & {row['FCR']} \\\\")
+        cells = f"{row['mechanism']} & {row['PHR']} & {row['MOS']} & {row['FCR']}"
+        if with_scr:
+            cells += f" & {row['SCR']}"
+        lines.append(cells + " \\\\")
     lines += [
         "\\hline",
         "\\end{tabular}",
