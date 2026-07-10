@@ -116,7 +116,12 @@ Run numbering: `crossing_000 … crossing_049`, `hovering_000 … hovering_049`.
 The per-run recipe (exact commands) is in `AGENT_SIM_PC.md` Sec. 5; fault
 modes are coordinated with PC B (its Sec. 3).
 
-**Crossing (50)** — drive A→B through the boundary, 60 s records:
+Before every session: `python3 ros2_bridge/dca_preflight.py --iface <IFACE>`
+on the sim PC must print ALL GREEN (topic rates, leftover-tc check, disk).
+
+**Crossing (50)** — drive A→B through the boundary, 75 s records (sized for
+Gazebo RTF down to ~0.5; the benchmark warns per stream if the hard
+violation never occurred):
 
 | Mode | Runs | Setup (who does what) |
 |------|------|-------|

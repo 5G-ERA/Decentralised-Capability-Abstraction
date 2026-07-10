@@ -228,6 +228,30 @@ def evaluate(streams_dir: Path, out_dir: Path, params: dict, tag: str) -> List[B
                     "n_switch": n_switch, "t_false_cert": round(t_false, 2),
                 })
 
+    # ---- data-quality warnings (lab smoothness: catch bad runs EARLY) ----
+    no_hard = sorted({r["stream"] for r in trial_rows
+                      if r["scenario"] == "crossing" and r["t_hard"] in (None, "")})
+    if no_hard:
+        print(f"\n[WARN] {len(no_hard)} crossing stream(s) never reached a hard "
+              f"violation (t_hard=None) — recording too short (Gazebo RTF?) or "
+              f"degradation incomplete; PHR is trivialised for them:")
+        for s in no_hard:
+            print(f"       - {s}")
+    mode_counts = {}
+    for spath2 in streams:
+        parts = spath2.stem.split("_")
+        scen = "crossing" if spath2.stem.startswith("crossing") else "hovering"
+        # mode = everything after the numeric run index (handles no_alt etc.)
+        mode = "clean"
+        for j, p in enumerate(parts):
+            if p.isdigit():
+                mode = "_".join(parts[j + 1:]) or "clean"
+                break
+        mode_counts[(scen, mode)] = mode_counts.get((scen, mode), 0) + 1
+    print("\nper-mode stream counts (check against the campaign plan):")
+    for (scen, mode), n in sorted(mode_counts.items()):
+        print(f"   {scen:<9} {mode:<10} {n}")
+
     # ---- outputs ---------------------------------------------------------
     ordered = [results[n] for n in
                ("Global utility", "QoS hysteresis", "DCA-NS", "DCA-RR", "Runtime assurance")]

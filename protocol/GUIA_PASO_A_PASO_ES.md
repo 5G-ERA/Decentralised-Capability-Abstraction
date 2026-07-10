@@ -63,8 +63,17 @@ detalles técnicos completos están en `TESTING_PROTOCOL.md` y en los ficheros
 
 ## 4. Smoke test (10 min) — NO te lo saltes
 
-- [ ] Un run corto de prueba: reposicionar (`--mode goto`), luego driver
-  crossing + recorder 30 s, guardando en `experiments/streams_smoke/`.
+- [ ] Preflight primero (y al inicio de CADA sesión):
+  `python3 ros2_bridge/dca_preflight.py --iface $IFACE` en el sim PC debe
+  dar ALL GREEN (rates de /odom, /image_raw, /res_A, /res_B; sin reglas tc
+  olvidadas; disco).
+- [ ] Un run corto de prueba: reposicionar (`--mode goto`), luego RECORDER
+  primero (esperar a que logee `recording started`) y ENTONCES el driver
+  crossing, 30 s, guardando en `experiments/streams_smoke/`.
+- [ ] Cronometra el cruce completo: si Gazebo va lento (RTF<1), el cruce
+  puede tardar más de lo esperado — los runs reales graban 75 s para
+  cubrirlo; verifica que al final del smoke la señal de A ya está por
+  debajo de 0,10.
 - [ ] Abrir el CSV: deben existir las columnas
   `C_edge_A_signal ... C_edge_B_available` y moverse con sentido (señal de A
   alta al principio y bajando, `/res` con latencia baja ~0).
@@ -117,12 +126,17 @@ El bucle de cada run de crossing (el Fable del sim lo ejecuta):
 1. `--mode goto` para reposicionar en WP_A (SIN recorder — si grabas el
    reposicionamiento, el run queda invalidado).
 2. Si toca fallo: aplicarlo AHORA (avisar: "run N starting, mode X").
-3. Driver crossing + recorder 60 s → CSV a
-   `experiments/streams_real/crossing_NNN_<modo>.csv` (el modo EN el nombre).
+3. RECORDER primero (75 s) y esperar a que logee `recording started`;
+   ENTONCES driver crossing. El orden importa: el recorder tiene un
+   warm-up (espera el primer resultado de cada edge, hasta 8 s en los
+   no_alt) y si el robot ya está cruzando se pierden esos segundos.
+   CSV a `experiments/streams_real/crossing_NNN_<modo>.csv` (el modo EN el
+   nombre — el benchmark imprime el recuento por modo y canta los errores).
 4. Quitar el fallo, verificar `/res_B` a ~10 Hz de nuevo.
 
-Hovering: driver hovering primero; cuando logee "at boundary midpoint —
-hovering", arrancar el recorder con `--hover-window 10 20 --duration 40`.
+Hovering: aquí es AL REVÉS — driver hovering primero (dura 60 s para darte
+margen); cuando logee "at boundary midpoint — hovering", arrancar el
+recorder con `--hover-window 10 20 --duration 40`.
 
 Reglas de oro:
 - Un run es INVÁLIDO si un relay client murió, el driver saltó por stall o
@@ -147,6 +161,9 @@ Sale en `experiments/results/real/`:
 - `results.csv`, `trials.csv` y los logs replayables de gobernanza.
 
 Chequeos de cordura antes de dar nada por bueno:
+- El benchmark imprime el recuento de streams por modo — debe cuadrar con
+  el plan (30/12/8 y 40/10) — y avisa de crossings sin violación dura
+  (t_hard=None): esos runs son inválidos (grabación corta o RTF), repítelos.
 - Runtime assurance con PHR ≈ 0 (es reactivo por construcción).
 - FCR de DCA-RR = 0.
 - Si DCA tiene PHR < ~90%, mirar los fallos en `trials.csv`: spikes del

@@ -199,6 +199,7 @@ class Recorder(Node):
             if not all_alive and now - min(m.t_start for m in self.edges.values()) < self.args.warmup_max:
                 return
             self.t0 = now
+            self.get_logger().info("recording started")
         t = now - self.t0
         x, y = self.pose
         if self.semmap is not None:

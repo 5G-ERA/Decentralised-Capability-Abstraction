@@ -176,36 +176,56 @@ latency (staleness), loss (missing results), freshness (age) and activation
 
 ## 5. Per-run recipe
 
-Two processes per run — driver (motion) + recorder (CSV). Templates:
+**Session preflight (run at the start of EVERY session and after any
+restart):**
+```bash
+cd ~/dca && python3 ros2_bridge/dca_preflight.py --iface $IFACE
+# must print ALL GREEN.  During a no_alt window, verify the fault with:
+#   python3 ros2_bridge/dca_preflight.py --iface $IFACE --expect-b-dead
+```
 
-**Crossing run `N` (60 s):** TWO steps — reposition FIRST (not recorded),
-then record the actual A-to-B crossing. Recording the repositioning leg
-would invert the run direction and corrupt the stream (this exact mistake
-was caught in review — do not reintroduce it).
+Two processes per run — recorder (CSV) + driver (motion). ORDER MATTERS:
+the recorder has a warm-up gate (it waits for the first result from every
+edge, up to 8 s — deliberately long in no_alt runs where edge B is dead),
+so it starts FIRST and the driver only starts after the recorder logs
+`recording started`. Otherwise the first seconds of the crossing would be
+lost. Templates:
+
+**Crossing run `N` (75 s — sized so the deep degradation fits even if
+Gazebo's real-time factor drops to ~0.5):** THREE steps — reposition
+(not recorded), recorder, driver. Recording the repositioning leg would
+invert the run direction and corrupt the stream (this exact mistake was
+caught in review — do not reintroduce it).
 ```bash
 cd ~/dca
 # step 1: reposition to WP_A (NO recorder running)
 python3 ros2_bridge/dca_scenario_driver.py --mode goto --wp-a="$WP_A" --wp-b="$WP_B"
 # (for no_alt / degraded modes: NOW coordinate the fault — see 5c)
-# step 2: crossing + recorder together
-python3 ros2_bridge/dca_scenario_driver.py --mode crossing \
-    --wp-a="$WP_A" --wp-b="$WP_B" --speed 0.45 &
+# step 2: recorder FIRST; wait for "recording started"
 python3 ros2_bridge/dca_stream_recorder.py \
     --edge C_edge_A:/res_A --edge C_edge_B:/res_B \
     --antenna "C_edge_A:$WP_A" --antenna "C_edge_B:$WP_B" \
     --full-radius 3.0 --zero-radius 9.0 \
-    --scenario crossing --duration 60 \
-    --out experiments/streams_real/crossing_$(printf %03d $N)_<mode>.csv
+    --scenario crossing --duration 75 \
+    --out experiments/streams_real/crossing_$(printf %03d $N)_<mode>.csv \
+    > /tmp/rec_$N.log 2>&1 &
+until grep -q "recording started" /tmp/rec_$N.log; do sleep 0.5; done
+# step 3: driver
+python3 ros2_bridge/dca_scenario_driver.py --mode crossing \
+    --wp-a="$WP_A" --wp-b="$WP_B" --speed 0.45
 wait
 ```
 `<mode>` ∈ `clean` / `no_alt` / `degraded` — the mode MUST be in the
-filename (the analysis reads it).
+filename (the benchmark prints per-mode counts from the filenames, so a
+naming mistake shows up immediately).
 
-**Hovering run `N` (40 s):** start the driver first; when it logs
-`at boundary midpoint — hovering`, start the recorder:
+**Hovering run `N` (40 s):** here the DRIVER goes first (the robot must
+already be oscillating when recording starts); when it logs
+`at boundary midpoint — hovering`, start the recorder. The driver hovers
+60 s to leave slack for your reaction time:
 ```bash
 python3 ros2_bridge/dca_scenario_driver.py --mode hovering \
-    --wp-a="$WP_A" --wp-b="$WP_B" --hover-amplitude 0.8 --hover-period 6.0 --duration 45 &
+    --wp-a="$WP_A" --wp-b="$WP_B" --hover-amplitude 0.8 --hover-period 6.0 --duration 60 &
 # wait for "hovering" in the driver log, then:
 python3 ros2_bridge/dca_stream_recorder.py \
     --edge C_edge_A:/res_A --edge C_edge_B:/res_B \
@@ -267,6 +287,8 @@ announce "INVALID run N: <reason>", re-record):
 - the driver hit its stall guard (respawn the robot, choose clearer path);
 - the recorder exited early or never saw a result from an edge that should
   be alive;
+- (crossing) the stream never reached the hard violation — the benchmark
+  warns "t_hard=None" per stream; check RTF/duration and repeat;
 - a tc rule was active that should not have been (or vice versa);
 - you recorded the repositioning leg.
 Never patch a CSV by hand — streams are immutable evidence.
