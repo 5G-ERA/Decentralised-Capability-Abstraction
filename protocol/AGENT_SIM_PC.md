@@ -106,6 +106,14 @@ cd ~ && git clone https://github.com/5G-ERA/Decentralised-Capability-Abstraction
 cd ~/dca && python3 tests/test_contract.py   # must print ALL CONTRACT TESTS PASSED
 ```
 
+No-Gazebo self-test (BEFORE bringing up Gazebo or the relays; ~4 min):
+```bash
+bash ros2_bridge/rehearsal.sh   # must end with REHEARSAL PASSED
+```
+It exercises preflight/driver/recorder/benchmark against a fake robot —
+if it passes, every campaign script is known-good on this machine and any
+later failure is environmental (Gazebo, relays, network), not code.
+
 Repo map you will use: `ros2_bridge/dca_scenario_driver.py` (motion),
 `ros2_bridge/dca_stream_recorder.py` (CSV), `ros2_bridge/dca_netem_coupler.py`
 (optional position-coupled shaping), `experiments/run_benchmark.py`

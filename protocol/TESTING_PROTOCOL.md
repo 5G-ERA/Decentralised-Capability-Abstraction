@@ -234,6 +234,21 @@ and note its use in the lab log.  Requires passwordless sudo for tc on the
 sim PC (one-time):
 `echo "$USER ALL=(root) NOPASSWD: $(command -v tc)" | sudo tee /etc/sudoers.d/dca-tc`
 
+## Appendix D — no-Gazebo rehearsal (RUN THIS FIRST on the sim PC)
+
+`bash ros2_bridge/rehearsal.sh` is a ~4-minute dress rehearsal of the whole
+recording pipeline with a fake point-robot instead of Gazebo: preflight,
+goto/crossing/hovering driver, recorder (incl. the no_alt warm-up path and
+`--expect-b-dead`), and the offline benchmark ingesting the produced CSVs,
+ending in sanity assertions (RTA reactive, DCA-RR FCR 0).  If it prints
+REHEARSAL PASSED, every campaign script is known-good on that machine
+before Gazebo or the relays are even started.  The whole kit was validated
+end-to-end on 2026-07-10 in a ros:foxy container (Python 3.8), together
+with: the relay handshake server 1.4.0 <-> client 1.2.2 with the exact env
+JSON of the agent docs (both directions verified with a String topic), and
+the exact tc recipe of AGENT_SIM_PC Sec. 5c (add/change/del with
+per-destination filter) in a NET_ADMIN container.
+
 ## Appendix B — per-message relay latency (advanced)
 
 For paper-grade latency traces beyond result staleness, set

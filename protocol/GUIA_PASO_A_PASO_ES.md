@@ -56,6 +56,10 @@ detalles técnicos completos están en `TESTING_PROTOCOL.md` y en los ficheros
   `ros2 launch summit_xl_foxy_sim summit_xl_house.launch.py gui:=false rviz:=false`
 - [ ] Clonar este repo y comprobar: `python3 tests/test_contract.py` debe
   acabar en `ALL CONTRACT TESTS PASSED`.
+- [ ] Ensayo sin Gazebo (~4 min): `bash ros2_bridge/rehearsal.sh` debe
+  acabar en `REHEARSAL PASSED` — prueba TODOS los scripts de la campaña
+  con un robot falso; si pasa, cualquier fallo posterior es del entorno
+  (Gazebo/relays/red), no del código.
 - [ ] Elegir los dos waypoints WP_A y WP_B (pasillo largo de la casa, 10-13 m
   libres) con teleop, y exportarlos (secc. 3 de su fichero).
 - [ ] Arrancar los DOS relay clients (docker, secc. 4), uno hacia IP_A y otro
