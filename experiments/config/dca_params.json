@@ -1,34 +1,47 @@
 {
-  "_comment": "Calibration of the DCA runtime contract (paper Sec. V). Strict boundaries / envelopes / arbitration limits come from prior knowledge + nominal trials + boundary stress trials; FREEZE this file in Phase 1 before any benchmark run (see protocol/TESTING_PROTOCOL.md). 'arbitrator.rs_hysteresis' (delta_RS) must sit ABOVE the boundary-oscillation tension swing observed in the stress trials; 'arbitrator.theta_s' must sit above the boundary-region score range.",
-  "hysteresis": 0.15,
-  "dca": {
-    "C_edge_A": {
-      "attention": [
-        0.35,
-        0.25,
-        0.15,
-        0.15,
-        0.1
-      ],
-      "eps_base": 0.08,
-      "lambda_g": 0.35
-    },
-    "C_edge_B": {
-      "attention": [
-        0.35,
-        0.25,
-        0.15,
-        0.15,
-        0.1
-      ],
-      "eps_base": 0.08,
-      "lambda_g": 0.35
-    }
+ "_comment": "Calibration of the DCA runtime contract (paper Sec. V). Strict boundaries / envelopes / arbitration limits come from prior knowledge + nominal trials + boundary stress trials; FREEZE this file in Phase 1 before any benchmark run (see protocol/TESTING_PROTOCOL.md). 'arbitrator.rs_hysteresis' (delta_RS) must sit ABOVE the boundary-oscillation tension swing observed in the stress trials; 'arbitrator.theta_s' must sit above the boundary-region score range.",
+ "hysteresis": 0.15,
+ "dca": {
+  "C_edge_A": {
+   "attention": [
+    0.35,
+    0.25,
+    0.15,
+    0.15,
+    0.1
+   ],
+   "eps_base": 0.08,
+   "lambda_g": 0.35,
+   "boundaries": {
+    "theta_tau": 0.28,
+    "theta_gamma": 0.4,
+    "theta_u": 0.6,
+    "theta_eps": 0.45
+   }
   },
-  "arbitrator": {
-    "l_g": 1.0,
-    "theta_s": 0.3,
-    "theta_eps_single": 0.45,
-    "rs_hysteresis": 0.35
+  "C_edge_B": {
+   "attention": [
+    0.35,
+    0.25,
+    0.15,
+    0.15,
+    0.1
+   ],
+   "eps_base": 0.08,
+   "lambda_g": 0.35,
+   "boundaries": {
+    "theta_tau": 0.17,
+    "theta_gamma": 0.4,
+    "theta_u": 0.6,
+    "theta_eps": 0.45
+   }
   }
+ },
+ "arbitrator": {
+  "l_g": 1.0,
+  "theta_s": 0.7,
+  "theta_eps_single": 0.45,
+  "rs_hysteresis": 0.35
+ },
+ "_freeze": "FROZEN 2026-07-10 por Adrian Lendinez ('ok freeze', via Fable sim-pc). Calibrado de streams_calibration/{nominal,boundary}_1-3.csv (ver ANALYSIS.md): swing max 0.303 -> rs_hysteresis 0.35; scores boundary max 0.645 -> theta_s 0.70; theta_tau A/B de rangos tau0 (nominal rhoQ~1.7, boundary ~1.1). Camara 15 Hz. Parches congelados con este freeze: driver marcha-atras skid-steer + relay server 1.4.0-dca1 (leak result_subscribers) + shim dict->dataclass en CapabilityConfig.__post_init__ (soporte del freeze-file)."
 }

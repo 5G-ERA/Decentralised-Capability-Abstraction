@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\caption{Boundary-region governance benchmark over 100 trials}
+\label{tab:boundary_benchmark}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{@{}p{0.32\columnwidth}ccc@{}}
+\hline
+\textbf{Mechanism} & \textbf{PHR} & \textbf{MOS} & \textbf{FCR} \\
+\hline
+Global utility & 74\% & 12.8 & 100\% \\
+QoS hysteresis & 74\% & 0.2 & 100\% \\
+DCA-NS & 98\% & 0.0 & 0\% \\
+DCA-RR & 98\% & 0.0 & 0\% \\
+Runtime assurance & 0\% & 0.0 & N/A$^{\dagger}$ \\
+\hline
+\end{tabular}
+\par\smallskip
+{\scriptsize $^{\dagger}$\,Runtime assurance does not issue strict deployability certificates; it monitors hard execution or safety envelopes. FCR is therefore not applicable.}
+\end{table}

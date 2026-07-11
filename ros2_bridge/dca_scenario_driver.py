@@ -97,6 +97,17 @@ class Driver(Node):
             return True
         heading = math.atan2(gy - y, gx - x)
         err = ang_norm(heading - self.yaw)
+        # skid-steer: el giro en el sitio no vence la friccion de las 4 ruedas
+        # (w_cmd=0.7 -> ~0.01 rad/s reales); si el objetivo queda detras,
+        # conducir marcha atras en vez de dar media vuelta
+        if abs(err) > math.pi / 2:
+            err_b = ang_norm(err - math.pi)
+            if abs(err_b) > 0.5:
+                self._cmd(0.0, max(-self.args.turn_speed, min(self.args.turn_speed, 1.5 * err_b)))
+            else:
+                self._cmd(-min(speed, 0.8 * d + 0.1),
+                          max(-self.args.turn_speed, min(self.args.turn_speed, 1.2 * err_b)))
+            return False
         if abs(err) > 0.5:
             self._cmd(0.0, max(-self.args.turn_speed, min(self.args.turn_speed, 1.5 * err)))
         else:

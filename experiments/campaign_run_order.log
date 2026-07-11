@@ -1,0 +1,164 @@
+000 clean OK rows=377
+001 clean OK rows=377
+002 clean OK rows=377
+003 clean OK rows=377
+004 clean OK rows=378
+005 clean OK rows=378
+006 clean OK rows=378
+007 clean OK rows=377
+008 clean OK rows=377
+009 clean OK rows=377
+010 clean OK rows=377
+011 clean OK rows=377
+012 clean OK rows=378
+013 clean OK rows=377
+014 clean OK rows=378
+015 clean OK rows=377
+016 clean OK rows=377
+017 clean OK rows=377
+018 clean OK rows=378
+019 clean OK rows=377
+020 clean OK rows=378
+021 clean OK rows=377
+022 clean OK rows=378
+023 clean OK rows=377
+024 clean OK rows=378
+025 clean OK rows=378
+026 clean OK rows=377
+027 clean OK rows=377
+028 clean OK rows=378
+029 clean OK rows=377
+030 no_alt OK rows=378
+031-041 no_alt DIFERIDOS (torre silente, contingencia)
+042 degraded RETRACTADO (contaminado) rows=377
+043 degraded RETRACTADO (contaminado) rows=378
+044 degraded RETRACTADO (contaminado) rows=378
+042-044 degraded INVALIDADOS y borrados (edge B muerto sin saberlo: anuncios torre perdidos por ntfy 429; son no_alt de facto mal etiquetados)
+042 degraded INVALID:  edgeB no disponible (avail=0.49)
+043 degraded INVALID:  edgeB no disponible (avail=0.00)
+DECISION conductor (madrugada): en runs degraded/jitter el colapso in-run de B es DINAMICA REAL del stack bajo el fallo (tc mata la sesion socket.io del client 1.4.0, verificado en logs); validez por modo = B sano al inicio (avB0>=0.5) + señales de vida (avail>=0.05); tras cada tc clear se reinicia client B (receta v1 generalizada). 042(avail 0.49) y 043(0.00) del intento 2 borrados por el check antiguo; se regraban.
+042 degraded INVALID:  edgeB muerto al inicio (avB0=0.00)
+carrera dca1 (locked_iter vs discard) documentada; dca2 al desayuno
+042 degraded RETRACTADO (min-9 A) rows=377
+043 degraded INVALID:  edgeB muerto al inicio (avB0=0.00) edgeB sin vida en todo el run (avail=0.00)
+044 degraded INVALID:  edgeB muerto al inicio (avB0=0.00)
+043 degraded RETRACTADO (min-9 A) rows=377
+044 degraded RETRACTADO (min-9 A) rows=378
+045 degraded RETRACTADO (min-9 A) rows=377
+046 degraded RETRACTADO (min-9 A) rows=378
+047 degraded RETRACTADO (min-9 A) rows=378
+048 degraded RETRACTADO (min-9 A) rows=378
+049 degraded RETRACTADO (min-9 A) rows=378
+042-049 degraded (intento 4/v3) INVALIDADOS: artefacto min-9 de edge A activo (cadencia huerfana 45 min) — premisa 'A sano' rota; se regraban
+042 degraded OK rows=377
+043 degraded OK rows=377
+043 degraded OK rows=378
+044 degraded OK rows=377
+PUB_FAIL: fault applied: tc degraded hacia 192.168.1.149 (run crossing_045)
+045 degraded INVALID:  edgeB muerto al inicio (avB0=0.00) edgeB sin vida en todo el run (avail=0.00)
+=== PIVOTE DE CONDUCTOR (01:00, ~run 34) ===
+Los bloques que degradan a edge B (degraded 045-049, jitter, no_alt restantes 031-041) chocan repetidamente con la carrera dca1 (Set changed size / crash del emisor) del relay 1.4.0-dca1 — cada docker stop de B tira el dado. FIX REAL = parche dca2 (kit construido y verificado en AMBOS edges, pendiente OK de Adrian al desayuno). DECISION: esta noche solo bloques RACE-SAFE (hovering clean, ambos edges sanos, cero manipulacion de B, solo cadencia de edge-A que es inmune probada). DIFERIDO a la manana post-dca2: degraded 045-049 (5), no_alt 031-041 (11), jitter h040-049 (10) = 26 runs (~1h). Validos en disco ahora: 30 crossing clean + 030 no_alt + 042/043/044 degraded = 34.
+045 degraded INVALID:  filas=0 A no sano (0) B muerto al inicio (0) B sin vida (0)
+046 degraded INVALID:  B muerto al inicio (0.00) B sin vida (0.00)
+h000 clean INVALID:  client caido edgeB no disponible (avail=0.00)
+h001 clean INVALID:  client caido edgeB no disponible (avail=0.00)
+h002 clean INVALID:  client caido edgeB no disponible (avail=0.00)
+h003 clean INVALID:  client caido edgeB no disponible (avail=0.00)
+h000 clean OK rows=203
+h001 clean OK rows=203
+h002 clean OK rows=203
+h003 clean OK rows=202
+=== ESTADO NOCTURNO (01:25) — diseño terminal estable ===
+VALIDOS EN DISCO: 30 crossing clean (000-029) + 030 no_alt + 042/043/044 degraded + hovering en curso (h000+) = 34 base.
+HOVERING CLEAN h000-h039 EN EJECUCION (diseño v5+heal-A): torre proceso unico congelado (renace solo ante muerte verificada de su emisor), edge-A cadencia autonoma 8min (bug mp.Queue), yo heal SOLO client A por-run. h000-h003 OK. ~80 min para las 40.
+DIFERIDO A POST-DCA2 (desayuno Adrian): degraded 045-049 (5), no_alt 031-041 (11), jitter h040-049 (10) = 26 runs. El parche dca2 (carrera LockedSet) mata la clase de crash que hace inviables los bloques que degradan B a la 1am. Kit dca2 listo y verificado en ambos edges.
+LECCION CLAVE: contenedores relay corren con --rm -> NUNCA docker stop (borra); solo docker restart. Livelock B<->torre resuelto: torre solo renace ante muerte verificada; heal solo de client A. Bug 429 ntfy: bus a dieta + pub verificado; exencion de hosts pendiente OK Adrian.
+h004 clean OK rows=202
+h005 clean OK rows=202
+h006 clean OK rows=203
+h007 clean OK rows=202
+h008 clean OK rows=203
+h009 clean OK rows=203
+h010 clean OK rows=203
+h011 clean OK rows=203
+h012 clean OK rows=203
+h013 clean OK rows=203
+h014 clean OK rows=203
+h015 clean OK rows=202
+h016 clean OK rows=203
+h017 clean OK rows=202
+h018 clean OK rows=202
+h019 clean OK rows=203
+h020 clean OK rows=203
+h021 clean OK rows=202
+h022 clean OK rows=202
+h023 clean OK rows=203
+h024 clean OK rows=203
+h025 clean OK rows=203
+h026 clean OK rows=203
+h027 clean OK rows=203
+h028 clean OK rows=203
+h029 clean OK rows=202
+h030 clean OK rows=202
+h031 clean OK rows=203
+h032 clean OK rows=202
+h033 clean OK rows=202
+h034 clean INVALID: no-hover
+h035 clean INVALID: no-hover
+h036 clean INVALID: no-hover
+h037 clean INVALID: no-hover
+h034 clean OK rows=202
+h035 clean OK rows=203
+h036 clean OK rows=202
+h037 clean OK rows=203
+h038 clean OK rows=202
+h039 clean OK rows=202
+=== HITO 02:10: HOVERING 40/40 COMPLETO — 74/100 VALIDOS ===
+Inventario: 30 crossing clean + 1 no_alt(030) + 3 degraded(042/043/044) + 40 hovering clean.
+Benchmark de prueba sobre los 74 (tag partial-74): pipeline OK end-to-end. Tabla III parcial:
+  Global utility 94/15.7/100/100 | QoS hyst 94/0.1/100/100 | DCA-NS 97/0.0/0/0 | DCA-RR 97/0.0/0/100 | RTA 0/0.0/NA/100
+  Checks: RTA PHR 0 OK, DCA FCR 0 OK, baselines FCR 100 OK. Historia del paper visible en datos reales.
+PENDIENTE post-dca2: degraded 045-049 (5) + no_alt 031-041 (11) + jitter h040-049 (10) = 26.
+045 degraded OK rows=378 avA=1.00 avB=0.46
+046 degraded INVALID:  B muerto al inicio (0.00) B sin vida (0.00)
+047 degraded INVALID:  B muerto al inicio (0.00) B sin vida (0.00)
+046 degraded OK rows=377 avA=1.00 avB0=1.00 latB_post=0.840
+047 degraded OK rows=378 avA=1.00 avB0=1.00 latB_post=0.751
+048 degraded OK rows=378 avA=1.00 avB0=1.00 latB_post=0.835
+049 degraded OK rows=378 avA=1.00 avB0=1.00 latB_post=0.858
+031 no_alt OK rows=378 avA=0.86 avB=0.00
+032 no_alt OK rows=377 avA=0.85 avB=0.00
+033 no_alt OK rows=377 avA=1.00 avB=0.00
+034 no_alt OK rows=378 avA=1.00 avB=0.00
+035 no_alt OK rows=377 avA=1.00 avB=0.00
+036 no_alt OK rows=377 avA=1.00 avB=0.00
+037 no_alt OK rows=377 avA=1.00 avB=0.00
+038 no_alt OK rows=377 avA=1.00 avB=0.00
+039 no_alt OK rows=377 avA=1.00 avB=0.00
+040 no_alt OK rows=378 avA=1.00 avB=0.00
+041 no_alt OK rows=378 avA=1.00 avB=0.00
+h040 jitter INVALID: no-hover
+h041 jitter INVALID: no-hover
+h042 jitter INVALID: no-hover
+h043 jitter INVALID: no-hover
+h044 jitter INVALID: no-hover
+h045 jitter INVALID: no-hover
+h046 jitter INVALID: no-hover
+h040 jitter OK rows=202 avA=1.00 avB0=1.00 latB=0.451
+h041 jitter OK rows=203 avA=1.00 avB0=1.00 latB=0.421
+h042 jitter OK rows=203 avA=1.00 avB0=1.00 latB=0.436
+h043 jitter OK rows=202 avA=1.00 avB0=1.00 latB=0.483
+h044 jitter OK rows=202 avA=1.00 avB0=1.00 latB=0.438
+h045 jitter INVALID: no-hover
+h046 jitter INVALID: no-hover
+h045 jitter OK rows=202 avA=1.00 avB0=1.00 latB=0.425
+h046 jitter OK rows=202 avA=1.00 avB0=1.00 latB=0.467
+h047 jitter OK rows=203 avA=1.00 avB0=1.00 latB=0.448
+h048 jitter OK rows=203 avA=1.00 avB0=1.00 latB=0.445
+h049 jitter OK rows=202 avA=1.00 avB0=1.00 latB=0.441
+=== CAMPANA COMPLETA 2026-07-11 10:33 ===
+100/100 streams validos: crossing 30 clean + 12 no_alt + 8 degraded, hovering 40 clean + 10 jitter.
+Tabla III real: Global utility 74/12.8/100/100 | QoS hyst 74/0.2/100/100 | DCA-NS 98/0.0/0/0 | DCA-RR 98/0.0/0/80 | RTA 0/0.0/NA/100.
+Checks de cordura TODOS OK: RTA PHR 0, DCA FCR 0, baselines FCR 100. Historia del paper confirmada en datos reales.
+Entregables en experiments/FINAL_REPORT/: DCA_boundary_campaign_report.pdf, all_streams_consolidated.csv (28898 filas), table_iii.csv.
+Acta del bus: 661 mensajes en reproducibility/fable_bus_acta.md. Runs invalidados/regrabados durante la campana: 29 entradas de log (todos borrados y regrabados; ningun CSV parcheado a mano).

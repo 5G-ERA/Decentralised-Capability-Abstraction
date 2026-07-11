@@ -81,6 +81,16 @@ class CapabilityConfig:
         if any(a < 0 for a in self.attention):
             raise ValueError(f"{self.name}: attention weights must be >= 0")
         self.attention = [a / s for a in self.attention]
+        # freeze-file support: sub-configs may arrive as plain dicts from
+        # dca_params.json (make_dca passes **params); coerce to dataclasses
+        for fname, ftype in (("boundaries", StrictBoundaries),
+                             ("weights", ScoreWeights),
+                             ("regret", RegretConfig),
+                             ("risk", RiskConfig),
+                             ("envelope", RelaxedEnvelope)):
+            val = getattr(self, fname)
+            if isinstance(val, dict):
+                setattr(self, fname, ftype(**val))
 
 
 class LocalEvaluator:
