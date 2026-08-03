@@ -389,8 +389,9 @@ Reported because they bound what the results support, not as incidental notes.
   bank and is reported as such rather than presented as an ablation result.
 - *Development-bank scope.* All Study B results are development-bank. Nothing
   here constitutes held-out evidence, and the primary-endpoint specification is
-  still under revision following the noise-robustness finding (see
-  `deliveries/2026-08-03/`).
+  still under revision following the noise-robustness finding of §8 — D_auth
+  behaves differently above ±10% noise, which bears on how the primary endpoint
+  should be specified.
 
 ## 12. Artefact inventory
 
@@ -408,7 +409,6 @@ Reported because they bound what the results support, not as incidental notes.
 | `section_vi_v4/results/` | Every development table and its seed manifest |
 | `section_vi_v4/config/` | Frozen candidate parameters |
 | `protocol/` | Campaign protocol and per-machine operator instructions |
-| `deliveries/` | Dated supervisor deliverables |
 
 The campaign logs (~204 MB of relay and container telemetry) are retained
 offline and excluded from the repository by `.gitignore`; they are available on

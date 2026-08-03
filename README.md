@@ -71,7 +71,6 @@ the abstraction and its benchmark, `section_vi_v4/` implements E-DCA.
 | [`protocol/`](protocol/) | Campaign protocol and per-machine operator instructions |
 | [`ros2_bridge/`](ros2_bridge/) | ROS 2 Foxy nodes: stream recorder, scenario driver, preflight, netem coupler |
 | [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | **How to reproduce everything**, and the exact platform it was produced on |
-| [`deliveries/`](deliveries/) | Dated supervisor deliverables (report + cover note) |
 | [`paper/`](paper/) | Manuscript algorithm floats and suggested amendments |
 | [`section_vi_v2/`](section_vi_v2/), [`section_vi_v3/`](section_vi_v3/) | Superseded engines, kept for the record |
 
