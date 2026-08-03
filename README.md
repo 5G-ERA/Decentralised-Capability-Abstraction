@@ -25,6 +25,31 @@ services**, where quality indicators for the two edges flicker in anti-phase, a
 naive controller chatters, and — worse — keeps *certifying* whichever edge
 momentarily looks best. If the thesis works anywhere, it must work there.
 
+## Two levels of abstraction — DCA and E-DCA
+
+The manuscript develops two related levels, and the distinction runs through
+this repository:
+
+- **DCA** — *Decentralised Capability Abstraction*: a generic, interface-driven
+  governance abstraction that mathematically scopes and justifies simplification
+  across capability-owned meanings. It replaces dependence on one complete global
+  model with an envelope-bounded factorisation of capability and joint
+  interfaces. Four properties — *Contextual Span*, *Semantic Locality*, *Semantic
+  Composition* and *Authority Partitioning* — are individually necessary for the
+  envelope-wide closed-loop interface-sufficiency guarantee, and *Meta-Decision
+  Resolvability* (MDR) provides runtime reconstruction of realised decisions and
+  transitions.
+- **E-DCA** — *Experience-Grounded DCA*: realises that scoped simplification as a
+  computational abstraction of subjective experience. A Bellman-inspired
+  decomposition motivates revision through a persisted state and signed current
+  and prospective impacts, including switching consequences; the resulting
+  Subjective Experience Revision Equation recursively updates capability-relative
+  experience and derives preference among supported capabilities.
+
+So E-DCA does not replace DCA — it is what makes DCA executable. The repository
+is named for the framework and contains both: `dca/` and `experiments/` ground
+the abstraction and its benchmark, `section_vi_v4/` implements E-DCA.
+
 ## Where things are
 
 | Path | What it is |
@@ -111,10 +136,10 @@ design, and `experiments/FINAL_REPORT/` for the results.
 ### Study B — the E-DCA simulation study
 
 The manuscript has since been restructured as **"Decentralised Capability
-Abstraction for Connected Intelligence Governance" (V4)**, separating DCA as a
-theoretical abstraction (envelope, CLIS, MDR, the four responsibilities) from
-**E-DCA**, its realisation with subjective experience. Study A's engine and data
-remain valid as recorded evidence; the engine under development is E-DCA.
+Abstraction for Connected Intelligence Governance" (V4)**, which introduces the
+two levels described above. Study A's engine and data remain valid as recorded
+evidence; the engine under development is **E-DCA**, the experience-grounded
+realisation.
 
 A 1-D corridor with one antenna per edge; capabilities Local, Edge1 and Edge2;
 200 s trials with phases stable → hovering → sustained change → recovery. Six

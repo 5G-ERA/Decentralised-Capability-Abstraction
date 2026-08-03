@@ -241,8 +241,10 @@ instruction files (`protocol/AGENT_SIM_PC.md`,
 
 ## 7. What it is
 
-Study B evaluates governance decision logic in a controlled, fully-seeded
-simulation, under the v7 experimental protocol. It requires no ROS, no network
+Study B evaluates the decision logic of **E-DCA** (*Experience-Grounded DCA*,
+the experience-based realisation of the DCA abstraction) against five
+comparators, in a controlled, fully-seeded simulation under the v7 experimental
+protocol. It requires no ROS, no network
 and no hardware: pure-standard-library Python, and the complete set of results
 regenerates in under a minute on a laptop. Its purpose is to compare six
 governance methods under matched conditions, which the physical campaign cannot
