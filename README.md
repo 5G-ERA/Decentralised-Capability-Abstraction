@@ -1,17 +1,207 @@
 # Decentralised Capability Abstraction (DCA)
 
-Executable grounding of the paper **"Decentralised Capability Abstraction: A
-Computational Governance Substrate for Validity-Aware Connected
-Intelligence"** — the Regret–Risk runtime contract (Section V), the
-boundary-region benchmark (Section VI, Table III), and the full
-cloud–edge–local testing protocol on the 5G-ERA stack.
+**Executable grounding for the DCA manuscript** — the governance engines, the
+experimental protocol, the recorded data, and every script that turns that data
+into the paper's tables.
 
-Pure-stdlib Python (no dependencies) except the optional ROS 2 bridge.
+Pure-standard-library Python. No dependencies except the optional ROS 2 bridge
+(and `matplotlib` / `reportlab` if you want the figures and PDF reports).
 
-## Paper ↔ code map
+---
 
-| Paper | Code |
-|-------|------|
+## The problem in one paragraph
+
+A connected robot can offload perception or planning to nearby edge services,
+and those services can be perfectly *reachable* while being *invalid to deploy*:
+latency has drifted past the timing budget, results have gone stale, calibration
+no longer holds. Good instantaneous quality indicators (QoE) are **evidence, not
+deployment authority**. DCA formalises the missing layer — a meta-level decision
+about whether to keep the active capability, switch, fall back, ask for help,
+defer, or declare that nothing available is sufficient — and makes every such
+decision reconstructable after the fact.
+
+The sharpest test of that idea is the **boundary region between two edge
+services**, where quality indicators for the two edges flicker in anti-phase, a
+naive controller chatters, and — worse — keeps *certifying* whichever edge
+momentarily looks best. If the thesis works anywhere, it must work there.
+
+## Where things are
+
+| Path | What it is |
+|---|---|
+| [`section_vi_v4/`](section_vi_v4/) | **The engine under active development** — E-DCA, plus every development result for the v7 protocol |
+| [`experiments/`](experiments/) | The boundary-region campaign: 100 recorded streams, Table III, the final report |
+| [`dca/`](dca/) | The original governance library (Regret–Risk contract, evaluator, arbitrator, baselines, metrics) |
+| [`protocol/`](protocol/) | Campaign protocol and per-machine operator instructions |
+| [`ros2_bridge/`](ros2_bridge/) | ROS 2 Foxy nodes: stream recorder, scenario driver, preflight, netem coupler |
+| [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | **How to reproduce everything**, and the exact platform it was produced on |
+| [`deliveries/`](deliveries/) | Dated supervisor deliverables (report + cover note) |
+| [`paper/`](paper/) | Manuscript algorithm floats and suggested amendments |
+| [`section_vi_v2/`](section_vi_v2/), [`section_vi_v3/`](section_vi_v3/) | Superseded engines, kept for the record |
+
+## Quickstart
+
+**Sanity check the original contract (seconds, no ROS):**
+
+```bash
+python3 tests/test_contract.py                # contract invariants of Sec. IV-V
+python3 experiments/run_benchmark.py          # synthetic 100-trial Table III
+```
+
+**Reproduce the current study (under a minute, no ROS, no network):**
+
+```bash
+cd section_vi_v4/scripts
+python3 run_table_iii.py --n 30               # Tables II and III, six methods
+python3 run_noise_robustness.py --n 30 --check  # noise robustness, ±0…20%
+python3 run_table_v_b.py                      # Table V-B, successor witness
+python3 replay_mdr.py                         # independent MDR replay + faults
+```
+
+**Replay the recorded campaign (deterministic, from archived streams):**
+
+```bash
+python3 experiments/run_benchmark.py \
+        --streams experiments/streams_real --tag real
+cat experiments/results/real/table_iii.tex
+```
+
+The full command list, with what each script writes, is in
+[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
+
+---
+
+## Two bodies of evidence
+
+The repository contains two studies. They answer different questions, were
+produced by different means, and carry different reproducibility guarantees —
+telling them apart is the key to navigating the rest of this repository.
+
+| | **Study A — boundary-region campaign** | **Study B — E-DCA simulation study** |
+|---|---|---|
+| Question | Do the mechanisms behave as the theory predicts on *real* network data? | How do six governance methods compare under *matched, repeatable* conditions? |
+| Method | 100 physical trials on three machines, replayed offline | Seeded simulation, 200 s trials, six methods |
+| Produces | Table III of the original manuscript | Tables II–V of the restructured manuscript |
+| Reproducible here | Replay yes; re-recording needs the hardware | Completely, bit-exact |
+| Lives in | `experiments/` | `section_vi_v4/` |
+
+### Study A — the boundary-region campaign
+
+A simulated SUMMIT XL operates between two edge detection services running on
+two separate machines, over a real network. 100 immutable observation streams
+were recorded — 50 direct crossings and 50 boundary-hovering trials, across
+clean, `no_alt`, `degraded` and `jitter` conditions — and five governance
+mechanisms were then replayed **offline over the same streams**.
+
+That offline replay is the point, not a shortcut: it isolates governance logic
+from perception, navigation and networking, so any difference between mechanisms
+comes from the decision logic alone. The campaign's success criterion was
+therefore the **integrity of the data**, explicitly not making any mechanism look
+good.
+
+The result reproduces every qualitative prediction of the theory: the
+QoE-authority baselines falsely certify boundary operation 100% of the time and
+chatter; runtime assurance is purely reactive; both DCA variants never falsely
+certify, suppress micro-chattering entirely, and hand off proactively in 98% of
+crossings.
+
+Start with [`protocol/TESTING_PROTOCOL.md`](protocol/TESTING_PROTOCOL.md) for the
+design, and `experiments/FINAL_REPORT/` for the results.
+
+### Study B — the E-DCA simulation study
+
+The manuscript has since been restructured as **"Decentralised Capability
+Abstraction for Connected Intelligence Governance" (V4)**, separating DCA as a
+theoretical abstraction (envelope, CLIS, MDR, the four responsibilities) from
+**E-DCA**, its realisation with subjective experience. Study A's engine and data
+remain valid as recorded evidence; the engine under development is E-DCA.
+
+A 1-D corridor with one antenna per edge; capabilities Local, Edge1 and Edge2;
+200 s trials with phases stable → hovering → sustained change → recovery. Six
+methods are compared on matched trajectories: QoE-Max, fixed-utility, three
+E-DCA ablations, and a shared global-state predictor.
+
+Everything is generated by named scripts into machine-readable CSVs from a frozen
+configuration — **manual transcription into the manuscript is prohibited by the
+protocol**. Seeds are derived by SHA-256 so runs reproduce across processes and
+machines.
+
+## Project status
+
+**Development-side work for the v7 protocol is complete:** Tables II and III for
+all six methods, the speed sweep and crossover analysis, the transfer-margin
+boundary study, noise robustness from ±0 to ±20%, the suppression attribution,
+the counterfactual-horizon evidence, and Table V-B (the controlled successor
+witness with four versioned representation projections).
+
+**The held-out evaluation bank (seeds 9000–9299) has never been executed.** It
+stays that way until the development parameters are signed off and the
+configuration is frozen, per the protocol's gate. Everything in
+`section_vi_v4/results/` is development-bank evidence, and the two tables that
+depend on held-out data are absent rather than provisional.
+
+Latest deliverable: [`deliveries/2026-08-03/`](deliveries/2026-08-03/) — the
+noise-robustness extension and the remaining development results, with the open
+decisions listed in its cover note.
+
+## Reproducibility
+
+[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) is the dedicated specification, and
+the right entry point for anyone auditing the work. It covers:
+
+- the **experimental platform** — three machines, their roles, wired network
+  topology, and the mandatory DDS domain isolation that makes the fault modes
+  meaningful;
+- the **software stack** with versions, and precisely which 5G-ERA components
+  were in the loop (relay network application, object-detection NetApp, in direct
+  mode) and which were **not** (the middleware Task Planner, blocked by a known
+  defect) — so no reader infers the campaign validates the orchestration path;
+- the **experimental design**, fault modes and per-mode trial counts;
+- the **calibration and freeze procedure**, with SHA-256 pins of the frozen
+  artefacts;
+- the **determinism guarantees**, seed banks and held-out gate of Study B;
+- the exact **commands** that regenerate every table;
+- the **known deviations and threats to validity**.
+
+Two verification procedures are built into the code rather than performed by
+hand. `run_noise_robustness.py --check` re-derives overlapping sweep cells and
+asserts they reproduce the archived results exactly. `replay_mdr.py` is an
+independent replayer that consumes only the persisted decision record and the
+frozen mappings, checks nine invariants at 1e-6 tolerance, and injects 25 fault
+types across four classes — it caught a real engine defect during development.
+
+## Key ideas, and where they live in the code
+
+- **QoE is evidence, not authority.** Baselines treat quality indicators as
+  deployment authority; DCA certifies claims through a regime progression
+  (reserve → margin → relaxed envelope) and records *why* each decision was
+  permitted, as reason codes plus replayable logs.
+- **Regret** (Principle 2) is computed from the governance history itself —
+  switch-over, margin collapse, fallback: *"if I switch a couple of times very
+  fast I will have regret"*.
+- **Risk** (Principle 3) is observable contextual strain, including the
+  semantic-map problematic-zone prior: *"the prior knowledge can actually solve
+  the unexpected"*.
+- **Relaxed stability** requires *sustained* envelope exceedance — transient
+  spikes are tolerated; the defensive relaxed selection is argmin tension within
+  a calibrated stability band; re-entry from GovernanceResponse requires a
+  recovered strict set. These three refinements are documented at the point of
+  implementation and as suggested manuscript amendments in
+  [`paper/README.md`](paper/README.md).
+- **SCR (Service Continuity Ratio)** is reported alongside the manuscript's three
+  metrics because PHR/MOS/FCR share a blind spot: a policy that retreats to
+  fallback immediately and never returns scores a perfect 100/0/0 while
+  delivering zero edge service. SCR is what separates DCA-RR from the maximally
+  conservative DCA-NS at equal FCR.
+- **Calibration is data, not code.** All arbitration thresholds live in
+  [`experiments/config/dca_params.json`](experiments/config/dca_params.json) and
+  are frozen before any benchmark run; the E-DCA equivalent is
+  [`section_vi_v4/config/frozen_candidate_v1.json`](section_vi_v4/config/frozen_candidate_v1.json).
+
+### Manuscript ↔ code (original engine, Study A)
+
+| Manuscript | Code |
+|---|---|
 | Claims `z_it`, `kappa_t`, `Log_t`, reason codes `eta` (Sec. V-A/V-F) | [`dca/types.py`](dca/types.py) |
 | **Principle 2** — Regret `zeta^G`, corrected `tau~`, budget `eps` (Sec. V-B) | [`dca/regret.py`](dca/regret.py) |
 | Local QoE reserve `rhoQ`, strict gate, score `S` (Sec. V-C/V-D) | [`dca/evaluator.py`](dca/evaluator.py) |
@@ -20,135 +210,38 @@ Pure-stdlib Python (no dependencies) except the optional ROS 2 bridge.
 | GovernanceResponse + priority order (Sec. V-F/V-G) | [`dca/arbitrator.py`](dca/arbitrator.py) |
 | DCA-NS / DCA-RR variants, `e→Q→Z→B→kappa→d→Log` schema (Sec. IV-F, VI-D) | [`dca/governor.py`](dca/governor.py) |
 | Baselines: global utility, QoS hysteresis, runtime assurance (Sec. VI-D) | [`dca/baselines.py`](dca/baselines.py) |
-| PHR / MOS / FCR (Sec. VI-F) + proposed SCR (service continuity) | [`dca/metrics.py`](dca/metrics.py) |
+| PHR / MOS / FCR (Sec. VI-F) + proposed SCR | [`dca/metrics.py`](dca/metrics.py) |
 | Table III generator (same streams for all mechanisms, Sec. VI-E) | [`experiments/run_benchmark.py`](experiments/run_benchmark.py) |
-| **Algorithm floats for the manuscript (Principles 2 & 3)** | [`paper/algorithm_principle2.tex`](paper/algorithm_principle2.tex), [`paper/algorithm_principle3.tex`](paper/algorithm_principle3.tex) |
+| Algorithm floats for the manuscript | [`paper/algorithm_principle2.tex`](paper/algorithm_principle2.tex), [`paper/algorithm_principle3.tex`](paper/algorithm_principle3.tex) |
 
-## Quickstart (2 minutes, no ROS needed)
+### Manuscript ↔ code (E-DCA, Study B)
 
-```bash
-python3 tests/test_contract.py          # 10 contract invariants of Sec. IV-V
-python3 experiments/run_benchmark.py    # synthetic 100-trial Table III
-cat experiments/results/synthetic/table_iii.tex      # paper 3-column format
-cat experiments/results/synthetic/table_iii_scr.tex  # + proposed SCR column
-```
+| Manuscript | Code |
+|---|---|
+| World, trajectories, subjective experience (SRE), prospective Risk, shared arbiter | [`section_vi_v4/scripts/edca_core.py`](section_vi_v4/scripts/edca_core.py) |
+| Table II (design record) and Table III (six methods) | [`section_vi_v4/scripts/run_table_iii.py`](section_vi_v4/scripts/run_table_iii.py) |
+| Speed sweep and crossover analysis | [`section_vi_v4/scripts/run_speed_sweep.py`](section_vi_v4/scripts/run_speed_sweep.py) |
+| Transfer-margin boundary study | [`section_vi_v4/scripts/run_margin_boundary.py`](section_vi_v4/scripts/run_margin_boundary.py) |
+| Noise robustness, ±0…20% | [`section_vi_v4/scripts/run_noise_robustness.py`](section_vi_v4/scripts/run_noise_robustness.py) |
+| Attribution of transfer suppression | [`section_vi_v4/scripts/run_suppression_attribution.py`](section_vi_v4/scripts/run_suppression_attribution.py) |
+| Counterfactual-horizon evidence | [`section_vi_v4/scripts/run_cf_horizon.py`](section_vi_v4/scripts/run_cf_horizon.py) |
+| Table V-B, controlled successor witness | [`section_vi_v4/scripts/run_table_v_b.py`](section_vi_v4/scripts/run_table_v_b.py) |
+| MDR replay and fault injection (Table V-A machinery) | [`section_vi_v4/scripts/replay_mdr.py`](section_vi_v4/scripts/replay_mdr.py) |
 
-The synthetic run validates the entire pipeline (stream schema → mechanisms
-→ metrics → LaTeX table).  It is clearly tagged SYNTHETIC; the real Table
-III comes from the recording campaign below.
+## Working conventions
 
-## Real-data campaign (Gazebo Summit XL + 5G-ERA relay, 3 PCs)
+These are enforced, not aspirational, and they are why the results can be
+audited:
 
-Everything needed to produce the paper's Table III with real streams:
-
-1. **[`protocol/TESTING_PROTOCOL.md`](protocol/TESTING_PROTOCOL.md)** — the
-   campaign design: architecture, calibration phases, the 50+50 run plan
-   with fault-injection modes, integrity rules, Table III generation.
-2. Per-PC operator instructions (written for the Claude agents on each PC):
-   - [`protocol/AGENT_SIM_PC.md`](protocol/AGENT_SIM_PC.md) — simulation PC
-     (Foxy + Gazebo + relay clients + scenario driver + recorder)
-   - [`protocol/AGENT_MIDDLEWARE_PC_A.md`](protocol/AGENT_MIDDLEWARE_PC_A.md) — edge A (healthy reference)
-   - [`protocol/AGENT_MIDDLEWARE_PC_B.md`](protocol/AGENT_MIDDLEWARE_PC_B.md) — edge B (fault injection)
-3. ROS 2 bridge (Foxy-compatible, rclpy + stdlib only):
-   - [`ros2_bridge/dca_stream_recorder.py`](ros2_bridge/dca_stream_recorder.py) — records the benchmark stream schema from `/odom` + per-edge result topics
-   - [`ros2_bridge/dca_scenario_driver.py`](ros2_bridge/dca_scenario_driver.py) — executes crossing / hovering scenarios over `/cmd_vel`
-
-The recorded CSVs replay through the SAME benchmark code as the synthetic
-ones: `python3 experiments/run_benchmark.py --streams experiments/streams_real --tag real`.
-
-## Current state — E-DCA (paper V4) supersedes the engine above
-
-The paper has since been restructured as **"Decentralised Capability Abstraction
-for Connected Intelligence Governance" (V4)**, which separates DCA as a theoretical
-abstraction (envelope, CLIS, MDR, the four responsibilities) from **E-DCA**, its
-realisation with subjective experience. The sections above describe the ORIGINAL
-engine and the v1 boundary campaign; both remain valid as recorded evidence, but
-the engine under active development is the one below.
-
-```
-section_vi_v4/     current E-DCA engine + all v7-protocol development results
-section_vi_v3/     superseded: additive controller (v3) and multiplicative Regret-Risk (v5)
-section_vi_v2/     superseded: 9-comparator replay engine
-experiments/       v1 boundary campaign: 100 real streams, Table III, final report
-deliveries/        what has been handed to the supervisor, dated
-```
-
-`section_vi_v4/` is pure-stdlib Python, deterministic, and runs in under a minute:
-
-```bash
-cd section_vi_v4/scripts
-python3 run_table_iii.py --n 30                 # Tables II and III, six methods
-python3 run_noise_robustness.py --n 30 --check  # noise robustness, +-0..20%
-python3 run_suppression_attribution.py --n 30   # transfer-suppression attribution (s7.3)
-python3 run_cf_horizon.py --n 30                # counterfactual horizon evidence (s11)
-python3 run_table_v_b.py                        # Table V-B, controlled successor witness
-python3 replay_mdr.py                           # independent MDR replay + fault injection
-python3 make_noise_report.py                    # rebuild the report PDF from the CSVs
-```
-
-Every table is generated into a machine-readable CSV by a named script from the
-frozen configuration — the protocol forbids manual transcription. Sub-stream seeds
-are derived with sha256, so runs are reproducible across processes and machines.
-
-**The held-out evaluation bank (seeds 9000-9299) has never been executed.** It stays
-that way until the development parameters are signed off and the configuration is
-frozen, per the protocol's gate. Everything currently in `section_vi_v4/results/`
-is development-bank evidence.
-
-Latest supervisor deliverable: [`deliveries/2026-08-03/`](deliveries/2026-08-03/) —
-noise robustness at +-10/20%, Tables II and III, the suppression attribution, the
-counterfactual-horizon evidence and Table V-B, with the open decisions listed in
-the cover note.
-
-## Reproducibility
-
-**[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)** is the dedicated specification:
-the experimental platform (three machines, their roles, network topology and DDS
-isolation), the full software stack with versions, which 5G-ERA components were
-in the loop and which were not, the experimental design and fault modes, the
-calibration and freeze procedure with SHA-256 pins, the determinism guarantees of
-the simulation study, the exact commands that regenerate every table, and the
-known deviations and threats to validity.
-
-Two bodies of evidence with different reproducibility properties are documented
-separately: the **physical boundary-region campaign** (100 recorded streams,
-replayed offline — the replay reproduces from this repository alone; re-recording
-needs the hardware) and the **E-DCA simulation study** (fully seeded, bit-exact,
-regenerates in under a minute with no ROS and no network).
-
-Two verification procedures are built into the code rather than performed by
-hand: `run_noise_robustness.py --check` re-derives overlapping sweep cells and
-asserts they reproduce the archived results exactly, and `replay_mdr.py` is an
-independent replayer that consumes only the persisted decision record and checks
-nine invariants under injected faults.
-
-## Design notes
-
-- **QoE is evidence, not authority**: baselines treat quality indicators as
-  deployment authority; DCA certifies claims (reserve → margin → relaxed
-  envelope) and records WHY each decision was made (reason codes + JSONL
-  replay logs).
-- **Regret** (Principle 2) is computed from the governance history itself
-  (switch-over, margin collapse, fallback) — "if I switch a couple of times
-  very fast I will have regret".
-- **Risk** (Principle 3) is observable contextual strain, including the
-  semantic-map problematic-zone prior — "the prior knowledge can actually
-  solve the unexpected".
-- Relaxed-stability violations require SUSTAINED envelope exceedance
-  (transient spikes are tolerated); the defensive relaxed selection is
-  argmin tension with a calibrated stability band delta_RS; re-entry from
-  GovernanceResponse requires a recovered strict set.  All three refinements
-  are documented at the point of implementation and as suggested paper
-  amendments in [`paper/README.md`](paper/README.md).
-- **SCR (Service Continuity Ratio)** is emitted alongside the paper's three
-  metrics: PHR/MOS/FCR share a blind spot (a policy that retreats to
-  fallback immediately and never returns scores a perfect 100/0/0 while
-  delivering zero edge service).  SCR = fraction of the hover window with an
-  edge capability actually deployed; it is what separates DCA-RR (99%) from
-  the maximally conservative DCA-NS (0%) at equal FCR.
-- All arbitration calibration (theta_S, delta_RS, L_G) is freezable in
-  [`experiments/config/dca_params.json`](experiments/config/dca_params.json)
-  — no code edits during a campaign.
+1. **Recorded data is immutable.** A run that violated a precondition was deleted
+   and re-recorded, never repaired.
+2. **Calibration is frozen before evaluation**, and pinned by hash. No code or
+   configuration changes after the freeze line.
+3. **Tables are generated, never transcribed.** Every published number comes from
+   a CSV written by a named script.
+4. **Held-out data stays held out** until the configuration is frozen.
+5. **Seeds are derived deterministically** (SHA-256, never a per-process hash),
+   and every sweep emits a seed manifest.
 
 ## Related 5G-ERA repositories
 
