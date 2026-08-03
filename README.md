@@ -162,24 +162,6 @@ configuration — **manual transcription into the manuscript is prohibited by th
 protocol**. Seeds are derived by SHA-256 so runs reproduce across processes and
 machines.
 
-## Project status
-
-**Development-side work for the v7 protocol is complete:** Tables II and III for
-all six methods, the speed sweep and crossover analysis, the transfer-margin
-boundary study, noise robustness from ±0 to ±20%, the suppression attribution,
-the counterfactual-horizon evidence, and Table V-B (the controlled successor
-witness with four versioned representation projections).
-
-**The held-out evaluation bank (seeds 9000–9299) has never been executed.** It
-stays that way until the development parameters are signed off and the
-configuration is frozen, per the protocol's gate. Everything in
-`section_vi_v4/results/` is development-bank evidence, and the two tables that
-depend on held-out data are absent rather than provisional.
-
-Latest deliverable: [`deliveries/2026-08-03/`](deliveries/2026-08-03/) — the
-noise-robustness extension and the remaining development results, with the open
-decisions listed in its cover note.
-
 ## Reproducibility
 
 [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) is the dedicated specification, and
