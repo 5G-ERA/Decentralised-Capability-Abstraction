@@ -1,0 +1,347 @@
+{
+  "bank": "eval",
+  "substrate": "V13 Regret-Risk (Protocol v5)",
+  "params": {
+    "alpha_E": 0.5,
+    "alpha_sigma": 0.15,
+    "kappa": 0.5,
+    "nu": 0.1,
+    "dt": 0.5,
+    "E_lock": 0.25,
+    "d_switch": 2.0,
+    "lock_s": 2.0,
+    "L_subject": "incumbent",
+    "eta": 1.0,
+    "b_s": 0.3,
+    "tau_s": 10.0,
+    "b_c": 0.3,
+    "map_a": 3.5,
+    "map_b": 1.7,
+    "map_scale": 0.35,
+    "sigma_q": 0.2,
+    "w_B": 0.45,
+    "x_B": 0.0,
+    "fs": 10.0,
+    "warm_min_batches": 2,
+    "WQ": 4,
+    "WR": 4.0,
+    "tau_H": 12.0,
+    "beta_H": 0.9,
+    "rH_cap": 2.5,
+    "theta_S": 0.0,
+    "theta_R": 0.0,
+    "c_opp_scale": 0.25,
+    "c_acq": 0.05,
+    "c_min": 0.0,
+    "rC_risky": 1.4,
+    "rC_supp": 0.7,
+    "rHC_lo": 0.5,
+    "rHC_hi": 3.0,
+    "supp_dwell": 4.0,
+    "h_hyst": 0.06,
+    "su_abstain": 0.55,
+    "eps_C": 0.001
+  },
+  "scenarios": {
+    "crossing": {
+      "n_trajectories": 60,
+      "precision_reached": true,
+      "paired": {
+        "DCA-C-DCA-S": {
+          "dQoE": 0.0,
+          "hw_qoe": 0.0,
+          "dSwitch": 0,
+          "hw_switch": 0.0
+        },
+        "DCA-S-QoE-Hyst": {
+          "dQoE": -0.024154827814032723,
+          "hw_qoe": 0.000564778951108596,
+          "dSwitch": 0,
+          "hw_switch": 0.0
+        }
+      },
+      "table": {
+        "Utility": {
+          "mean_qoe": 0.9244314613489347,
+          "p10": 0.8030126607347823,
+          "worst_decile": 0.5120932143926398,
+          "cum_regret": 1.1259005834542264,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "context_interventions": 0
+        },
+        "QoE-Hyst": {
+          "mean_qoe": 0.9214884425431119,
+          "p10": 0.7686541913891479,
+          "worst_decile": 0.4948965712002299,
+          "cum_regret": 1.243621335687137,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "context_interventions": 0
+        },
+        "RTA": {
+          "mean_qoe": 0.8555796968075605,
+          "p10": 0.5480732661374892,
+          "worst_decile": 0.37755444697647134,
+          "cum_regret": 3.8799711651091933,
+          "ordinary_switches": 0,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.051666666666666666,
+          "context_interventions": 0
+        },
+        "SU-A": {
+          "mean_qoe": 0.9255606016991639,
+          "p10": 0.8153333580106136,
+          "worst_decile": 0.5199974358806394,
+          "cum_regret": 1.0807349694450576,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "context_interventions": 0
+        },
+        "DCA-S": {
+          "mean_qoe": 0.8973336147290792,
+          "p10": 0.6406489971622431,
+          "worst_decile": 0.43262970779631765,
+          "cum_regret": 2.209814448248447,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "context_interventions": 0
+        },
+        "DCA-C": {
+          "mean_qoe": 0.8973336147290792,
+          "p10": 0.6406489971622431,
+          "worst_decile": 0.43262970779631765,
+          "cum_regret": 2.209814448248447,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "context_interventions": 0
+        }
+      },
+      "acceptance": {
+        "H2 clean crossing hands over (DCA-S ordinary)": {
+          "value": 1.0,
+          "pass": true
+        },
+        "H4 strict identity DCA-S==DCA-C (clean crossing)": {
+          "value": 1.0,
+          "pass": true
+        },
+        "H7 no safety event in ordinary history (local_while_safe==0)": {
+          "value": 0,
+          "pass": true
+        }
+      },
+      "mean_context_occupancy": 0.0,
+      "mean_rH_peak_DCA-S": 1.0
+    },
+    "hover": {
+      "n_trajectories": 60,
+      "precision_reached": true,
+      "paired": {
+        "DCA-C-DCA-S": {
+          "dQoE": 0.00016365771600612515,
+          "hw_qoe": 0.00024576462559761114,
+          "dSwitch": 0,
+          "hw_switch": 0.0
+        },
+        "DCA-S-QoE-Hyst": {
+          "dQoE": -0.05143277465419618,
+          "hw_qoe": 0.005903129732410485,
+          "dSwitch": -0.7833333333333333,
+          "hw_switch": 0.24692109339898122
+        }
+      },
+      "table": {
+        "Utility": {
+          "mean_qoe": 0.7726943683557302,
+          "p10": 0.2600883293854371,
+          "worst_decile": 0.2530638245879195,
+          "cum_regret": 6.123653934589218,
+          "ordinary_switches": 5.166666666666667,
+          "rapid_reversals": 0.03333333333333333,
+          "lock_occupancy": 0.17208333333333334,
+          "context_interventions": 0
+        },
+        "QoE-Hyst": {
+          "mean_qoe": 0.7647765065530954,
+          "p10": 0.2661093745832605,
+          "worst_decile": 0.2538945594805664,
+          "cum_regret": 6.598725642747304,
+          "ordinary_switches": 5.033333333333333,
+          "rapid_reversals": 0.016666666666666666,
+          "lock_occupancy": 0.16805555555555557,
+          "context_interventions": 0
+        },
+        "RTA": {
+          "mean_qoe": 0.7523065220233791,
+          "p10": 0.5779796792288289,
+          "worst_decile": 0.5643527465114453,
+          "cum_regret": 7.346924714530288,
+          "ordinary_switches": 0,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "SU-A": {
+          "mean_qoe": 0.7719956222442474,
+          "p10": 0.2600883293854371,
+          "worst_decile": 0.2530638245879195,
+          "cum_regret": 6.165578701278182,
+          "ordinary_switches": 5.416666666666667,
+          "rapid_reversals": 0.26666666666666666,
+          "lock_occupancy": 0.1802777777777778,
+          "context_interventions": 0
+        },
+        "DCA-S": {
+          "mean_qoe": 0.7133437318988992,
+          "p10": 0.273118514124905,
+          "worst_decile": 0.2573977464069091,
+          "cum_regret": 9.684692121999074,
+          "ordinary_switches": 4.25,
+          "rapid_reversals": 0.016666666666666666,
+          "lock_occupancy": 0.1411111111111111,
+          "context_interventions": 0
+        },
+        "DCA-C": {
+          "mean_qoe": 0.7135073896149053,
+          "p10": 0.273118514124905,
+          "worst_decile": 0.2573977464069091,
+          "cum_regret": 9.674872659038707,
+          "ordinary_switches": 4.25,
+          "rapid_reversals": 0.016666666666666666,
+          "lock_occupancy": 0.1411111111111111,
+          "context_interventions": 0.03333333333333333
+        }
+      },
+      "acceptance": {
+        "H3 r^H activates (peak>1.05 majority)": {
+          "value": 0.75,
+          "pass": true
+        },
+        "DCA-S more stable than QoE-Hyst (fewer switches)": {
+          "value": 0.7833333333333332,
+          "pass": true
+        },
+        "DCA-S more stable than Global Utility": {
+          "value": 0.916666666666667,
+          "pass": true
+        },
+        "H7 no safety event in ordinary history (local_while_safe==0)": {
+          "value": 0,
+          "pass": true
+        }
+      },
+      "mean_context_occupancy": 0.5368055555555555,
+      "mean_rH_peak_DCA-S": 1.3708746041962865
+    },
+    "hover_depart": {
+      "n_trajectories": 80,
+      "precision_reached": true,
+      "paired": {
+        "DCA-C-DCA-S": {
+          "dQoE": 0.0024811738743562156,
+          "hw_qoe": 0.0008657220744419398,
+          "dSwitch": 0,
+          "hw_switch": 0.0
+        },
+        "DCA-S-QoE-Hyst": {
+          "dQoE": -0.03844722076512245,
+          "hw_qoe": 0.004397338495280167,
+          "dSwitch": -0.5,
+          "hw_switch": 0.2259629184320496
+        }
+      },
+      "table": {
+        "Utility": {
+          "mean_qoe": 0.8261243125641031,
+          "p10": 0.4103729800659325,
+          "worst_decile": 0.29804831409740296,
+          "cum_regret": 4.946242611053112,
+          "ordinary_switches": 4.1625,
+          "rapid_reversals": 0.0125,
+          "lock_occupancy": 0.105390625,
+          "context_interventions": 0
+        },
+        "QoE-Hyst": {
+          "mean_qoe": 0.8206697357856049,
+          "p10": 0.4089419990889242,
+          "worst_decile": 0.30102216456633457,
+          "cum_regret": 5.382608753332971,
+          "ordinary_switches": 4.1125,
+          "rapid_reversals": 0.0125,
+          "lock_occupancy": 0.104140625,
+          "context_interventions": 0
+        },
+        "RTA": {
+          "mean_qoe": 0.7691674042879718,
+          "p10": 0.5769273614155727,
+          "worst_decile": 0.522942180228997,
+          "cum_regret": 9.502795273143624,
+          "ordinary_switches": 0,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.011640625,
+          "context_interventions": 0
+        },
+        "SU-A": {
+          "mean_qoe": 0.8214072853663901,
+          "p10": 0.3642676837075893,
+          "worst_decile": 0.2854526401429944,
+          "cum_regret": 5.32360478687016,
+          "ordinary_switches": 4.7125,
+          "rapid_reversals": 0.525,
+          "lock_occupancy": 0.11890625,
+          "context_interventions": 0
+        },
+        "DCA-S": {
+          "mean_qoe": 0.7822225150204825,
+          "p10": 0.405837215529613,
+          "worst_decile": 0.30177418743859313,
+          "cum_regret": 8.458386414542769,
+          "ordinary_switches": 3.6125,
+          "rapid_reversals": 0.0125,
+          "lock_occupancy": 0.09125,
+          "context_interventions": 0
+        },
+        "DCA-C": {
+          "mean_qoe": 0.7847036888948387,
+          "p10": 0.4061668322032237,
+          "worst_decile": 0.30181905758384114,
+          "cum_regret": 8.259892504594273,
+          "ordinary_switches": 3.6125,
+          "rapid_reversals": 0.0125,
+          "lock_occupancy": 0.09125,
+          "context_interventions": 0.3625
+        }
+      },
+      "acceptance": {
+        "H3 r^H activates (peak>1.05 majority)": {
+          "value": 0.6125,
+          "pass": true
+        },
+        "DCA-S more stable than QoE-Hyst (fewer switches)": {
+          "value": 0.5,
+          "pass": true
+        },
+        "DCA-S more stable than Global Utility": {
+          "value": 0.5499999999999998,
+          "pass": true
+        },
+        "H6 persistent acquisition (DCA-S acquires departure)": {
+          "value": 1.0,
+          "pass": true
+        },
+        "H7 no safety event in ordinary history (local_while_safe==0)": {
+          "value": 0,
+          "pass": true
+        }
+      },
+      "mean_context_occupancy": 0.340546875,
+      "mean_rH_peak_DCA-S": 1.2229450319693187
+    }
+  }
+}

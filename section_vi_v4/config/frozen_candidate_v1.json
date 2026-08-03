@@ -1,0 +1,49 @@
+{
+  "controller_version": "edca_v4_dev_candidate_2026-07-29",
+  "normative_source": "Paper V4 (Connected Intelligence Governance) Sec VI + E-DCA Experimental Protocol v4 (28-jul-2026)",
+  "status": "CANDIDATE — selected on dev bank (seeds 1000-1229), pending Renxi review; held-out bank 9000-9299 untouched; 30-jul Option A adopted (hover_amp 0.6 m, high family 4 s)",
+  "params": {
+    "alpha_X": 0.15,
+    "eps_sw": 0.10,
+    "T_K": 4.0,
+    "W_R": 6,
+    "X0": 0.5,
+    "gs_slope_w": 4,
+    "gs_horizon": 6,
+    "tie_tol": 1e-9,
+    "hover_amp": 0.6
+  },
+  "frozen_by_protocol": {
+    "governance_interval_s": 1.0,
+    "q_hard": 0.2, "q_soft": 0.5, "q_local": 0.25,
+    "lock_s": 2.0, "q_switch": 0.25,
+    "p_next": 0.3, "broader_region_rel": 0.2,
+    "regret_window_primary": 6, "regret_window_sensitivity": [3, 12],
+    "X0_primary": 0.5, "X0_sensitivity": 1.0,
+    "held_out_bank": "300 x 200 s (100 normal / 100 high_freq / 100 low_freq), seeds 9000-9299"
+  },
+  "dev_candidates_frozen_here": {
+    "noise_process": "iid uniform ±5% per edge per boundary",
+    "world": "1-D corridor L=20 m, antennas at 0/20, b_map = 12 - 0.8*d (Mbps)",
+    "trajectory": "phases stable 40-60 s / hovering 50-70 s / change 40-60 s / recovery; speed 0.4-0.6 m/s; hover amp 0.6 m fixed for all families (v7 Option A, 30-jul — real-robot drivable; legacy 1-2 m draw still consumed for RNG-stream stability); hover period labelled T_half (full sine period, crossings every T_half/2): normal 20 s / high 4 s / low 40 s (±15%); extreme 3 s = simulation-only diagnostic",
+    "hard_support_uncertainty": "gate on current-snapshot observed QoE",
+    "p_next_speed_conditioning": "not applied (no material speed effect observed on dev bank)",
+    "global_state_model": "windowed-QoE linear-drift central predictor, slope window 4, horizon 6, lock realised in-horizon, further-switch expectation p_next*B (declared in edca_core.GlobalState docstring)"
+  },
+  "selection_rule": "min (switches + 10*lock_occupancy) s.t. mean response_delay <= 10 s and mean fp <= 0.2 (23/27 configs feasible)",
+  "dev_evidence": {
+    "grid": "../results/calibration_grid.json",
+    "matrix": "../results/dev_matrix_selected.json",
+    "ablation_ordering": "full 4.61 < no_context 5.02 < no_persistence 5.69 mean switches (dev, n=30/family, deterministic seeds)",
+    "determinism_note": "sub-stream seeds derived via sha256 (derive_seed) — tuple-seeded Random was per-process randomised and has been eliminated; grid regenerated 29-jul",
+    "risk_diagnostics": "median X_real(alt)=0.250 IQR[0.053,0.257]; K_base median 0 IQR[0,0.0035]; zero-risk 38.3%; raw-preference transfers suppressed by Risk+margin 89.0%; T_K selected from grid performance, NOT from an assumed X=0.5 reference (protocol s13)"
+  },
+  "open_for_renxi": [
+    "sign-off alpha_X / eps_sw / T_K before held-out evaluation",
+    "paper eq 26 initialises X=1 but protocol/Table II say primary X0=0.5 (sensitivity 1.0) — confirm",
+    "docx header says 'Draft v3 for implementation review' but filename is v4 — confirm version",
+    "global-state model spec declared by us (freeze register said Open) — confirm or replace",
+    "evaluator conventions to ratify: reversal/migration window 10 s, inferior-placement margin 0.1, delay = first boundary with authority == persistent preferred after change onset",
+    "external counterfactual validation (s22) still Open"
+  ]
+}

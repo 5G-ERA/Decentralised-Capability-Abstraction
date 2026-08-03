@@ -1,0 +1,12 @@
+{
+  "tag": "C3_proposed_relaxed_proposed_qoelinear_5hz",
+  "calibration": "C3",
+  "contract": "proposed",
+  "overlap_rule": "proposed",
+  "rate_hz": 5,
+  "n_crossing": 50,
+  "n_hover": 50,
+  "overlap_tick_fraction": 0.37400512146169285,
+  "UC": 1.0,
+  "UC_pairs": 57796
+}

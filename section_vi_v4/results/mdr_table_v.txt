@@ -1,0 +1,36 @@
+valid-record replay: 90/90 trials clean, 18000 records, 0 violations
+
+Table V — MDR conformance and injected-fault detection
+  record class                 n  detected    rate
+  valid records            18000     18000   1.000
+  configuration              360       360   1.000
+      corrupted_config_hash                     60/60
+      wrong_alpha_X                             60/60
+      wrong_contract_version                    60/60
+      wrong_margin                              60/60
+      wrong_qoe_mapping_version                 60/60
+      wrong_risk_horizon                        60/60
+  evidence_support           300       300   1.000
+      changed_noise_seed                        60/60
+      noise_outside_declared_bound              60/60
+      stale_evidence                            60/60
+      swapped_edge_maps                         60/60
+      unsupported_selection                     60/60
+  experience_impact          540       540   1.000
+      altered_prior_X                           60/60
+      altered_window_member                     60/60
+      lock_in_regret_and_risk_same_boundary     60/60
+      persisted_X_dec                           60/60
+      risk_applied_to_incumbent                 60/60
+      risk_from_fixed_soft_reference            60/60
+      risk_from_incumbent                       60/60
+      risk_from_other                           60/60
+      risk_from_previous                        60/60
+  authority_transition       224       224   1.000
+      altered_successor_state                   60/60
+      margin_retention_overridden               44/44
+      omitted_lock                              60/60
+      successor_identifier_mismatch             60/60
+
+  strata covered (family, incumbent, target, B, locked): 31
+  wrote ../results/mdr_table_v.json

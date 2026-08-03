@@ -1,0 +1,1 @@
+﻿APLICADO 2026-07-11 ~09:01 (OK explicito de Adrian via sim-pc, msg qJTDdmL1dPSo). Imagen 1.4.0-dca2 verificada (ambos parches presentes) y relay recreado epoch 1783743662. Rollback si hiciera falta: recrear con 1.4.0-dca1.

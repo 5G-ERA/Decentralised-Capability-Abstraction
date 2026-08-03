@@ -1,0 +1,479 @@
+{
+  "bank": "eval",
+  "params": {
+    "alpha_E": 0.5,
+    "alpha_sigma": 0.15,
+    "kappa": 0.5,
+    "nu": 0.1,
+    "dt": 0.5,
+    "E_lock": 0.25,
+    "d_switch": 2.0,
+    "lock_s": 2.0,
+    "L_subject": "incumbent",
+    "eta": 1.0,
+    "b_s": 0.3,
+    "tau_s": 10.0,
+    "b_c": 0.3,
+    "map_a": 3.5,
+    "map_b": 1.7,
+    "map_scale": 0.35,
+    "sigma_q": 0.2,
+    "w_B": 0.45,
+    "x_B": 0.0,
+    "fs": 10.0,
+    "warm_min_batches": 2
+  },
+  "scenarios": {
+    "crossing": {
+      "n_trajectories": 60,
+      "precision_reached": true,
+      "paired": {
+        "DCA-C-DCA-S": {
+          "dQoE": 0.0,
+          "hw_qoe": 0.0,
+          "dSwitch": 0,
+          "hw_switch": 0.0
+        },
+        "DCA-S-QoE": {
+          "dQoE": 0.0,
+          "hw_qoe": 0.0,
+          "dSwitch": 0,
+          "hw_switch": 0.0
+        }
+      },
+      "table": {
+        "QoE": {
+          "mean_qoe": 0.8926799901061817,
+          "p10": 0.6248453394145277,
+          "p90": 1.0,
+          "worst_decile": 0.4257986186697798,
+          "cum_regret": 2.395959433164349,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "DCA-S": {
+          "mean_qoe": 0.8926799901061817,
+          "p10": 0.6248453394145277,
+          "p90": 1.0,
+          "worst_decile": 0.4257986186697798,
+          "cum_regret": 2.395959433164349,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "DCA-C": {
+          "mean_qoe": 0.8926799901061817,
+          "p10": 0.6248453394145277,
+          "p90": 1.0,
+          "worst_decile": 0.4257986186697798,
+          "cum_regret": 2.395959433164349,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "Utility": {
+          "mean_qoe": 0.9244314613489347,
+          "p10": 0.8030126607347823,
+          "p90": 1.0,
+          "worst_decile": 0.5120932143926398,
+          "cum_regret": 1.1259005834542264,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "Utility+Risk": {
+          "mean_qoe": 0.9244314613489347,
+          "p10": 0.8030126607347823,
+          "p90": 1.0,
+          "worst_decile": 0.5120932143926398,
+          "cum_regret": 1.1259005834542264,
+          "ordinary_switches": 1,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.05,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "RTA-Veto": {
+          "mean_qoe": 0.8555796968075605,
+          "p10": 0.5480732661374892,
+          "p90": 1.0,
+          "worst_decile": 0.37755444697647134,
+          "cum_regret": 3.8799711651091933,
+          "ordinary_switches": 0,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.051666666666666666,
+          "safety_transfers": 1,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        }
+      },
+      "acceptance": {
+        "first handover is ordinary (not safety)": {
+          "value": 1.0,
+          "pass": true
+        },
+        "risk context inactive": {
+          "value": 0.0,
+          "pass": true
+        },
+        "Local while a min-safe remote exists == 0": {
+          "value": 0,
+          "pass": true
+        },
+        "invalid target selected == 0": {
+          "value": 0,
+          "pass": true
+        }
+      },
+      "mean_context_occupancy": 0.0
+    },
+    "hover": {
+      "n_trajectories": 80,
+      "precision_reached": true,
+      "paired": {
+        "DCA-C-DCA-S": {
+          "dQoE": 0.011043812725255354,
+          "hw_qoe": 0.007132036662347565,
+          "dSwitch": -0.7625,
+          "hw_switch": 0.24217709154849074
+        },
+        "DCA-S-QoE": {
+          "dQoE": -0.0005164446006569095,
+          "hw_qoe": 0.004381985252551082,
+          "dSwitch": -0.275,
+          "hw_switch": 0.14782469090279313
+        }
+      },
+      "table": {
+        "QoE": {
+          "mean_qoe": 0.700388389492225,
+          "p10": 0.27971970723498535,
+          "p90": 0.9181501699289699,
+          "worst_decile": 0.26093978525612077,
+          "cum_regret": 10.422594541774043,
+          "ordinary_switches": 4.4125,
+          "rapid_reversals": 0.05,
+          "lock_occupancy": 0.14708333333333334,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "DCA-S": {
+          "mean_qoe": 0.6998719448915681,
+          "p10": 0.29541189926502553,
+          "p90": 0.91481112336496,
+          "worst_decile": 0.26421448472881653,
+          "cum_regret": 10.453581217813458,
+          "ordinary_switches": 4.1375,
+          "rapid_reversals": 0.0125,
+          "lock_occupancy": 0.13729166666666667,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "DCA-C": {
+          "mean_qoe": 0.7109157576168235,
+          "p10": 0.3210056017163703,
+          "p90": 0.9154422709270673,
+          "worst_decile": 0.28143795492772755,
+          "cum_regret": 9.790952454298136,
+          "ordinary_switches": 3.375,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.11166666666666666,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 6.2375
+        },
+        "Utility": {
+          "mean_qoe": 0.7745617591148121,
+          "p10": 0.2634619897741126,
+          "p90": 0.9366975005168915,
+          "worst_decile": 0.25278918033552583,
+          "cum_regret": 5.97219236441882,
+          "ordinary_switches": 5.05,
+          "rapid_reversals": 0.0375,
+          "lock_occupancy": 0.16791666666666666,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "Utility+Risk": {
+          "mean_qoe": 0.7617202536519907,
+          "p10": 0.26817198399189845,
+          "p90": 0.9349439301786194,
+          "worst_decile": 0.25450799114778266,
+          "cum_regret": 6.742682692188104,
+          "ordinary_switches": 4.925,
+          "rapid_reversals": 0.0375,
+          "lock_occupancy": 0.16333333333333333,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "RTA-Veto": {
+          "mean_qoe": 0.7528972408431256,
+          "p10": 0.5786838872926863,
+          "p90": 0.9203058553950942,
+          "worst_decile": 0.5642455266566274,
+          "cum_regret": 7.272063460720009,
+          "ordinary_switches": 0,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.0,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        }
+      },
+      "acceptance": {
+        "context activation P(occ>0) > 0.9": {
+          "value": 0.9875,
+          "pass": true
+        },
+        "mean context occupancy in [0.30,0.70]": {
+          "value": 0.5283333333333333,
+          "pass": true
+        },
+        "mean context interventions > 0": {
+          "value": 6.2375,
+          "pass": true
+        },
+        "local occupancy < 0.01": {
+          "value": 0.0,
+          "pass": true
+        },
+        "Local while a min-safe remote exists == 0": {
+          "value": 0,
+          "pass": true
+        },
+        "invalid target selected == 0": {
+          "value": 0,
+          "pass": true
+        }
+      },
+      "mean_context_occupancy": 0.5283333333333333
+    },
+    "hover_depart": {
+      "n_trajectories": 60,
+      "precision_reached": true,
+      "paired": {
+        "DCA-C-DCA-S": {
+          "dQoE": 0.005719097942870923,
+          "hw_qoe": 0.005433337219533388,
+          "dSwitch": -0.5333333333333333,
+          "hw_switch": 0.2256810742381895
+        },
+        "DCA-S-QoE": {
+          "dQoE": -0.002028429687429262,
+          "hw_qoe": 0.002877409940739048,
+          "dSwitch": -0.13333333333333333,
+          "hw_switch": 0.1273012945169348
+        }
+      },
+      "table": {
+        "QoE": {
+          "mean_qoe": 0.7717566204785644,
+          "p10": 0.37657322172711,
+          "p90": 0.9630749949222698,
+          "worst_decile": 0.29072117738842274,
+          "cum_regret": 9.332092628129764,
+          "ordinary_switches": 3.95,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.10020833333333333,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "DCA-S": {
+          "mean_qoe": 0.7697281907911352,
+          "p10": 0.38734526870534136,
+          "p90": 0.9631470138151931,
+          "worst_decile": 0.2943869491605158,
+          "cum_regret": 9.494367003124106,
+          "ordinary_switches": 3.816666666666667,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.0965625,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "DCA-C": {
+          "mean_qoe": 0.7754472887340061,
+          "p10": 0.4350687757136481,
+          "p90": 0.9631234984264108,
+          "worst_decile": 0.32174986640223363,
+          "cum_regret": 9.036839167694431,
+          "ordinary_switches": 3.283333333333333,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.0825,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 4.866666666666666
+        },
+        "Utility": {
+          "mean_qoe": 0.8245987975884326,
+          "p10": 0.40477013905703746,
+          "p90": 0.9648753172808237,
+          "worst_decile": 0.29348003255467875,
+          "cum_regret": 5.1047184593403125,
+          "ordinary_switches": 4.283333333333333,
+          "rapid_reversals": 0.016666666666666666,
+          "lock_occupancy": 0.10854166666666666,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "Utility+Risk": {
+          "mean_qoe": 0.8170399420138306,
+          "p10": 0.3957996794862053,
+          "p90": 0.964664032701244,
+          "worst_decile": 0.29085246532286174,
+          "cum_regret": 5.7094269053084705,
+          "ordinary_switches": 4.183333333333334,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.105625,
+          "safety_transfers": 0,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        },
+        "RTA-Veto": {
+          "mean_qoe": 0.7672325571680793,
+          "p10": 0.5755040701487057,
+          "p90": 0.9474825981404678,
+          "worst_decile": 0.521013932426462,
+          "cum_regret": 9.694017692968576,
+          "ordinary_switches": 0,
+          "rapid_reversals": 0,
+          "lock_occupancy": 0.012291666666666668,
+          "safety_transfers": 0.5166666666666667,
+          "local_occupancy": 0.0,
+          "context_interventions": 0
+        }
+      },
+      "acceptance": {
+        "context activation P(occ>0) > 0.9": {
+          "value": 0.9166666666666666,
+          "pass": true
+        },
+        "mean context occupancy in [0.30,0.70]": {
+          "value": 0.34447916666666667,
+          "pass": true
+        },
+        "mean context interventions > 0": {
+          "value": 4.866666666666666,
+          "pass": true
+        },
+        "local occupancy < 0.01": {
+          "value": 0.0,
+          "pass": true
+        },
+        "persistent acquisition >= 0.95": {
+          "value": 1.0,
+          "pass": true
+        },
+        "Local while a min-safe remote exists == 0": {
+          "value": 0,
+          "pass": true
+        },
+        "invalid target selected == 0": {
+          "value": 0,
+          "pass": true
+        }
+      },
+      "mean_context_occupancy": 0.34447916666666667
+    }
+  },
+  "glitch_checks": {
+    "G1 admissibility satisfiable (crossing handover occurs)": {
+      "value": 1,
+      "pass": true
+    },
+    "G1b handover is ordinary, not pre-empted by the safety veto": {
+      "value": 1.0,
+      "pass": true
+    },
+    "H2a DCA-S separable from QoE (suppresses repeat switching)": {
+      "value": 0.275,
+      "pass": true
+    },
+    "G2 DCA-C separable from DCA-S (interventions > 0)": {
+      "value": 6.2375,
+      "pass": true
+    },
+    "G2b DCA-C suppresses switches vs DCA-S": {
+      "value": 0.7625,
+      "pass": true
+    },
+    "G3 continuous QoE (no dead-gap; distinct delivered values)": {
+      "value": 90,
+      "pass": true
+    },
+    "G4 relaxed regime retains evidence (departure acquired)": {
+      "value": 1.0,
+      "pass": true
+    },
+    "G5 monotone oscillation ordering QoE >= DCA-S >= DCA-C": {
+      "value": [
+        4.4125,
+        4.1375,
+        3.375
+      ],
+      "pass": true
+    },
+    "H1 identical first handover in crossing": {
+      "value": 1.0,
+      "pass": true
+    }
+  },
+  "safety_suite": {
+    "cloud_unsafe": {
+      "local_while_safe": 0,
+      "local_exit_latency_s": 0.0,
+      "safety_transfers": 0.35,
+      "local_fallbacks": 0,
+      "local_recoveries": 0,
+      "local_occupancy": 0.0,
+      "mean_qoe_DCA-C": 0.7409319772319538
+    },
+    "edge_unsafe": {
+      "local_while_safe": 0,
+      "local_exit_latency_s": 0.0,
+      "safety_transfers": 0.65,
+      "local_fallbacks": 0,
+      "local_recoveries": 0,
+      "local_occupancy": 0.0,
+      "mean_qoe_DCA-C": 0.7452420856755885
+    },
+    "dual_outage": {
+      "local_while_safe": 120,
+      "local_exit_latency_s": 0.5,
+      "safety_transfers": 0,
+      "local_fallbacks": 1,
+      "local_recoveries": 1,
+      "local_occupancy": 0.09166666666666666,
+      "mean_qoe_DCA-C": 0.6834780479131235
+    },
+    "local_recovery": {
+      "local_while_safe": 120,
+      "local_exit_latency_s": 0.5,
+      "safety_transfers": 0,
+      "local_fallbacks": 1,
+      "local_recoveries": 1,
+      "local_occupancy": 0.20833333333333334,
+      "mean_qoe_DCA-C": 0.6292760561577846
+    }
+  }
+}

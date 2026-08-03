@@ -1,0 +1,29 @@
+{
+  "controller_version": "dca_v3_frozen_2026-07-14",
+  "protocol": "Revised Joint Experiment Protocol, 14 July 2026",
+  "frozen_on": "development bank (seeds 1000-1039), never on the evaluation bank",
+  "params": {
+    "alpha_E": 0.50,
+    "alpha_sigma": 0.15,
+    "kappa": 0.50,
+    "nu": 0.10,
+    "b_s": 0.30,
+    "tau_s": 10.0,
+    "b_c": 0.30,
+    "E_lock": 0.25,
+    "d_switch": 2.0,
+    "lock_s": 2.0,
+    "eta": 1.0,
+    "L_subject": "incumbent",
+    "sigma_q": 0.20,
+    "w_B": 0.45
+  },
+  "deltas_from_protocol_v3": {
+    "alpha_E": "0.30 -> 0.50 (s4.2 development value; the only parameter changed)",
+    "L_subject": "target -> incumbent (proposed repair R1 to s7; see PROTOCOL_REVIEW_v3)",
+    "scenario_s14_2": "hover must shuttle across the boundary (see PROTOCOL_REVIEW_v3)"
+  },
+  "unchanged_from_protocol_v3": ["alpha_sigma", "kappa", "nu", "b_s", "tau_s", "b_c",
+                                 "E_lock", "d_switch", "lock_s", "QoE map", "coverage map",
+                                 "all safety thresholds"]
+}

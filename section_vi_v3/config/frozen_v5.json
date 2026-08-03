@@ -1,0 +1,46 @@
+{
+  "controller_version": "dca_v5_frozen_2026-07-15",
+  "substrate": "V13 transition-specific Regret-Risk (Protocol v5, Sec V eq 41-78)",
+  "normative_source": "Decentralised Capability Abstraction paper V13 + Revised Joint Experiment Protocol v5",
+  "frozen_on": "development bank (seeds 1000-1399), never on the evaluation bank (9000-9399)",
+  "status": "PROVISIONAL — all values are Annex A TBD, pending Renxi's independent development-bank review",
+  "params": {
+    "WQ": 4,
+    "WR": 4.0,
+    "tau_H": 12.0,
+    "beta_H": 0.9,
+    "rH_cap": 2.5,
+    "theta_S": 0.0,
+    "theta_R": 0.0,
+    "c_opp_scale": 0.25,
+    "c_acq": 0.05,
+    "c_min": 0.0,
+    "rC_risky": 1.4,
+    "rC_supp": 0.7,
+    "rHC_lo": 0.5,
+    "rHC_hi": 3.0,
+    "supp_dwell": 4.0,
+    "h_hyst": 0.06,
+    "su_abstain": 0.55,
+    "lock_s": 2.0,
+    "alpha_E": 0.50,
+    "alpha_sigma": 0.15,
+    "kappa": 0.50
+  },
+  "calibration_targets": {
+    "c_opp_scale": "0.25 chosen so the clean crossing hands over 100% (scenario B) while r^H suppresses hover oscillation ~15-20% below baselines; and the persistent departure is acquired 100% (scenario G)",
+    "WQ": "4 decision steps (2 s) comparative-QoE-regret window; longer WQ over-delays the clean handover"
+  },
+  "annex_A_TBD_still_open": [
+    "WQ, WR, WH, tau_H, beta_H, rH_cap (recovery-risk calibration)",
+    "theta_S, theta_R, c_opp_scale, c_acq, c_min (cost + threshold mappings)",
+    "rC bounds, rHC bounds, supp_dwell (conditional contract)",
+    "consequence_scale_id / cost_normalisation (declared QoE-consequence scale)"
+  ],
+  "f1_f4_disposition_vs_v13": {
+    "F1": "CLOSED — eq 46 C^opp = trusted_QoE(incumbent) x lock is incumbent-based; c_opp_scale references the incumbent, never the target",
+    "F2": "CLOSED structurally — M^S = R^Q - r^H*C^eff keeps a cost barrier, so DCA-S != QoE-Hysteresis while C^eff>0 (dSwitch=-0.78 hover)",
+    "F3": "ADDRESSABLE / calibration-dependent — engine enters Local only when neither remote is min-safe and never records safety events in ordinary history (local_while_safe==0); WR/threshold reconciliation left TBD",
+    "F4": "CLOSED — RTA reclassified as protection-only (no ordinary switching, N/A authority); departure stays in-band and is acquired by strict authority"
+  }
+}

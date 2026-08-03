@@ -1,0 +1,12 @@
+{
+  "tag": "C5_protocol_retain_only_protocol_5hz",
+  "calibration": "C5",
+  "contract": "protocol",
+  "overlap_rule": "protocol",
+  "rate_hz": 5,
+  "n_crossing": 50,
+  "n_hover": 50,
+  "overlap_tick_fraction": 0.11990449166032251,
+  "UC": 1.0,
+  "UC_pairs": 57796
+}

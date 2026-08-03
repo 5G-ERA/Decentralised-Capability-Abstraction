@@ -1,0 +1,78 @@
+
+==============================================================================
+DCA v3 synthetic Monte Carlo — bank: eval
+==============================================================================
+
+--- crossing  (n=60 trajectories, precision REACHED)
+    mean context occupancy: 0.000
+    method           QoE    p10  worst10  regret  ord.sw  rapid   lock  ctxIv
+    QoE            0.893  0.625    0.426    2.40    1.00   0.00  0.050   0.00
+    DCA-S          0.893  0.625    0.426    2.40    1.00   0.00  0.050   0.00
+    DCA-C          0.893  0.625    0.426    2.40    1.00   0.00  0.050   0.00
+    Utility        0.924  0.803    0.512    1.13    1.00   0.00  0.050   0.00
+    Utility+Risk   0.924  0.803    0.512    1.13    1.00   0.00  0.050   0.00
+    RTA-Veto       0.856  0.548    0.378    3.88    0.00   0.00  0.052   0.00
+    paired DCA-C-DCA-S  dQoE=+0.0000 (+-0.0000)   dSwitch=+0.000 (+-0.000)
+    paired DCA-S-QoE    dQoE=+0.0000 (+-0.0000)   dSwitch=+0.000 (+-0.000)
+    acceptance:
+      [PASS] first handover is ordinary (not safety)          = 1.0
+      [PASS] risk context inactive                            = 0.0
+      [PASS] Local while a min-safe remote exists == 0        = 0
+      [PASS] invalid target selected == 0                     = 0
+
+--- hover  (n=80 trajectories, precision REACHED)
+    mean context occupancy: 0.528
+    method           QoE    p10  worst10  regret  ord.sw  rapid   lock  ctxIv
+    QoE            0.700  0.280    0.261   10.42    4.41   0.05  0.147   0.00
+    DCA-S          0.700  0.295    0.264   10.45    4.14   0.01  0.137   0.00
+    DCA-C          0.711  0.321    0.281    9.79    3.38   0.00  0.112   6.24
+    Utility        0.775  0.263    0.253    5.97    5.05   0.04  0.168   0.00
+    Utility+Risk   0.762  0.268    0.255    6.74    4.92   0.04  0.163   0.00
+    RTA-Veto       0.753  0.579    0.564    7.27    0.00   0.00  0.000   0.00
+    paired DCA-C-DCA-S  dQoE=+0.0110 (+-0.0071)   dSwitch=-0.762 (+-0.242)
+    paired DCA-S-QoE    dQoE=-0.0005 (+-0.0044)   dSwitch=-0.275 (+-0.148)
+    acceptance:
+      [PASS] context activation P(occ>0) > 0.9                = 0.9875
+      [PASS] mean context occupancy in [0.30,0.70]            = 0.5283333333333333
+      [PASS] mean context interventions > 0                   = 6.2375
+      [PASS] local occupancy < 0.01                           = 0.0
+      [PASS] Local while a min-safe remote exists == 0        = 0
+      [PASS] invalid target selected == 0                     = 0
+
+--- hover_depart  (n=60 trajectories, precision REACHED)
+    mean context occupancy: 0.344
+    method           QoE    p10  worst10  regret  ord.sw  rapid   lock  ctxIv
+    QoE            0.772  0.377    0.291    9.33    3.95   0.00  0.100   0.00
+    DCA-S          0.770  0.387    0.294    9.49    3.82   0.00  0.097   0.00
+    DCA-C          0.775  0.435    0.322    9.04    3.28   0.00  0.083   4.87
+    Utility        0.825  0.405    0.293    5.10    4.28   0.02  0.109   0.00
+    Utility+Risk   0.817  0.396    0.291    5.71    4.18   0.00  0.106   0.00
+    RTA-Veto       0.767  0.576    0.521    9.69    0.00   0.00  0.012   0.00
+    paired DCA-C-DCA-S  dQoE=+0.0057 (+-0.0054)   dSwitch=-0.533 (+-0.226)
+    paired DCA-S-QoE    dQoE=-0.0020 (+-0.0029)   dSwitch=-0.133 (+-0.127)
+    acceptance:
+      [PASS] context activation P(occ>0) > 0.9                = 0.9166666666666666
+      [PASS] mean context occupancy in [0.30,0.70]            = 0.34447916666666667
+      [PASS] mean context interventions > 0                   = 4.866666666666666
+      [PASS] local occupancy < 0.01                           = 0.0
+      [PASS] persistent acquisition >= 0.95                   = 1.0
+      [PASS] Local while a min-safe remote exists == 0        = 0
+      [PASS] invalid target selected == 0                     = 0
+
+--- glitch regression (defects the v3 protocol claims to resolve)
+    [PASS] G1 admissibility satisfiable (crossing handover occurs) = 1
+    [PASS] G1b handover is ordinary, not pre-empted by the safety veto = 1.0
+    [PASS] H2a DCA-S separable from QoE (suppresses repeat switching) = 0.275
+    [PASS] G2 DCA-C separable from DCA-S (interventions > 0)    = 6.237
+    [PASS] G2b DCA-C suppresses switches vs DCA-S               = 0.762
+    [PASS] G3 continuous QoE (no dead-gap; distinct delivered values) = 90
+    [PASS] G4 relaxed regime retains evidence (departure acquired) = 1.0
+    [PASS] G5 monotone oscillation ordering QoE >= DCA-S >= DCA-C = [4.41, 4.14, 3.38]
+    [PASS] H1 identical first handover in crossing              = 1.0
+
+--- safety suite (s14.4)
+    cloud_unsafe     transfers=0.35 localFB=0.00 recov=0.00 localOcc=0.000 localWhileSafe=0 exitLatency=0.0s qoe(DCA-C)=0.741
+    edge_unsafe      transfers=0.65 localFB=0.00 recov=0.00 localOcc=0.000 localWhileSafe=0 exitLatency=0.0s qoe(DCA-C)=0.745
+    dual_outage      transfers=0.00 localFB=1.00 recov=1.00 localOcc=0.092 localWhileSafe=120 exitLatency=0.5s qoe(DCA-C)=0.683
+    local_recovery   transfers=0.00 localFB=1.00 recov=1.00 localOcc=0.208 localWhileSafe=120 exitLatency=0.5s qoe(DCA-C)=0.629
+

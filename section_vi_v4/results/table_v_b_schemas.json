@@ -1,0 +1,756 @@
+{
+ "projection_schemas": {
+  "scalar_qoe_utility": {
+   "version": "proj-scalar-v1",
+   "source_sha256": "0be55308f7547069"
+  },
+  "utility_interface_complete": {
+   "version": "proj-utility-ic-v1",
+   "source_sha256": "e72fab3bab843531"
+  },
+  "global_state_native": {
+   "version": "proj-gs-native-v1",
+   "source_sha256": "d99866c06f7d980b"
+  },
+  "full_edca": {
+   "version": "proj-full-edca-v1",
+   "source_sha256": "f38161049db9c862"
+  }
+ },
+ "successor_space": {
+  "retain_local": {
+   "transition_kind": "retention",
+   "next_incumbent": "local",
+   "lock_target": null,
+   "lock_start": null,
+   "lock_end": null,
+   "successor_evidence_mode": "executed"
+  },
+  "local_to_edge1": {
+   "transition_kind": "transfer",
+   "next_incumbent": "edge1",
+   "lock_target": "edge1",
+   "lock_start": 0,
+   "lock_end": 2.0,
+   "successor_evidence_mode": "transition_realised"
+  },
+  "local_to_edge2": {
+   "transition_kind": "transfer",
+   "next_incumbent": "edge2",
+   "lock_target": "edge2",
+   "lock_start": 0,
+   "lock_end": 2.0,
+   "successor_evidence_mode": "transition_realised"
+  }
+ },
+ "contract": {
+  "contract_version": "edca-protocol-v4-2026-07-28",
+  "qoe_version": "qoe-map-v4",
+  "map_version": "corridor-linear-v1",
+  "config_hash": "4dd36c4427c85b3c"
+ },
+ "full_witness_histories": {
+  "retain_local": {
+   "witness_case": "retain_local",
+   "decision_id": "witness-retain_local",
+   "t": 0,
+   "incumbent": "local",
+   "versions": {
+    "contract": "edca-protocol-v4-2026-07-28",
+    "qoe": "qoe-map-v4",
+    "map": "corridor-linear-v1",
+    "tie_generator": "python-random-Random(derive_seed(seed,'tie'))"
+   },
+   "config_hash": "4dd36c4427c85b3c",
+   "evidence": {
+    "local": {
+     "owner": "local",
+     "mode": "executed",
+     "t_obs": 0,
+     "t_avail": 0,
+     "freshness_s": 0.0,
+     "valid": true,
+     "b_map": null,
+     "noise_eps": 0.0,
+     "b_obs": null,
+     "uncertainty": 0.05,
+     "provenance": "capability-owned snapshot"
+    },
+    "edge1": {
+     "owner": "edge1",
+     "mode": "shadow",
+     "t_obs": 0,
+     "t_avail": 0,
+     "freshness_s": 0.0,
+     "valid": true,
+     "b_map": 3.26,
+     "noise_eps": 0.0,
+     "b_obs": 3.26,
+     "uncertainty": 0.05,
+     "provenance": "capability-owned snapshot"
+    },
+    "edge2": {
+     "owner": "edge2",
+     "mode": "shadow",
+     "t_obs": 0,
+     "t_avail": 0,
+     "freshness_s": 0.0,
+     "valid": true,
+     "b_map": 3.3200000000000003,
+     "noise_eps": 0.0,
+     "b_obs": 3.3200000000000003,
+     "uncertainty": 0.05,
+     "provenance": "capability-owned snapshot"
+    }
+   },
+   "mapping_versions": {
+    "qoe": "qoe-map-v4",
+    "map": "corridor-linear-v1"
+   },
+   "q_net": {
+    "local": 1.0,
+    "edge1": 0.20999999999999996,
+    "edge2": 0.22000000000000006
+   },
+   "q_obs": {
+    "local": 0.25,
+    "edge1": 0.20999999999999996,
+    "edge2": 0.22000000000000006
+   },
+   "window_members": {
+    "local": [
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "edge1": [
+     0.20999999999999996,
+     0.20999999999999996,
+     0.20999999999999996,
+     0.20999999999999996,
+     0.20999999999999996,
+     0.20999999999999996
+    ],
+    "edge2": [
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006
+    ]
+   },
+   "qbar": {
+    "local": 0.25,
+    "edge1": 0.20999999999999996,
+    "edge2": 0.22000000000000006
+   },
+   "supported_set": [
+    "local",
+    "edge1",
+    "edge2"
+   ],
+   "support_ground": {
+    "local": "q_obs 0.2500 >= q_hard 0.2",
+    "edge1": "q_obs 0.2100 >= q_hard 0.2",
+    "edge2": "q_obs 0.2200 >= q_hard 0.2"
+   },
+   "X_prev": {
+    "local": 0.2500171260270568,
+    "edge1": 0.210019866191386,
+    "edge2": 0.2200191811503037
+   },
+   "R_Q": {
+    "local": 2.568904058516952e-06,
+    "edge1": 2.9799287079038118e-06,
+    "edge2": 2.8771725455456476e-06
+   },
+   "X_real": {
+    "local": 0.25001455712299825,
+    "edge1": 0.2100168862626781,
+    "edge2": 0.22001630397775815
+   },
+   "X0_epoch": {
+    "X0": 0.5,
+    "epoch": 0
+   },
+   "risk": {
+    "local": {
+     "K_base": 0.0,
+     "K_ctx": 0.0,
+     "X_dec": 0.25001455712299825
+    },
+    "edge1": {
+     "K_base": 0.0,
+     "K_ctx": 0.0,
+     "X_dec": 0.2100168862626781
+    },
+    "edge2": {
+     "K_base": 0.0,
+     "K_ctx": 0.0,
+     "X_dec": 0.22001630397775815
+    }
+   },
+   "q_switch": 0.25,
+   "lock_s": 2.0,
+   "T_K": 4.0,
+   "B": 1,
+   "p_next": 0.3,
+   "preference_values": {
+    "local": 0.25001455712299825,
+    "edge1": 0.2100168862626781,
+    "edge2": 0.22001630397775815
+   },
+   "native_preference_values": {
+    "scalar_qoe_utility": {
+     "local": 0.25,
+     "edge1": 0.20999999999999996,
+     "edge2": 0.22000000000000006
+    },
+    "utility_interface_complete": {
+     "local": 0.25,
+     "edge1": 0.20999999999999996,
+     "edge2": 0.22000000000000006
+    },
+    "global_state_native": {
+     "local": 0.25,
+     "edge1": 0.20999999999999996,
+     "edge2": 0.22000000000000006
+    },
+    "full_edca": {
+     "local": 0.25001455712299825,
+     "edge1": 0.2100168862626781,
+     "edge2": 0.22001630397775815
+    }
+   },
+   "winner_set": [
+    "local"
+   ],
+   "tie_set": null,
+   "tie_draw": null,
+   "tie_rule": "seeded deterministic draw over tie set",
+   "selected_capability": "local",
+   "decision_ground": "retain_incumbent_winner",
+   "successor": {
+    "transition_kind": "retention",
+    "next_incumbent": "local",
+    "lock_target": null,
+    "lock_start": null,
+    "lock_end": null,
+    "successor_evidence_mode": "executed",
+    "persisted_X": {
+     "local": 0.25001455712299825,
+     "edge1": 0.2100168862626781,
+     "edge2": 0.22001630397775815
+    },
+    "contract_version": "edca-protocol-v4-2026-07-28",
+    "config_hash": "4dd36c4427c85b3c",
+    "successor_id": "retain_local:t1"
+   },
+   "delivered_successor_qoe": [
+    0.25,
+    0.25
+   ],
+   "gs_temporal_state": {
+    "local": [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "edge1": [
+     0.20999999999999996,
+     0.20999999999999996,
+     0.20999999999999996,
+     0.20999999999999996
+    ],
+    "edge2": [
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006
+    ]
+   },
+   "gs_model": {
+    "version": "linear-drift-v1",
+    "slope": {
+     "local": 0.0,
+     "edge1": 0.0,
+     "edge2": 0.0
+    },
+    "horizon": 6
+   }
+  },
+  "local_to_edge1": {
+   "witness_case": "local_to_edge1",
+   "decision_id": "witness-local_to_edge1",
+   "t": 0,
+   "incumbent": "local",
+   "versions": {
+    "contract": "edca-protocol-v4-2026-07-28",
+    "qoe": "qoe-map-v4",
+    "map": "corridor-linear-v1",
+    "tie_generator": "python-random-Random(derive_seed(seed,'tie'))"
+   },
+   "config_hash": "4dd36c4427c85b3c",
+   "evidence": {
+    "local": {
+     "owner": "local",
+     "mode": "executed",
+     "t_obs": 0,
+     "t_avail": 0,
+     "freshness_s": 0.0,
+     "valid": true,
+     "b_map": null,
+     "noise_eps": 0.0,
+     "b_obs": null,
+     "uncertainty": 0.05,
+     "provenance": "capability-owned snapshot"
+    },
+    "edge1": {
+     "owner": "edge1",
+     "mode": "shadow",
+     "t_obs": 0,
+     "t_avail": 0,
+     "freshness_s": 0.0,
+     "valid": true,
+     "b_map": 7.4,
+     "noise_eps": 0.0,
+     "b_obs": 7.4,
+     "uncertainty": 0.05,
+     "provenance": "capability-owned snapshot"
+    },
+    "edge2": {
+     "owner": "edge2",
+     "mode": "shadow",
+     "t_obs": 0,
+     "t_avail": 0,
+     "freshness_s": 0.0,
+     "valid": true,
+     "b_map": 3.3200000000000003,
+     "noise_eps": 0.0,
+     "b_obs": 3.3200000000000003,
+     "uncertainty": 0.05,
+     "provenance": "capability-owned snapshot"
+    }
+   },
+   "mapping_versions": {
+    "qoe": "qoe-map-v4",
+    "map": "corridor-linear-v1"
+   },
+   "q_net": {
+    "local": 1.0,
+    "edge1": 0.9,
+    "edge2": 0.22000000000000006
+   },
+   "q_obs": {
+    "local": 0.25,
+    "edge1": 0.9,
+    "edge2": 0.22000000000000006
+   },
+   "window_members": {
+    "local": [
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "edge1": [
+     0.9,
+     0.9,
+     0.9,
+     0.9,
+     0.9,
+     0.9
+    ],
+    "edge2": [
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006
+    ]
+   },
+   "qbar": {
+    "local": 0.25,
+    "edge1": 0.9,
+    "edge2": 0.22000000000000006
+   },
+   "supported_set": [
+    "local",
+    "edge1",
+    "edge2"
+   ],
+   "support_ground": {
+    "local": "q_obs 0.2500 >= q_hard 0.2",
+    "edge1": "q_obs 0.9000 >= q_hard 0.2",
+    "edge2": "q_obs 0.2200 >= q_hard 0.2"
+   },
+   "X_prev": {
+    "local": 0.2500171260270568,
+    "edge1": 0.8999725983567088,
+    "edge2": 0.2200191811503037
+   },
+   "R_Q": {
+    "local": 2.568904058516952e-06,
+    "edge1": -4.1102464936770834e-06,
+    "edge2": 2.8771725455456476e-06
+   },
+   "X_real": {
+    "local": 0.25001455712299825,
+    "edge1": 0.8999767086032026,
+    "edge2": 0.22001630397775815
+   },
+   "X0_epoch": {
+    "X0": 0.5,
+    "epoch": 0
+   },
+   "risk": {
+    "local": {
+     "K_base": 0.0,
+     "K_ctx": 0.0,
+     "X_dec": 0.25001455712299825
+    },
+    "edge1": {
+     "K_base": 0.3249883543016013,
+     "K_ctx": 0.0,
+     "X_dec": 0.5749883543016012
+    },
+    "edge2": {
+     "K_base": 0.0,
+     "K_ctx": 0.0,
+     "X_dec": 0.22001630397775815
+    }
+   },
+   "q_switch": 0.25,
+   "lock_s": 2.0,
+   "T_K": 4.0,
+   "B": 0,
+   "p_next": 0.3,
+   "preference_values": {
+    "local": 0.25001455712299825,
+    "edge1": 0.5749883543016012,
+    "edge2": 0.22001630397775815
+   },
+   "native_preference_values": {
+    "scalar_qoe_utility": {
+     "local": 0.25,
+     "edge1": 0.9,
+     "edge2": 0.22000000000000006
+    },
+    "utility_interface_complete": {
+     "local": 0.25,
+     "edge1": 0.575,
+     "edge2": 0.22000000000000006
+    },
+    "global_state_native": {
+     "local": 0.25,
+     "edge1": 0.6833333333333333,
+     "edge2": 0.22000000000000006
+    },
+    "full_edca": {
+     "local": 0.25001455712299825,
+     "edge1": 0.5749883543016012,
+     "edge2": 0.22001630397775815
+    }
+   },
+   "winner_set": [
+    "edge1"
+   ],
+   "tie_set": null,
+   "tie_draw": null,
+   "tie_rule": "seeded deterministic draw over tie set",
+   "selected_capability": "edge1",
+   "decision_ground": "transfer",
+   "successor": {
+    "transition_kind": "transfer",
+    "next_incumbent": "edge1",
+    "lock_target": "edge1",
+    "lock_start": 0,
+    "lock_end": 2.0,
+    "successor_evidence_mode": "transition_realised",
+    "persisted_X": {
+     "local": 0.25001455712299825,
+     "edge1": 0.8999767086032026,
+     "edge2": 0.22001630397775815
+    },
+    "contract_version": "edca-protocol-v4-2026-07-28",
+    "config_hash": "4dd36c4427c85b3c",
+    "successor_id": "local_to_edge1:t1"
+   },
+   "delivered_successor_qoe": [
+    0.25,
+    0.25
+   ],
+   "gs_temporal_state": {
+    "local": [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "edge1": [
+     0.9,
+     0.9,
+     0.9,
+     0.9
+    ],
+    "edge2": [
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006
+    ]
+   },
+   "gs_model": {
+    "version": "linear-drift-v1",
+    "slope": {
+     "local": 0.0,
+     "edge1": 0.0,
+     "edge2": 0.0
+    },
+    "horizon": 6
+   }
+  },
+  "local_to_edge2": {
+   "witness_case": "local_to_edge2",
+   "decision_id": "witness-local_to_edge2",
+   "t": 0,
+   "incumbent": "local",
+   "versions": {
+    "contract": "edca-protocol-v4-2026-07-28",
+    "qoe": "qoe-map-v4",
+    "map": "corridor-linear-v1",
+    "tie_generator": "python-random-Random(derive_seed(seed,'tie'))"
+   },
+   "config_hash": "4dd36c4427c85b3c",
+   "evidence": {
+    "local": {
+     "owner": "local",
+     "mode": "executed",
+     "t_obs": 0,
+     "t_avail": 0,
+     "freshness_s": 0.0,
+     "valid": true,
+     "b_map": null,
+     "noise_eps": 0.0,
+     "b_obs": null,
+     "uncertainty": 0.05,
+     "provenance": "capability-owned snapshot"
+    },
+    "edge1": {
+     "owner": "edge1",
+     "mode": "shadow",
+     "t_obs": 0,
+     "t_avail": 0,
+     "freshness_s": 0.0,
+     "valid": true,
+     "b_map": 3.3200000000000003,
+     "noise_eps": 0.0,
+     "b_obs": 3.3200000000000003,
+     "uncertainty": 0.05,
+     "provenance": "capability-owned snapshot"
+    },
+    "edge2": {
+     "owner": "edge2",
+     "mode": "shadow",
+     "t_obs": 0,
+     "t_avail": 0,
+     "freshness_s": 0.0,
+     "valid": true,
+     "b_map": 7.4,
+     "noise_eps": 0.0,
+     "b_obs": 7.4,
+     "uncertainty": 0.05,
+     "provenance": "capability-owned snapshot"
+    }
+   },
+   "mapping_versions": {
+    "qoe": "qoe-map-v4",
+    "map": "corridor-linear-v1"
+   },
+   "q_net": {
+    "local": 1.0,
+    "edge1": 0.22000000000000006,
+    "edge2": 0.9
+   },
+   "q_obs": {
+    "local": 0.25,
+    "edge1": 0.22000000000000006,
+    "edge2": 0.9
+   },
+   "window_members": {
+    "local": [
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "edge1": [
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006
+    ],
+    "edge2": [
+     0.9,
+     0.9,
+     0.9,
+     0.9,
+     0.9,
+     0.9
+    ]
+   },
+   "qbar": {
+    "local": 0.25,
+    "edge1": 0.22000000000000006,
+    "edge2": 0.9
+   },
+   "supported_set": [
+    "local",
+    "edge1",
+    "edge2"
+   ],
+   "support_ground": {
+    "local": "q_obs 0.2500 >= q_hard 0.2",
+    "edge1": "q_obs 0.2200 >= q_hard 0.2",
+    "edge2": "q_obs 0.9000 >= q_hard 0.2"
+   },
+   "X_prev": {
+    "local": 0.2500171260270568,
+    "edge1": 0.2200191811503037,
+    "edge2": 0.8999725983567088
+   },
+   "R_Q": {
+    "local": 2.568904058516952e-06,
+    "edge1": 2.8771725455456476e-06,
+    "edge2": -4.1102464936770834e-06
+   },
+   "X_real": {
+    "local": 0.25001455712299825,
+    "edge1": 0.22001630397775815,
+    "edge2": 0.8999767086032026
+   },
+   "X0_epoch": {
+    "X0": 0.5,
+    "epoch": 0
+   },
+   "risk": {
+    "local": {
+     "K_base": 0.0,
+     "K_ctx": 0.0,
+     "X_dec": 0.25001455712299825
+    },
+    "edge1": {
+     "K_base": 0.0,
+     "K_ctx": 0.0,
+     "X_dec": 0.22001630397775815
+    },
+    "edge2": {
+     "K_base": 0.3249883543016013,
+     "K_ctx": 0.0,
+     "X_dec": 0.5749883543016012
+    }
+   },
+   "q_switch": 0.25,
+   "lock_s": 2.0,
+   "T_K": 4.0,
+   "B": 0,
+   "p_next": 0.3,
+   "preference_values": {
+    "local": 0.25001455712299825,
+    "edge1": 0.22001630397775815,
+    "edge2": 0.5749883543016012
+   },
+   "native_preference_values": {
+    "scalar_qoe_utility": {
+     "local": 0.25,
+     "edge1": 0.22000000000000006,
+     "edge2": 0.9
+    },
+    "utility_interface_complete": {
+     "local": 0.25,
+     "edge1": 0.22000000000000006,
+     "edge2": 0.575
+    },
+    "global_state_native": {
+     "local": 0.25,
+     "edge1": 0.22000000000000006,
+     "edge2": 0.6833333333333333
+    },
+    "full_edca": {
+     "local": 0.25001455712299825,
+     "edge1": 0.22001630397775815,
+     "edge2": 0.5749883543016012
+    }
+   },
+   "winner_set": [
+    "edge2"
+   ],
+   "tie_set": null,
+   "tie_draw": null,
+   "tie_rule": "seeded deterministic draw over tie set",
+   "selected_capability": "edge2",
+   "decision_ground": "transfer",
+   "successor": {
+    "transition_kind": "transfer",
+    "next_incumbent": "edge2",
+    "lock_target": "edge2",
+    "lock_start": 0,
+    "lock_end": 2.0,
+    "successor_evidence_mode": "transition_realised",
+    "persisted_X": {
+     "local": 0.25001455712299825,
+     "edge1": 0.22001630397775815,
+     "edge2": 0.8999767086032026
+    },
+    "contract_version": "edca-protocol-v4-2026-07-28",
+    "config_hash": "4dd36c4427c85b3c",
+    "successor_id": "local_to_edge2:t1"
+   },
+   "delivered_successor_qoe": [
+    0.25,
+    0.25
+   ],
+   "gs_temporal_state": {
+    "local": [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "edge1": [
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006,
+     0.22000000000000006
+    ],
+    "edge2": [
+     0.9,
+     0.9,
+     0.9,
+     0.9
+    ]
+   },
+   "gs_model": {
+    "version": "linear-drift-v1",
+    "slope": {
+     "local": 0.0,
+     "edge1": 0.0,
+     "edge2": 0.0
+    },
+    "horizon": 6
+   }
+  }
+ }
+}

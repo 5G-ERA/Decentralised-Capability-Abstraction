@@ -1,0 +1,39 @@
+item,value,note
+contract_version,edca-protocol-v4-2026-07-28,protocol s2/s17 versioned contract
+qoe_mapping_version,qoe-map-v4,eq 44-45 QoE mappings
+map_version,corridor-linear-v1,published pre-noise bandwidth maps
+tie_generator,"python-random-Random(derive_seed(seed,'tie'))","seeded tie draw, replay-exact"
+config_hash,4dd36c4427c85b3c,sha256 over params + frozen contract constants
+governance_interval_s,1.0,decision boundary spacing
+trial_horizon_s,200,per-trial length
+capabilities,local|edge1|edge2,"Local (q=0.25 fixed), Edge1, Edge2"
+q_hard,0.2,non-compensable hard support threshold (eq 47)
+q_soft,0.5,soft desirability reference (eq 47)
+q_local,0.25,Local overall QoE (eq 44)
+q_switch,0.25,switching-state QoE (eq 48)
+lock_s,2.0,switching lock duration (eq 48)
+p_next,0.3,further-switch reference probability in broader region
+broader_region_rel,0.2,relative bandwidth-difference bound (eq 54)
+broader_region_floor_mbps,0.1,denominator floor (eq 54)
+alpha_X,0.15,SRE experience weight (dev-frozen candidate)
+eps_sw,0.1,E-DCA transfer margin (dev-frozen candidate)
+T_K,4.0,"Risk horizon, s (dev-frozen candidate)"
+W_R,6,"Regret window, boundaries (primary; sensitivity 3/12)"
+X0,0.5,experience initialisation (primary; sensitivity 1.0)
+gs_slope_w,4,global-state slope window (declared spec s12)
+gs_horizon,6,global-state prediction horizon (declared spec s12)
+tie_tol,1e-09,numerical tie tolerance
+noise_level_primary,0.05,iid uniform +-5% per edge per boundary (eq 46)
+noise_levels_swept,0|0.025|0.05|0.075|0.10|0.15|0.20,s8 grid + 3-aug supervisor extension to +-15/20%
+hover_amp_m,0.6,"hovering amplitude, all families (v7 Option A)"
+family_T_half_s,low 40 | normal 20 | high 4,labelled full sine period; crossings every T_half/2
+counterfactual_horizon_s,6,matched counterfactual assessment horizon (s11 CANDIDATE)
+reversal_window_s,10.0,reversal / third-capability migration window (evaluator)
+inferior_margin,0.1,map-QoE gap defining inferior placement (evaluator)
+persistent_preference_s,6,"evaluator convention, s10"
+delay_censoring,censored at end of trial,"evaluator convention, s10"
+dev_bank_seeds,1000-1029 / 1100-1129 / 1200-1229,normal / high_freq / low_freq
+sweep_bank_seeds,3000-3029,speed sweep + noise robustness
+margin_bank_seeds,4000-4029,eps_sw boundary study
+held_out_bank_seeds,9000-9299,UNTOUCHED until s22 freeze
+methods,qoe_max|fixed_utility|edca_no_persistence|edca_no_context|edca_full|global_state,Table III comparator set

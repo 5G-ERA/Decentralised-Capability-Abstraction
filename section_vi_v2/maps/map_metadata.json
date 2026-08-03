@@ -1,0 +1,78 @@
+{
+  "C_edge_A": {
+    "map_id": "C_edge_A_qos_v1_C3",
+    "candidate_id": "C_edge_A",
+    "qos_unit": "MB_per_s",
+    "frame_id": "odom",
+    "resolution": 0.1,
+    "origin": [
+      -9.0,
+      -8.0,
+      0.0
+    ],
+    "interpolation": "nearest",
+    "valid_bounds": [
+      -9.0,
+      -8.0,
+      7.0,
+      2.0
+    ],
+    "shape": [
+      100,
+      160
+    ],
+    "dtype": "float32",
+    "min_MBps": 0.0,
+    "max_MBps": 6.0,
+    "checksum_sha256": "774e503a265e0a09824fa9193815c25855619b7fa1e09c403316c527c37bf38a",
+    "source_model": "s_i(p) = clip01(1 - (||p - ant_i|| - full_radius) / (zero_radius - full_radius))",
+    "antenna": [
+      -6.75,
+      -4.75
+    ],
+    "qos_calibration": {
+      "a": 8.51,
+      "b": 2.51,
+      "cap": 6.0,
+      "_doc": "PRIMARY. QoS = 2 MB/s at s = 0.530, i.e. at the ~25th percentile of the per-candidate hover signal, so each remote is blocked 20-30% of the hover and blocked_fraction STRADDLES the 0.2 strict threshold. Antenna -> 6.00 MB/s (QoE 1 reachable). Hover centre -> 2.45 MB/s for BOTH remotes (both admissible => conditional retention is viable). This is the only region of the (a,b) plane in which the strict gate is marginal rather than always/never, which is what Table II/III needs."
+    }
+  },
+  "C_edge_B": {
+    "map_id": "C_edge_B_qos_v1_C3",
+    "candidate_id": "C_edge_B",
+    "qos_unit": "MB_per_s",
+    "frame_id": "odom",
+    "resolution": 0.1,
+    "origin": [
+      -9.0,
+      -8.0,
+      0.0
+    ],
+    "interpolation": "nearest",
+    "valid_bounds": [
+      -9.0,
+      -8.0,
+      7.0,
+      2.0
+    ],
+    "shape": [
+      100,
+      160
+    ],
+    "dtype": "float32",
+    "min_MBps": 0.0,
+    "max_MBps": 6.0,
+    "checksum_sha256": "2758d1c8e008ae3833d6836fed4fc7331ac574b207606408e7f118c2bec4cce2",
+    "source_model": "s_i(p) = clip01(1 - (||p - ant_i|| - full_radius) / (zero_radius - full_radius))",
+    "antenna": [
+      4.25,
+      -4.75
+    ],
+    "qos_calibration": {
+      "a": 8.51,
+      "b": 2.51,
+      "cap": 6.0,
+      "_doc": "PRIMARY. QoS = 2 MB/s at s = 0.530, i.e. at the ~25th percentile of the per-candidate hover signal, so each remote is blocked 20-30% of the hover and blocked_fraction STRADDLES the 0.2 strict threshold. Antenna -> 6.00 MB/s (QoE 1 reachable). Hover centre -> 2.45 MB/s for BOTH remotes (both admissible => conditional retention is viable). This is the only region of the (a,b) plane in which the strict gate is marginal rather than always/never, which is what Table II/III needs."
+    }
+  }
+}

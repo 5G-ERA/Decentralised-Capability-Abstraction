@@ -1,0 +1,5 @@
+representation,selection_result,grounds_result,successor_result,full_mdr_result,max_compatible_successor_count,n_witness_cases
+scalar_qoe_utility,Pass,Unresolved,Ambiguous,Unresolved,3,3
+utility_interface_complete,Pass,Pass,Pass,Pass,1,3
+global_state_native,Pass,Unresolved,Pass,Unresolved,1,3
+full_edca,Pass,Pass,Pass,Pass,1,3

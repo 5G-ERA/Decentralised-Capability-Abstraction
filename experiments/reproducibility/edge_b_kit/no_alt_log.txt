@@ -1,0 +1,58 @@
+2026-07-10 18:01:03 +0200 | smoke_dds | no_alt STOP | edge_b_relay parado
+2026-07-10 18:01:36 +0200 | smoke_dds | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-10 18:29:48 +0200 | zombie_test | RESTART relay B (mata zombis, test matriz 2x2)
+2026-07-10 20:04:50 +0200 | smoke_torre | no_alt STOP | edge_b_relay parado
+2026-07-10 20:05:26 +0200 | smoke_torre | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-10 20:32:42 +0200 | patch_dca1 | SWAP relay a 1.4.0-dca1 | ventana 1783708346->1783708362
+2026-07-10 22:16:54 +0200 | ritual_v2 | RESTART relay B (apertura de sesion, orden conductor) | :5897 OK, epoch 1783714614
+2026-07-10 23:38:44 +0200 | crossing_030 | no_alt STOP | edge_b_relay parado
+2026-07-10 23:40:40 +0200 | crossing_030 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-10 23:46:54 +0200 | crossing_031 | no_alt STOP | edge_b_relay parado
+2026-07-10 23:54:21 +0200 | abort_031_restore | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 00:03:18 +0200 | crash_recovery | RESTART relay B (emisor muerto por carrera dca1) | :5897 OK
+2026-07-11 00:09:49 +0200 | crash_recovery_2 | RESTART relay B (carrera dca1, 2a vez) | :5897 OK
+2026-07-11 00:13:08 +0200 | degraded_v3_043 | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:15:04 +0200 | degraded_v3_044 | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:17:04 +0200 | degraded_v3_045 | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:19:05 +0200 | degraded_v3_046 | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:21:06 +0200 | degraded_v3_047 | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:22:49 +0200 | degraded_v3_048 | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:24:54 +0200 | degraded_v3_049 | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:28:28 +0200 | degraded_v3_042i5 | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:30:33 +0200 | degraded_v3_043i5 | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:32:30 +0200 | degraded_v3_043ok | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:35:06 +0200 | degraded_v3_044ok | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:38:12 +0200 | degraded_v3_044b | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:41:54 +0200 | degraded_v3_045b | RESTART relay B (v3 post-tc-clear) | :5897 OK
+2026-07-11 00:48:14 +0200 | v32_recovery | RESTART relay B (v3.2, client parado antes) | :5897 OK
+2026-07-11 01:01:58 +0200 | v32_post045 | RESTART relay B (v3.2, client parado) | :5897 OK
+2026-07-11 01:06:02 +0200 | v32_post046 | RESTART relay B (v3.2, client parado) | :5897 OK
+2026-07-11 01:09:59 +0200 | crash_recovery_hov | RESTART relay B (emisor muerto pre-hovering) | :5897 OK
+2026-07-11 01:15:18 +0200 | setup_v5 | RESTART relay B (ventana limpia, client parado; proceso para TODO el bloque hovering) | :5897 OK
+2026-07-11 06:21:02 +0200 | patch_dca2 | SWAP relay a 1.4.0-dca2 (OK Adrian via sim-pc) | ventana 1783743655->1783743662
+2026-07-11 09:11:08 +0200 | v32_dca2_045 | RESTART relay B (v3.2 post-045, dca2) | :5897 OK
+2026-07-11 09:15:28 +0200 | v32_dca2_046 | RESTART relay B (v3.2 post-046, dca2) | :5897 OK
+2026-07-11 09:19:50 +0200 | v32_dca2_047 | RESTART relay B (v3.2 post-047, dca2) | :5897 OK
+2026-07-11 10:02:57 +0200 | crossing_031 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:04:30 +0200 | crossing_031 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:05:35 +0200 | crossing_032 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:07:30 +0200 | crossing_032 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:08:37 +0200 | crossing_033 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:10:42 +0200 | crossing_033 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:11:37 +0200 | crossing_034 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:13:32 +0200 | crossing_034 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:14:41 +0200 | crossing_035 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:16:33 +0200 | crossing_035 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:17:43 +0200 | crossing_036 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:19:34 +0200 | crossing_036 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:21:03 +0200 | crossing_037 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:22:55 +0200 | crossing_037 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:24:04 +0200 | crossing_038 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:25:56 +0200 | crossing_038 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:27:09 +0200 | crossing_039 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:29:02 +0200 | crossing_039 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:30:06 +0200 | crossing_040 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:32:00 +0200 | crossing_040 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 10:33:33 +0200 | crossing_041 | no_alt STOP | edge_b_relay parado
+2026-07-11 10:35:20 +0200 | crossing_041 | no_alt START | edge_b_relay arriba, :5897 escuchando
+2026-07-11 11:35:45 +0200 | retiro_servicio | STOP stack completo (fin de campaña, orden del conductor tras archivado verificado) | imágenes preservadas

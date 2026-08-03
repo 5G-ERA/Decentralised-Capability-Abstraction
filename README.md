@@ -56,6 +56,50 @@ Everything needed to produce the paper's Table III with real streams:
 The recorded CSVs replay through the SAME benchmark code as the synthetic
 ones: `python3 experiments/run_benchmark.py --streams experiments/streams_real --tag real`.
 
+## Current state — E-DCA (paper V4) supersedes the engine above
+
+The paper has since been restructured as **"Decentralised Capability Abstraction
+for Connected Intelligence Governance" (V4)**, which separates DCA as a theoretical
+abstraction (envelope, CLIS, MDR, the four responsibilities) from **E-DCA**, its
+realisation with subjective experience. The sections above describe the ORIGINAL
+engine and the v1 boundary campaign; both remain valid as recorded evidence, but
+the engine under active development is the one below.
+
+```
+section_vi_v4/     current E-DCA engine + all v7-protocol development results
+section_vi_v3/     superseded: additive controller (v3) and multiplicative Regret-Risk (v5)
+section_vi_v2/     superseded: 9-comparator replay engine
+experiments/       v1 boundary campaign: 100 real streams, Table III, final report
+deliveries/        what has been handed to the supervisor, dated
+```
+
+`section_vi_v4/` is pure-stdlib Python, deterministic, and runs in under a minute:
+
+```bash
+cd section_vi_v4/scripts
+python3 run_table_iii.py --n 30                 # Tables II and III, six methods
+python3 run_noise_robustness.py --n 30 --check  # noise robustness, +-0..20%
+python3 run_suppression_attribution.py --n 30   # transfer-suppression attribution (s7.3)
+python3 run_cf_horizon.py --n 30                # counterfactual horizon evidence (s11)
+python3 run_table_v_b.py                        # Table V-B, controlled successor witness
+python3 replay_mdr.py                           # independent MDR replay + fault injection
+python3 make_noise_report.py                    # rebuild the report PDF from the CSVs
+```
+
+Every table is generated into a machine-readable CSV by a named script from the
+frozen configuration — the protocol forbids manual transcription. Sub-stream seeds
+are derived with sha256, so runs are reproducible across processes and machines.
+
+**The held-out evaluation bank (seeds 9000-9299) has never been executed.** It stays
+that way until the development parameters are signed off and the configuration is
+frozen, per the protocol's gate. Everything currently in `section_vi_v4/results/`
+is development-bank evidence.
+
+Latest supervisor deliverable: [`deliveries/2026-08-03/`](deliveries/2026-08-03/) —
+noise robustness at +-10/20%, Tables II and III, the suppression attribution, the
+counterfactual-horizon evidence and Table V-B, with the open decisions listed in
+the cover note.
+
 ## Design notes
 
 - **QoE is evidence, not authority**: baselines treat quality indicators as

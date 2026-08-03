@@ -1,0 +1,4093 @@
+{
+  "stage1": [
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.1,
+      "kappa": 0.15,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.35,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.2,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7301812445360474,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8092207950422385,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.775,
+          0.35430100921138385
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.1,
+      "kappa": 0.15,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.325,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.05,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7159869242024021,
+        "hover_qoe_c": 0.7284543353299863,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8057347791365431,
+        "dep_qoe_c": 0.8090893823048618,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.36601022824435814
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.1,
+      "kappa": 0.15,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.325,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7159869242024021,
+        "hover_qoe_c": 0.7277851913622849,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8057347791365431,
+        "dep_qoe_c": 0.808965997560342,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.36601022824435814
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.1,
+      "kappa": 0.25,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.225,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.325,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7133098247022341,
+        "hover_qoe_c": 0.73126362924534,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.805109672148847,
+        "dep_qoe_c": 0.8113651994053968,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.9,
+          0.3700250857746865
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.1,
+      "kappa": 0.25,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.175,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.1,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7133098247022341,
+        "hover_qoe_c": 0.7292738788915852,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8049985719760776,
+        "dep_qoe_c": 0.8098937454019455,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.95,
+          0.4028436102993001
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.1,
+      "kappa": 0.25,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.175,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.025,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7133098247022341,
+        "hover_qoe_c": 0.7289039560834861,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8049985719760776,
+        "dep_qoe_c": 0.8097811871067951,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.95,
+          0.4028436102993001
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.15,
+      "kappa": 0.15,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.35,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.2,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7159800097352722,
+        "hover_qoe_c": 0.7300257337629784,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8057423097392282,
+        "dep_qoe_c": 0.8090841959050589,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.775,
+          0.35430100921138385
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.15,
+      "kappa": 0.15,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.325,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.05,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7159031669132567,
+        "hover_qoe_c": 0.7282988245569172,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8055787067267792,
+        "dep_qoe_c": 0.8089527831676822,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.36601022824435814
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.15,
+      "kappa": 0.15,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.325,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7159031669132567,
+        "hover_qoe_c": 0.7276296805892158,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8055787067267792,
+        "dep_qoe_c": 0.8088293984231624,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.36601022824435814
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.25,
+      "kappa": 0.15,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.35,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.225,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7154920657884861,
+        "hover_qoe_c": 0.7298861226080238,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8055724218455058,
+        "dep_qoe_c": 0.8103367896825872,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.775,
+          0.35430100921138385
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.25,
+      "kappa": 0.15,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.325,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.075,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7154152229664708,
+        "hover_qoe_c": 0.7281056623523021,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8054088188330567,
+        "dep_qoe_c": 0.8100816522248537,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.36601022824435814
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.25,
+      "kappa": 0.15,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.325,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.05,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7154152229664708,
+        "hover_qoe_c": 0.7274900694342612,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8054088188330567,
+        "dep_qoe_c": 0.809908330243036,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.36601022824435814
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.15,
+      "kappa": 0.25,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.35,
+        "hover_sw_s": 4.1,
+        "hover_sw_c": 3.225,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.325,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7144879597834352,
+        "hover_qoe_c": 0.731043361071334,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8049342735434808,
+        "dep_qoe_c": 0.812383550578916,
+        "d_sw_sq": [
+          -0.25,
+          0.19537078489309395
+        ],
+        "d_sw_cs": [
+          -0.875,
+          0.3659261169647816
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.15,
+      "kappa": 0.25,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.35,
+        "hover_sw_s": 4.1,
+        "hover_sw_c": 3.175,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7144879597834352,
+        "hover_qoe_c": 0.7291541497735293,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8048231733707114,
+        "dep_qoe_c": 0.8109426589561922,
+        "d_sw_sq": [
+          -0.25,
+          0.19537078489309395
+        ],
+        "d_sw_cs": [
+          -0.925,
+          0.3931761202546023
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.15,
+      "kappa": 0.25,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.35,
+        "hover_sw_s": 4.1,
+        "hover_sw_c": 3.175,
+        "hover_ctx": 0.494375,
+        "hover_iv": 5.95,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7144879597834352,
+        "hover_qoe_c": 0.7287312935962597,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8048231733707114,
+        "dep_qoe_c": 0.8107851065755656,
+        "d_sw_sq": [
+          -0.25,
+          0.19537078489309395
+        ],
+        "d_sw_cs": [
+          -0.925,
+          0.3931761202546023
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.25,
+      "kappa": 0.25,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.35,
+        "hover_sw_s": 4.1,
+        "hover_sw_c": 3.225,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.475,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7142220440458553,
+        "hover_qoe_c": 0.730864366219076,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8047692519798182,
+        "dep_qoe_c": 0.8122569454407351,
+        "d_sw_sq": [
+          -0.25,
+          0.19537078489309395
+        ],
+        "d_sw_cs": [
+          -0.875,
+          0.3659261169647816
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.25,
+      "kappa": 0.25,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.35,
+        "hover_sw_s": 4.1,
+        "hover_sw_c": 3.175,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.15,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7142220440458553,
+        "hover_qoe_c": 0.7289383914198326,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8046581518070488,
+        "dep_qoe_c": 0.8108710306798491,
+        "d_sw_sq": [
+          -0.25,
+          0.19537078489309395
+        ],
+        "d_sw_cs": [
+          -0.925,
+          0.3931761202546023
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.25,
+      "kappa": 0.25,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.35,
+        "hover_sw_s": 4.1,
+        "hover_sw_c": 3.175,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7142220440458553,
+        "hover_qoe_c": 0.7283367143207162,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8046581518070488,
+        "dep_qoe_c": 0.8106948075054189,
+        "d_sw_sq": [
+          -0.25,
+          0.19537078489309395
+        ],
+        "d_sw_cs": [
+          -0.925,
+          0.3931761202546023
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.1,
+      "kappa": 0.5,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.075,
+        "hover_sw_s": 3.75,
+        "hover_sw_c": 3.075,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7167276594433468,
+        "hover_qoe_c": 0.7308000220290584,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8027126995459951,
+        "dep_qoe_c": 0.814742285715764,
+        "d_sw_sq": [
+          -0.325,
+          0.2150224198209131
+        ],
+        "d_sw_cs": [
+          -0.675,
+          0.3320561815300352
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.1,
+      "kappa": 0.5,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.075,
+        "hover_sw_s": 3.75,
+        "hover_sw_c": 3,
+        "hover_ctx": 0.494375,
+        "hover_iv": 5.8,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7164747868188112,
+        "hover_qoe_c": 0.7297576913058227,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8026081664004073,
+        "dep_qoe_c": 0.8135564951568115,
+        "d_sw_sq": [
+          -0.325,
+          0.2150224198209131
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.3696921796472137
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.1,
+      "kappa": 0.5,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.075,
+        "hover_sw_s": 3.75,
+        "hover_sw_c": 3,
+        "hover_ctx": 0.494375,
+        "hover_iv": 5.675,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7164747868188112,
+        "hover_qoe_c": 0.7286947999939648,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8026081664004073,
+        "dep_qoe_c": 0.8128410396777438,
+        "d_sw_sq": [
+          -0.325,
+          0.2150224198209131
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.3696921796472137
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.15,
+      "kappa": 0.5,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.025,
+        "hover_sw_s": 3.725,
+        "hover_sw_c": 2.975,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.25,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7175428495308678,
+        "hover_qoe_c": 0.733722744839173,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8023683372734662,
+        "dep_qoe_c": 0.8158678434736093,
+        "d_sw_sq": [
+          -0.3,
+          0.21286422782416842
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.35612083803401795
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.15,
+      "kappa": 0.5,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.025,
+        "hover_sw_s": 3.725,
+        "hover_sw_c": 2.9,
+        "hover_ctx": 0.494375,
+        "hover_iv": 5.925,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.717218597582222,
+        "hover_qoe_c": 0.7324653574131614,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8022638041278785,
+        "dep_qoe_c": 0.8144574586232273,
+        "d_sw_sq": [
+          -0.3,
+          0.21286422782416842
+        ],
+        "d_sw_cs": [
+          -0.825,
+          0.38366622112295634
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.15,
+      "kappa": 0.5,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.025,
+        "hover_sw_s": 3.725,
+        "hover_sw_c": 2.9,
+        "hover_ctx": 0.494375,
+        "hover_iv": 5.85,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.717218597582222,
+        "hover_qoe_c": 0.7314024661013035,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8022638041278785,
+        "dep_qoe_c": 0.8138366679928232,
+        "d_sw_sq": [
+          -0.3,
+          0.21286422782416842
+        ],
+        "d_sw_cs": [
+          -0.825,
+          0.38366622112295634
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.25,
+      "kappa": 0.5,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.025,
+        "hover_sw_s": 3.725,
+        "hover_sw_c": 2.925,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.25,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7170165989153982,
+        "hover_qoe_c": 0.7354331177053668,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8019453478470363,
+        "dep_qoe_c": 0.8157976477280329,
+        "d_sw_sq": [
+          -0.3,
+          0.21286422782416842
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.3856667885557062
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.25,
+      "kappa": 0.5,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.025,
+        "hover_sw_s": 3.725,
+        "hover_sw_c": 2.9,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7166923469667523,
+        "hover_qoe_c": 0.7320340476626047,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8017943704015255,
+        "dep_qoe_c": 0.8132621685295841,
+        "d_sw_sq": [
+          -0.3,
+          0.21286422782416842
+        ],
+        "d_sw_cs": [
+          -0.825,
+          0.38366622112295634
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.5,
+      "alpha_sigma": 0.25,
+      "kappa": 0.5,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.025,
+        "hover_sw_s": 3.725,
+        "hover_sw_c": 2.9,
+        "hover_ctx": 0.494375,
+        "hover_iv": 5.85,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7166923469667523,
+        "hover_qoe_c": 0.7310456963483736,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8017943704015255,
+        "dep_qoe_c": 0.8136756844662661,
+        "d_sw_sq": [
+          -0.3,
+          0.21286422782416842
+        ],
+        "d_sw_cs": [
+          -0.825,
+          0.38366622112295634
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.1,
+      "kappa": 0.15,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.975,
+        "hover_sw_s": 3.675,
+        "hover_sw_c": 2.925,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.675,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7080819679502799,
+        "hover_qoe_c": 0.7275159382433145,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7967884407981527,
+        "dep_qoe_c": 0.8110974165756513,
+        "d_sw_sq": [
+          -0.3,
+          0.22413457495957131
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.3272942689103164
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.1,
+      "kappa": 0.15,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.975,
+        "hover_sw_s": 3.675,
+        "hover_sw_c": 2.85,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.3,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7076394054433048,
+        "hover_qoe_c": 0.7261597005623134,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7965078039254073,
+        "dep_qoe_c": 0.8100058564368,
+        "d_sw_sq": [
+          -0.3,
+          0.22413457495957131
+        ],
+        "d_sw_cs": [
+          -0.825,
+          0.3639016139224785
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.1,
+      "kappa": 0.15,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.975,
+        "hover_sw_s": 3.625,
+        "hover_sw_c": 2.85,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.125,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7075783716729989,
+        "hover_qoe_c": 0.7246491628345006,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7965078039254073,
+        "dep_qoe_c": 0.8091139430169387,
+        "d_sw_sq": [
+          -0.35,
+          0.23850624891023456
+        ],
+        "d_sw_cs": [
+          -0.775,
+          0.3327969659008635
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.15,
+      "kappa": 0.15,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.975,
+        "hover_sw_s": 3.6,
+        "hover_sw_c": 2.875,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.625,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7080768716388908,
+        "hover_qoe_c": 0.7292358572122984,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7964686811395023,
+        "dep_qoe_c": 0.810895628861832,
+        "d_sw_sq": [
+          -0.375,
+          0.23992172868966224
+        ],
+        "d_sw_cs": [
+          -0.725,
+          0.35775937336535185
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.15,
+      "kappa": 0.15,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.975,
+        "hover_sw_s": 3.6,
+        "hover_sw_c": 2.85,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.175,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7077161691093059,
+        "hover_qoe_c": 0.7260134732945438,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.796188044266757,
+        "dep_qoe_c": 0.8097899102080692,
+        "d_sw_sq": [
+          -0.375,
+          0.23992172868966224
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.3629699429528284
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.15,
+      "kappa": 0.15,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.975,
+        "hover_sw_s": 3.55,
+        "hover_sw_c": 2.85,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.025,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7076551353389999,
+        "hover_qoe_c": 0.7245029355667311,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.796188044266757,
+        "dep_qoe_c": 0.8089509871726482,
+        "d_sw_sq": [
+          -0.425,
+          0.25193767035437503
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.3306627377764936
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.25,
+      "kappa": 0.15,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.975,
+        "hover_sw_s": 3.6,
+        "hover_sw_c": 2.875,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.55,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7077752691543931,
+        "hover_qoe_c": 0.729145314106262,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7963125777444227,
+        "dep_qoe_c": 0.8109378112685024,
+        "d_sw_sq": [
+          -0.375,
+          0.23992172868966224
+        ],
+        "d_sw_cs": [
+          -0.725,
+          0.35775937336535185
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.25,
+      "kappa": 0.15,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.975,
+        "hover_sw_s": 3.55,
+        "hover_sw_c": 2.85,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.175,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7072775189326426,
+        "hover_qoe_c": 0.7257821852202481,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7960319408716773,
+        "dep_qoe_c": 0.8098374403811689,
+        "d_sw_sq": [
+          -0.425,
+          0.25193767035437503
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.3306627377764936
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.25,
+      "kappa": 0.15,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.975,
+        "hover_sw_s": 3.55,
+        "hover_sw_c": 2.85,
+        "hover_ctx": 0.498125,
+        "hover_iv": 5.95,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7072775189326426,
+        "hover_qoe_c": 0.7244123924606947,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7960319408716773,
+        "dep_qoe_c": 0.8089379041101097,
+        "d_sw_sq": [
+          -0.425,
+          0.25193767035437503
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.3306627377764936
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.1,
+      "kappa": 0.25,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.85,
+        "hover_sw_s": 3.325,
+        "hover_sw_c": 2.675,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7090749798458631,
+        "hover_qoe_c": 0.7320485470547347,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8005330823761918,
+        "dep_qoe_c": 0.8143001484535711,
+        "d_sw_sq": [
+          -0.525,
+          0.2892500914167796
+        ],
+        "d_sw_cs": [
+          -0.65,
+          0.2767412936114587
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.1,
+      "kappa": 0.25,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.85,
+        "hover_sw_s": 3.3,
+        "hover_sw_c": 2.65,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.375,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7084596692372563,
+        "hover_qoe_c": 0.728477877484962,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7999156935035644,
+        "dep_qoe_c": 0.8117447823725734,
+        "d_sw_sq": [
+          -0.55,
+          0.29733155110423665
+        ],
+        "d_sw_cs": [
+          -0.65,
+          0.2676950044072833
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.1,
+      "kappa": 0.25,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.85,
+        "hover_sw_s": 3.3,
+        "hover_sw_c": 2.65,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.35,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7084596692372563,
+        "hover_qoe_c": 0.7273484903390405,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7999156935035644,
+        "dep_qoe_c": 0.8110651729092688,
+        "d_sw_sq": [
+          -0.55,
+          0.29733155110423665
+        ],
+        "d_sw_cs": [
+          -0.65,
+          0.2676950044072833
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.15,
+      "kappa": 0.25,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.85,
+        "hover_sw_s": 3.325,
+        "hover_sw_c": 2.675,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7086944264005585,
+        "hover_qoe_c": 0.7317030830859028,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8005246927756532,
+        "dep_qoe_c": 0.8141334899159155,
+        "d_sw_sq": [
+          -0.525,
+          0.2892500914167796
+        ],
+        "d_sw_cs": [
+          -0.65,
+          0.2767412936114587
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.15,
+      "kappa": 0.25,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.85,
+        "hover_sw_s": 3.3,
+        "hover_sw_c": 2.65,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.45,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7081463711428523,
+        "hover_qoe_c": 0.7282689111787897,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7999073039030258,
+        "dep_qoe_c": 0.8117781978957657,
+        "d_sw_sq": [
+          -0.55,
+          0.29733155110423665
+        ],
+        "d_sw_cs": [
+          -0.65,
+          0.2676950044072833
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.15,
+      "kappa": 0.25,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.85,
+        "hover_sw_s": 3.3,
+        "hover_sw_c": 2.6,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.45,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7081463711428523,
+        "hover_qoe_c": 0.7287671316536888,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7999073039030258,
+        "dep_qoe_c": 0.8109880695579565,
+        "d_sw_sq": [
+          -0.55,
+          0.29733155110423665
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.3075100998966725
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.25,
+      "kappa": 0.25,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.85,
+        "hover_sw_s": 3.325,
+        "hover_sw_c": 2.65,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.625,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7082787633121992,
+        "hover_qoe_c": 0.7315139781610402,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8001405662229133,
+        "dep_qoe_c": 0.8138084410661061,
+        "d_sw_sq": [
+          -0.525,
+          0.2892500914167796
+        ],
+        "d_sw_cs": [
+          -0.675,
+          0.29263572349709227
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.25,
+      "kappa": 0.25,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.85,
+        "hover_sw_s": 3.3,
+        "hover_sw_c": 2.625,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.425,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.707730708054493,
+        "hover_qoe_c": 0.728180909890494,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7995045065564824,
+        "dep_qoe_c": 0.8114988407412469,
+        "d_sw_sq": [
+          -0.55,
+          0.29733155110423665
+        ],
+        "d_sw_cs": [
+          -0.675,
+          0.2840960021921084
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.25,
+      "kappa": 0.25,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": true,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 3.85,
+        "hover_sw_s": 3.3,
+        "hover_sw_c": 2.6,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.4,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.707730708054493,
+        "hover_qoe_c": 0.7285737166305714,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.7995045065564824,
+        "dep_qoe_c": 0.8107087124034378,
+        "d_sw_sq": [
+          -0.55,
+          0.29733155110423665
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.3075100998966725
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.1,
+      "kappa": 0.5,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 0.95,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.975,
+        "hover_sw_s": 2.875,
+        "hover_sw_c": 2.2,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.7,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7272845522712409,
+        "hover_qoe_c": 0.7374633919296614,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8071592866854126,
+        "dep_qoe_c": 0.8172083743232146,
+        "d_sw_sq": [
+          -0.1,
+          0.09415535443739124
+        ],
+        "d_sw_cs": [
+          -0.675,
+          0.3090079660412059
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.1,
+      "kappa": 0.5,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 0.95,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.975,
+        "hover_sw_s": 2.875,
+        "hover_sw_c": 2.025,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.225,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7257842226049477,
+        "hover_qoe_c": 0.7405618330065887,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8065627043733907,
+        "dep_qoe_c": 0.8187517335852379,
+        "d_sw_sq": [
+          -0.1,
+          0.09415535443739124
+        ],
+        "d_sw_cs": [
+          -0.85,
+          0.36161050018791463
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.1,
+      "kappa": 0.5,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 0.95,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.975,
+        "hover_sw_s": 2.875,
+        "hover_sw_c": 2.025,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.075,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.72565401867205,
+        "hover_qoe_c": 0.7402703167433263,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8065049946819242,
+        "dep_qoe_c": 0.818429779468736,
+        "d_sw_sq": [
+          -0.1,
+          0.09415535443739124
+        ],
+        "d_sw_cs": [
+          -0.85,
+          0.36161050018791463
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.15,
+      "kappa": 0.5,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 0.975,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.975,
+        "hover_sw_s": 2.875,
+        "hover_sw_c": 2.15,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.825,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7266101039912353,
+        "hover_qoe_c": 0.7391379050668094,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8082184054002233,
+        "dep_qoe_c": 0.8182561726830402,
+        "d_sw_sq": [
+          -0.1,
+          0.09415535443739124
+        ],
+        "d_sw_cs": [
+          -0.725,
+          0.3137530876342095
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.15,
+      "kappa": 0.5,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 0.975,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.975,
+        "hover_sw_s": 2.875,
+        "hover_sw_c": 1.975,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.25,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7251238477598916,
+        "hover_qoe_c": 0.7417073856002332,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8073592262039432,
+        "dep_qoe_c": 0.8186173054098744,
+        "d_sw_sq": [
+          -0.1,
+          0.09415535443739124
+        ],
+        "d_sw_cs": [
+          -0.9,
+          0.3633090088305489
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.15,
+      "kappa": 0.5,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 0.975,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.975,
+        "hover_sw_s": 2.875,
+        "hover_sw_c": 1.975,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.075,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7249936438269939,
+        "hover_qoe_c": 0.741142421305754,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8073015165124766,
+        "dep_qoe_c": 0.8182911200542046,
+        "d_sw_sq": [
+          -0.1,
+          0.09415535443739124
+        ],
+        "d_sw_cs": [
+          -0.9,
+          0.3633090088305489
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.25,
+      "kappa": 0.5,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 0.975,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.975,
+        "hover_sw_s": 2.875,
+        "hover_sw_c": 2.2,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6.4,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7259970569557695,
+        "hover_qoe_c": 0.7372169155692817,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8069375358380622,
+        "dep_qoe_c": 0.8167282661376645,
+        "d_sw_sq": [
+          -0.1,
+          0.09415535443739124
+        ],
+        "d_sw_cs": [
+          -0.675,
+          0.3090079660412059
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.25,
+      "kappa": 0.5,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 0.975,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.975,
+        "hover_sw_s": 2.875,
+        "hover_sw_c": 1.975,
+        "hover_ctx": 0.498125,
+        "hover_iv": 6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7248418556190743,
+        "hover_qoe_c": 0.7413914396915757,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8063183722673267,
+        "dep_qoe_c": 0.8186375233965171,
+        "d_sw_sq": [
+          -0.1,
+          0.09415535443739124
+        ],
+        "d_sw_cs": [
+          -0.9,
+          0.3633090088305489
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.3,
+      "alpha_sigma": 0.25,
+      "kappa": 0.5,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": true,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 0.975,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.975,
+        "hover_sw_s": 2.875,
+        "hover_sw_c": 1.975,
+        "hover_ctx": 0.498125,
+        "hover_iv": 5.7,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7248418556190743,
+        "hover_qoe_c": 0.7408911572740622,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8063183722673267,
+        "dep_qoe_c": 0.818372198429902,
+        "d_sw_sq": [
+          -0.1,
+          0.09415535443739124
+        ],
+        "d_sw_cs": [
+          -0.9,
+          0.3633090088305489
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.1,
+      "kappa": 0.15,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.85,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.95,
+        "hover_sw_s": 2.85,
+        "hover_sw_c": 2.275,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.425,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7199268815647497,
+        "hover_qoe_c": 0.7309151288271158,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8045663816347352,
+        "dep_qoe_c": 0.8116787036004564,
+        "d_sw_sq": [
+          -0.1,
+          0.11743235914499449
+        ],
+        "d_sw_cs": [
+          -0.575,
+          0.2707819162238242
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.1,
+      "kappa": 0.15,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.85,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.95,
+        "hover_sw_s": 2.85,
+        "hover_sw_c": 2.075,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.45,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7184402189389658,
+        "hover_qoe_c": 0.7354652390762171,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8035792552069114,
+        "dep_qoe_c": 0.815204700445154,
+        "d_sw_sq": [
+          -0.1,
+          0.11743235914499449
+        ],
+        "d_sw_cs": [
+          -0.775,
+          0.3098038668213099
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.1,
+      "kappa": 0.15,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.85,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.95,
+        "hover_sw_s": 2.85,
+        "hover_sw_c": 2.05,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7181727147720112,
+        "hover_qoe_c": 0.7347879802681343,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8033514561146101,
+        "dep_qoe_c": 0.8143794589210088,
+        "d_sw_sq": [
+          -0.1,
+          0.11743235914499449
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.3306627377764936
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.15,
+      "kappa": 0.15,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.875,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.95,
+        "hover_sw_s": 2.825,
+        "hover_sw_c": 2.225,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.65,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7197297709173981,
+        "hover_qoe_c": 0.7329198206565611,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8045548860288587,
+        "dep_qoe_c": 0.811474156161924,
+        "d_sw_sq": [
+          -0.125,
+          0.1252950364294059
+        ],
+        "d_sw_cs": [
+          -0.6,
+          0.2789570318902637
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.15,
+      "kappa": 0.15,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.875,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.95,
+        "hover_sw_s": 2.825,
+        "hover_sw_c": 2.025,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.525,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.718300662761506,
+        "hover_qoe_c": 0.7372420085892543,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8034510669910995,
+        "dep_qoe_c": 0.8150484321641327,
+        "d_sw_sq": [
+          -0.125,
+          0.1252950364294059
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.31541653371944495
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.15,
+      "kappa": 0.15,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.875,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.95,
+        "hover_sw_s": 2.825,
+        "hover_sw_c": 2,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.05,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7180331585945513,
+        "hover_qoe_c": 0.7365647497811715,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8032798610927169,
+        "dep_qoe_c": 0.8142905533717427,
+        "d_sw_sq": [
+          -0.125,
+          0.1252950364294059
+        ],
+        "d_sw_cs": [
+          -0.825,
+          0.3357437591301911
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.25,
+      "kappa": 0.15,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.875,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.95,
+        "hover_sw_s": 2.825,
+        "hover_sw_c": 2.225,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.65,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7195285896351795,
+        "hover_qoe_c": 0.7326969363490605,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8033196701368355,
+        "dep_qoe_c": 0.8114775697242274,
+        "d_sw_sq": [
+          -0.125,
+          0.1252950364294059
+        ],
+        "d_sw_cs": [
+          -0.6,
+          0.2789570318902637
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.25,
+      "kappa": 0.15,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.875,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.95,
+        "hover_sw_s": 2.825,
+        "hover_sw_c": 2.025,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.475,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7182992916483733,
+        "hover_qoe_c": 0.7370937154714778,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8022158510990762,
+        "dep_qoe_c": 0.8149389955799625,
+        "d_sw_sq": [
+          -0.125,
+          0.1252950364294059
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.31541653371944495
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.25,
+      "kappa": 0.15,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.875,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.95,
+        "hover_sw_s": 2.825,
+        "hover_sw_c": 2,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.05,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7182281684694289,
+        "hover_qoe_c": 0.7364058077629754,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8020446452006936,
+        "dep_qoe_c": 0.8142483415823236,
+        "d_sw_sq": [
+          -0.125,
+          0.1252950364294059
+        ],
+        "d_sw_cs": [
+          -0.825,
+          0.3357437591301911
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.1,
+      "kappa": 0.25,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.775,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.65,
+        "hover_sw_s": 2.575,
+        "hover_sw_c": 1.825,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.8,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7252561339936777,
+        "hover_qoe_c": 0.7441971793204496,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8082411366478324,
+        "dep_qoe_c": 0.8170093661919763,
+        "d_sw_sq": [
+          -0.075,
+          0.0826656844441234
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.3196817327537034
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.1,
+      "kappa": 0.25,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.775,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.6,
+        "hover_sw_s": 2.525,
+        "hover_sw_c": 1.725,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 5.525,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7249298935937114,
+        "hover_qoe_c": 0.7435448975086624,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8081799555629304,
+        "dep_qoe_c": 0.8171797345646931,
+        "d_sw_sq": [
+          -0.075,
+          0.0826656844441234
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.3452362996037678
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.1,
+      "kappa": 0.25,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.775,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.6,
+        "hover_sw_s": 2.525,
+        "hover_sw_c": 1.725,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 5.475,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7248659845148482,
+        "hover_qoe_c": 0.7427332978546404,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8081214013385813,
+        "dep_qoe_c": 0.8166781578974573,
+        "d_sw_sq": [
+          -0.075,
+          0.0826656844441234
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.3452362996037678
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.15,
+      "kappa": 0.25,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.8,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.6,
+        "hover_sw_s": 2.525,
+        "hover_sw_c": 1.825,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 6.85,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7265008299052257,
+        "hover_qoe_c": 0.7438679139069488,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8080066862453121,
+        "dep_qoe_c": 0.8165106481219654,
+        "d_sw_sq": [
+          -0.075,
+          0.0826656844441234
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.29939494540378153
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.25,
+      "kappa": 0.25,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.8,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.6,
+        "hover_sw_s": 2.525,
+        "hover_sw_c": 1.775,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 7.125,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7259504522385618,
+        "hover_qoe_c": 0.7454222658986595,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8080204638198772,
+        "dep_qoe_c": 0.8165153258184786,
+        "d_sw_sq": [
+          -0.075,
+          0.0826656844441234
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.3038850997435607
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.15,
+      "kappa": 0.25,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.8,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.55,
+        "hover_sw_s": 2.475,
+        "hover_sw_c": 1.725,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 5.575,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7263510035296667,
+        "hover_qoe_c": 0.7434046855693474,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8080138457545379,
+        "dep_qoe_c": 0.8169728288369862,
+        "d_sw_sq": [
+          -0.075,
+          0.0826656844441234
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.3118834430541032
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.15,
+      "kappa": 0.25,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.8,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.55,
+        "hover_sw_s": 2.475,
+        "hover_sw_c": 1.725,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 5.5,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7262870944508037,
+        "hover_qoe_c": 0.7425930859153254,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8079552915301889,
+        "dep_qoe_c": 0.8164712521697505,
+        "d_sw_sq": [
+          -0.075,
+          0.0826656844441234
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.3118834430541032
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.25,
+      "kappa": 0.25,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.8,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.55,
+        "hover_sw_s": 2.475,
+        "hover_sw_c": 1.675,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 5.775,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7259188599845019,
+        "hover_qoe_c": 0.7450023148107235,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8080081145119876,
+        "dep_qoe_c": 0.8169319889651662,
+        "d_sw_sq": [
+          -0.075,
+          0.0826656844441234
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.31541653371944495
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.25,
+      "kappa": 0.25,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.8,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.55,
+        "hover_sw_s": 2.475,
+        "hover_sw_c": 1.675,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 5.525,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7257979399288631,
+        "hover_qoe_c": 0.7441907151567017,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8079495602876385,
+        "dep_qoe_c": 0.816430263878205,
+        "d_sw_sq": [
+          -0.075,
+          0.0826656844441234
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.31541653371944495
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.25,
+      "kappa": 0.5,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.65,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 2.05,
+        "hover_sw_s": 1.875,
+        "hover_sw_c": 1.3,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 4.6,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7350137209379828,
+        "hover_qoe_c": 0.7542932572580776,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8132261249190291,
+        "dep_qoe_c": 0.8162306209129361,
+        "d_sw_sq": [
+          -0.175,
+          0.17028415166330746
+        ],
+        "d_sw_cs": [
+          -0.575,
+          0.2615295737554702
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.1,
+      "kappa": 0.5,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.575,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 1.975,
+        "hover_sw_s": 1.75,
+        "hover_sw_c": 1.25,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 5,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7372141406193264,
+        "hover_qoe_c": 0.7562105414991205,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8140784254550937,
+        "dep_qoe_c": 0.8156120919634585,
+        "d_sw_sq": [
+          -0.225,
+          0.19203358413542518
+        ],
+        "d_sw_cs": [
+          -0.5,
+          0.2530349119522179
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.1,
+      "kappa": 0.5,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.575,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 1.975,
+        "hover_sw_s": 1.725,
+        "hover_sw_c": 1.05,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 4.525,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7367077252474983,
+        "hover_qoe_c": 0.7624266729359945,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8136423647403735,
+        "dep_qoe_c": 0.8182111185732052,
+        "d_sw_sq": [
+          -0.25,
+          0.19537078489309395
+        ],
+        "d_sw_cs": [
+          -0.675,
+          0.3009332066618685
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.1,
+      "kappa": 0.5,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.575,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 1.975,
+        "hover_sw_s": 1.725,
+        "hover_sw_c": 1.05,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 4.4,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7367077252474983,
+        "hover_qoe_c": 0.7624266729359945,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8135341375906416,
+        "dep_qoe_c": 0.8179992452264869,
+        "d_sw_sq": [
+          -0.25,
+          0.19537078489309395
+        ],
+        "d_sw_cs": [
+          -0.675,
+          0.3009332066618685
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.15,
+      "kappa": 0.5,
+      "nu": 0.05,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.625,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 1.975,
+        "hover_sw_s": 1.75,
+        "hover_sw_c": 1.25,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 4.7,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.736720131593003,
+        "hover_qoe_c": 0.755756445456722,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.813946768499874,
+        "dep_qoe_c": 0.8155230684372132,
+        "d_sw_sq": [
+          -0.225,
+          0.19203358413542518
+        ],
+        "d_sw_cs": [
+          -0.5,
+          0.2530349119522179
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.15,
+      "kappa": 0.5,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.625,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 1.975,
+        "hover_sw_s": 1.75,
+        "hover_sw_c": 1.05,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 4.45,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7358322441617832,
+        "hover_qoe_c": 0.7620436629979644,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8135472183824566,
+        "dep_qoe_c": 0.818298981265877,
+        "d_sw_sq": [
+          -0.225,
+          0.19203358413542518
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.3075100998966725
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.15,
+      "kappa": 0.5,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.625,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 1.975,
+        "hover_sw_s": 1.75,
+        "hover_sw_c": 1.05,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 4.25,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7358322441617832,
+        "hover_qoe_c": 0.7620436629979644,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8135472183824566,
+        "dep_qoe_c": 0.818155022573107,
+        "d_sw_sq": [
+          -0.225,
+          0.19203358413542518
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.3075100998966725
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.25,
+      "kappa": 0.5,
+      "nu": 0.1,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.65,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 1.975,
+        "hover_sw_s": 1.85,
+        "hover_sw_c": 1.15,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 4.5,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7361886336964251,
+        "hover_qoe_c": 0.7585112886080396,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8126199481063865,
+        "dep_qoe_c": 0.8188459374985423,
+        "d_sw_sq": [
+          -0.125,
+          0.14361049529534517
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.33802806741300984
+        ]
+      }
+    },
+    {
+      "alpha_E": 0.2,
+      "alpha_sigma": 0.25,
+      "kappa": 0.5,
+      "nu": 0.2,
+      "gates": {
+        "ordinary_handover": false,
+        "cross_no_context": true,
+        "qoe_oscillates": false,
+        "hover_admissible": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 4,
+      "s": {
+        "cross_ordinary_handover": 0.65,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 1.975,
+        "hover_sw_s": 1.85,
+        "hover_sw_c": 1.15,
+        "hover_ctx": 0.5008333333333334,
+        "hover_iv": 4.25,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7361886336964251,
+        "hover_qoe_c": 0.7585112886080396,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8126199481063865,
+        "dep_qoe_c": 0.8188459374985423,
+        "d_sw_sq": [
+          -0.125,
+          0.14361049529534517
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.33802806741300984
+        ]
+      }
+    }
+  ],
+  "stage2": [
+    {
+      "b_s": 0.45,
+      "tau_s": 15.0,
+      "b_c": 0.45,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 3.825,
+        "hover_sw_c": 3.075,
+        "hover_ctx": 0.494375,
+        "hover_iv": 8.5,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7314425880732568,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8123332043091056,
+        "d_sw_sq": [
+          -0.575,
+          0.2615295737554702
+        ],
+        "d_sw_cs": [
+          -0.75,
+          0.2956704679893236
+        ]
+      }
+    },
+    {
+      "b_s": 0.15,
+      "tau_s": 15.0,
+      "b_c": 0.45,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.2,
+        "hover_sw_c": 3.225,
+        "hover_ctx": 0.494375,
+        "hover_iv": 9.225,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7314505646408006,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.814009812149584,
+        "d_sw_sq": [
+          -0.2,
+          0.1883107088747825
+        ],
+        "d_sw_cs": [
+          -0.975,
+          0.3679394808096319
+        ]
+      }
+    },
+    {
+      "b_s": 0.3,
+      "tau_s": 10.0,
+      "b_c": 0.45,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.225,
+        "hover_ctx": 0.494375,
+        "hover_iv": 8.85,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7309830172789942,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8135202622537304,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.9,
+          0.3700250857746865
+        ]
+      }
+    },
+    {
+      "b_s": 0.3,
+      "tau_s": 15.0,
+      "b_c": 0.45,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.05,
+        "hover_sw_c": 3.225,
+        "hover_ctx": 0.494375,
+        "hover_iv": 8.35,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7293220496131372,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8123958563680055,
+        "d_sw_sq": [
+          -0.35,
+          0.22794758731801168
+        ],
+        "d_sw_cs": [
+          -0.825,
+          0.3357437591301911
+        ]
+      }
+    },
+    {
+      "b_s": 0.45,
+      "tau_s": 10.0,
+      "b_c": 0.45,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.075,
+        "hover_sw_c": 3.225,
+        "hover_ctx": 0.494375,
+        "hover_iv": 8.375,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.729480162518613,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8126093385940353,
+        "d_sw_sq": [
+          -0.325,
+          0.2150224198209131
+        ],
+        "d_sw_cs": [
+          -0.85,
+          0.36161050018791463
+        ]
+      }
+    },
+    {
+      "b_s": 0.45,
+      "tau_s": 15.0,
+      "b_c": 0.3,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 3.825,
+        "hover_sw_c": 3.225,
+        "hover_ctx": 0.494375,
+        "hover_iv": 5.625,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7304901441191863,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8132423106119386,
+        "d_sw_sq": [
+          -0.575,
+          0.2615295737554702
+        ],
+        "d_sw_cs": [
+          -0.6,
+          0.2699849948347082
+        ]
+      }
+    },
+    {
+      "b_s": 0.3,
+      "tau_s": 15.0,
+      "b_c": 0.3,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.05,
+        "hover_sw_c": 3.275,
+        "hover_ctx": 0.494375,
+        "hover_iv": 5.925,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7301529504035095,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8103664703083492,
+        "d_sw_sq": [
+          -0.35,
+          0.22794758731801168
+        ],
+        "d_sw_cs": [
+          -0.775,
+          0.3327969659008635
+        ]
+      }
+    },
+    {
+      "b_s": 0.45,
+      "tau_s": 10.0,
+      "b_c": 0.3,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.075,
+        "hover_sw_c": 3.275,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.025,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7304485168250927,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8105526901785378,
+        "d_sw_sq": [
+          -0.325,
+          0.2150224198209131
+        ],
+        "d_sw_cs": [
+          -0.8,
+          0.35921909606027214
+        ]
+      }
+    },
+    {
+      "b_s": 0.3,
+      "tau_s": 10.0,
+      "b_c": 0.3,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.35,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.2,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7301812445360474,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8092207950422385,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.775,
+          0.35430100921138385
+        ]
+      }
+    },
+    {
+      "b_s": 0.45,
+      "tau_s": 15.0,
+      "b_c": 0.15,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 3.825,
+        "hover_sw_c": 3.375,
+        "hover_ctx": 0.494375,
+        "hover_iv": 3.025,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7282311277518321,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8074648582095093,
+        "d_sw_sq": [
+          -0.575,
+          0.2615295737554702
+        ],
+        "d_sw_cs": [
+          -0.45,
+          0.242601075948319
+        ]
+      }
+    },
+    {
+      "b_s": 0.15,
+      "tau_s": 15.0,
+      "b_c": 0.3,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.2,
+        "hover_sw_c": 3.5,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.5,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7259674381575719,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8087865787214489,
+        "d_sw_sq": [
+          -0.2,
+          0.1883107088747825
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.31541653371944484
+        ]
+      }
+    },
+    {
+      "b_s": 0.3,
+      "tau_s": 15.0,
+      "b_c": 0.15,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.05,
+        "hover_sw_c": 3.625,
+        "hover_ctx": 0.494375,
+        "hover_iv": 3.225,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7220974473370979,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8032196365531512,
+        "d_sw_sq": [
+          -0.35,
+          0.22794758731801168
+        ],
+        "d_sw_cs": [
+          -0.425,
+          0.23156496568637777
+        ]
+      }
+    },
+    {
+      "b_s": 0.45,
+      "tau_s": 10.0,
+      "b_c": 0.15,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.075,
+        "hover_sw_c": 3.625,
+        "hover_ctx": 0.494375,
+        "hover_iv": 3.275,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7222241808006489,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8043789228514397,
+        "d_sw_sq": [
+          -0.325,
+          0.2150224198209131
+        ],
+        "d_sw_cs": [
+          -0.45,
+          0.2621174135030682
+        ]
+      }
+    },
+    {
+      "b_s": 0.3,
+      "tau_s": 10.0,
+      "b_c": 0.15,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.125,
+        "hover_sw_c": 3.85,
+        "hover_ctx": 0.494375,
+        "hover_iv": 3,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7175020198917392,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8022919397510213,
+        "d_sw_sq": [
+          -0.275,
+          0.21039151537927986
+        ],
+        "d_sw_cs": [
+          -0.275,
+          0.19834177960899094
+        ]
+      }
+    },
+    {
+      "b_s": 0.15,
+      "tau_s": 15.0,
+      "b_c": 0.15,
+      "gates": {
+        "S<QoE": true,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 6,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.2,
+        "hover_sw_c": 4,
+        "hover_ctx": 0.494375,
+        "hover_iv": 2.825,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7157769157831779,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8012584165763772,
+        "d_sw_sq": [
+          -0.2,
+          0.1883107088747825
+        ],
+        "d_sw_cs": [
+          -0.2,
+          0.17474494233537885
+        ]
+      }
+    },
+    {
+      "b_s": 0.15,
+      "tau_s": 10.0,
+      "b_c": 0.45,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.25,
+        "hover_sw_c": 3.275,
+        "hover_ctx": 0.494375,
+        "hover_iv": 9.575,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7295353062725972,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.813326838781791,
+        "d_sw_sq": [
+          -0.15,
+          0.1653313688882468
+        ],
+        "d_sw_cs": [
+          -0.975,
+          0.3679394808096319
+        ]
+      }
+    },
+    {
+      "b_s": 0.45,
+      "tau_s": 5.0,
+      "b_c": 0.45,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.25,
+        "hover_sw_c": 3.275,
+        "hover_ctx": 0.494375,
+        "hover_iv": 9.275,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7297090139996723,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8134847955752073,
+        "d_sw_sq": [
+          -0.15,
+          0.1653313688882468
+        ],
+        "d_sw_cs": [
+          -0.975,
+          0.3679394808096319
+        ]
+      }
+    },
+    {
+      "b_s": 0.15,
+      "tau_s": 5.0,
+      "b_c": 0.45,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.4,
+        "hover_sw_c": 3.3,
+        "hover_ctx": 0.494375,
+        "hover_iv": 9.675,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7307512292536138,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.811369190934152,
+        "d_sw_sq": [
+          0,
+          0.0
+        ],
+        "d_sw_cs": [
+          -1.1,
+          0.3700250857746865
+        ]
+      }
+    },
+    {
+      "b_s": 0.3,
+      "tau_s": 5.0,
+      "b_c": 0.45,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.3,
+        "hover_sw_c": 3.3,
+        "hover_ctx": 0.494375,
+        "hover_iv": 9.425,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7299176996440454,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8123483240624848,
+        "d_sw_sq": [
+          -0.1,
+          0.1368045583286141
+        ],
+        "d_sw_cs": [
+          -1,
+          0.371353725905086
+        ]
+      }
+    },
+    {
+      "b_s": 0.15,
+      "tau_s": 10.0,
+      "b_c": 0.3,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.25,
+        "hover_sw_c": 3.6,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.425,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7226573680888686,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8060447197561998,
+        "d_sw_sq": [
+          -0.15,
+          0.1653313688882468
+        ],
+        "d_sw_cs": [
+          -0.65,
+          0.28550108895566717
+        ]
+      }
+    },
+    {
+      "b_s": 0.45,
+      "tau_s": 5.0,
+      "b_c": 0.3,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.25,
+        "hover_sw_c": 3.625,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.2,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7223979299648317,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8062478827448684,
+        "d_sw_sq": [
+          -0.15,
+          0.1653313688882468
+        ],
+        "d_sw_cs": [
+          -0.625,
+          0.268956912000455
+        ]
+      }
+    },
+    {
+      "b_s": 0.3,
+      "tau_s": 5.0,
+      "b_c": 0.3,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.3,
+        "hover_sw_c": 3.675,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.25,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7216236532353842,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8054969811872168,
+        "d_sw_sq": [
+          -0.1,
+          0.1368045583286141
+        ],
+        "d_sw_cs": [
+          -0.625,
+          0.268956912000455
+        ]
+      }
+    },
+    {
+      "b_s": 0.15,
+      "tau_s": 5.0,
+      "b_c": 0.3,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.4,
+        "hover_sw_c": 3.7,
+        "hover_ctx": 0.494375,
+        "hover_iv": 6.375,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7224111384778046,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8063466806543993,
+        "d_sw_sq": [
+          0,
+          0.0
+        ],
+        "d_sw_cs": [
+          -0.7,
+          0.2824660633121737
+        ]
+      }
+    },
+    {
+      "b_s": 0.15,
+      "tau_s": 10.0,
+      "b_c": 0.15,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.25,
+        "hover_sw_c": 4,
+        "hover_ctx": 0.494375,
+        "hover_iv": 3.05,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7166890555123545,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8025461563204964,
+        "d_sw_sq": [
+          -0.15,
+          0.1653313688882468
+        ],
+        "d_sw_cs": [
+          -0.25,
+          0.19537078489309395
+        ]
+      }
+    },
+    {
+      "b_s": 0.45,
+      "tau_s": 5.0,
+      "b_c": 0.15,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.25,
+        "hover_sw_c": 4,
+        "hover_ctx": 0.494375,
+        "hover_iv": 2.975,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7166802228220193,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8023558310221243,
+        "d_sw_sq": [
+          -0.15,
+          0.1653313688882468
+        ],
+        "d_sw_cs": [
+          -0.25,
+          0.19537078489309395
+        ]
+      }
+    },
+    {
+      "b_s": 0.15,
+      "tau_s": 5.0,
+      "b_c": 0.15,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.4,
+        "hover_sw_c": 4.025,
+        "hover_ctx": 0.494375,
+        "hover_iv": 3.225,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7185990214091894,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.803697657093097,
+        "d_sw_sq": [
+          0,
+          0.0
+        ],
+        "d_sw_cs": [
+          -0.375,
+          0.23992172868966224
+        ]
+      }
+    },
+    {
+      "b_s": 0.3,
+      "tau_s": 5.0,
+      "b_c": 0.15,
+      "gates": {
+        "S<QoE": false,
+        "C<S": true,
+        "interventions": true,
+        "no_qoe_loss": true,
+        "acquisition": true,
+        "ctx_occupancy": true
+      },
+      "n_pass": 5,
+      "s": {
+        "cross_ordinary_handover": 1.0,
+        "cross_ctx": 0.0,
+        "hover_sw_qoe": 4.4,
+        "hover_sw_s": 4.3,
+        "hover_sw_c": 4.025,
+        "hover_ctx": 0.494375,
+        "hover_iv": 2.9,
+        "hover_local": 0.0,
+        "hover_qoe_qoe": 0.7160637670244175,
+        "hover_qoe_c": 0.7175944250948748,
+        "dep_acq": 1.0,
+        "dep_qoe_qoe": 0.8058983821489921,
+        "dep_qoe_c": 0.8030728931327271,
+        "d_sw_sq": [
+          -0.1,
+          0.1368045583286141
+        ],
+        "d_sw_cs": [
+          -0.275,
+          0.21039151537927986
+        ]
+      }
+    }
+  ],
+  "candidate_freeze": {
+    "alpha_E": 0.5,
+    "alpha_sigma": 0.1,
+    "kappa": 0.15,
+    "nu": 0.05,
+    "L_subject": "incumbent",
+    "b_s": 0.45,
+    "tau_s": 15.0,
+    "b_c": 0.45
+  }
+}

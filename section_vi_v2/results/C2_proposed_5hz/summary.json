@@ -1,0 +1,11 @@
+{
+  "tag": "C2_proposed_5hz",
+  "calibration": "C2",
+  "overlap_rule": "proposed",
+  "rate_hz": 5,
+  "n_crossing": 50,
+  "n_hover": 50,
+  "overlap_tick_fraction": 0.35559554294414836,
+  "UC": 1.0,
+  "UC_pairs": 57796
+}

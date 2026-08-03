@@ -1,0 +1,218 @@
+{
+  "_doc": "Frozen configuration for Section VI v2 (Renxi 'Joint Experiment, Data Management and Reproducibility Protocol', 13-Jul-2026) applied to the ARCHIVED 100-stream campaign. Appendix-A values are reproduced verbatim; every value we had to SUPPLY is tagged _supplied and justified. Nothing here overrides the archived v1 freeze: v1 artefacts are immutable and untouched.",
+  "config_id": "sec6v2-2026-07-14",
+  "signal_map": {
+    "_doc": "The archived streams already carry a deterministic, noise-free map lookup: the recorder evaluates a two-antenna radial model at the /odom pose (ros2_bridge/dca_stream_recorder.py:96). Recovered exactly from the data and the source; rasterised in maps/ with SHA-256.",
+    "model": "radial_two_antenna",
+    "formula": "s_i(p) = clip01(1 - (||p - ant_i|| - full_radius) / (zero_radius - full_radius))",
+    "full_radius_m": 3.0,
+    "zero_radius_m": 9.0,
+    "antennas": {
+      "C_edge_A": [
+        -6.75,
+        -4.75
+      ],
+      "C_edge_B": [
+        4.25,
+        -4.75
+      ]
+    },
+    "frame_id": "odom",
+    "qos_unit": "MB_per_s",
+    "qos_calibration": {
+      "_doc": "_supplied. Renxi (WhatsApp 13-Jul 18:38): 'the assumption is that you can set the signal quality map with the range of QoS signals specified in the document'. Affine link-budget map with a receiver-sensitivity floor: QoS_i = clip(a*s_i - b, 0, cap). Two constraints fix (a,b): (1) QoE_target=1 must be REACHABLE -> QoS(s=1)=6.0 >= 5; (2) the boundary band must straddle a QoE class threshold, else no method is sensitive (protocol 18.1 pilot check).",
+      "variants": {
+        "C2": {
+          "a": 9.6,
+          "b": 3.6,
+          "cap": 6.0,
+          "_doc": "DIAGNOSTIC. Boundary (s=0.5833) -> 2.00 MB/s exactly. Both remotes sit ON the admissibility threshold => each is blocked ~50% of the hover => the strict gate NEVER resolves and DCA/SU-A abstain permanently. Kept to evidence failure mode 1."
+        },
+        "C5": {
+          "a": 8.6,
+          "b": 0.0,
+          "cap": 8.6,
+          "_doc": "DIAGNOSTIC. Boundary -> 5.02 MB/s. Both remotes stay far above 2 MB/s => blocked_fraction == 0 => the strict gate ALWAYS resolves, the conditional branch never fires and DCA-C == DCA-S identically. Kept to evidence failure mode 2."
+        },
+        "C3": {
+          "a": 8.51,
+          "b": 2.51,
+          "cap": 6.0,
+          "_doc": "PRIMARY. QoS = 2 MB/s at s = 0.530, i.e. at the ~25th percentile of the per-candidate hover signal, so each remote is blocked 20-30% of the hover and blocked_fraction STRADDLES the 0.2 strict threshold. Antenna -> 6.00 MB/s (QoE 1 reachable). Hover centre -> 2.45 MB/s for BOTH remotes (both admissible => conditional retention is viable). This is the only region of the (a,b) plane in which the strict gate is marginal rather than always/never, which is what Table II/III needs."
+        }
+      },
+      "primary": "C3"
+    }
+  },
+  "qoe": {
+    "_doc": "Verbatim from Renxi (WhatsApp 13-Jul 18:38 and protocol 5.1).",
+    "map": [
+      [
+        2.0,
+        0.0
+      ],
+      [
+        5.0,
+        0.5
+      ],
+      [
+        null,
+        1.0
+      ]
+    ],
+    "rule": "0 if QoS < 2 MB/s; 0.5 if 2 <= QoS < 5; 1 if QoS >= 5",
+    "qoe_target": 1.0,
+    "qoe_failsafe_reference": 0.5,
+    "qoe_local_experienced": 0.25,
+    "switch_lock_qoe": 0.25,
+    "model_protocol": "step_3_level",
+    "model_proposed": "piecewise_linear",
+    "_model_doc": "_supplied. The 3-level step makes two candidates in the SAME class strictly interchangeable (E_retain(q)=q > E_switch(q)=0.1+0.6q for all q>0.25), so no method can ever discriminate within a class, and the DCA substrate's margin arithmetic (rho^Q, deductions, tension, uncertainty) has nothing to work on. The piecewise-linear model passes through the SAME anchors -- qoe(2)=0.5, qoe(5)=1.0 -- so every threshold in the protocol keeps its meaning, but the margin structure the paper's substrate needs survives."
+  },
+  "noise": {
+    "_doc": "Protocol 4.1 verbatim. Applied ONLY to perceived QoS; the map stays noise-free. Actual epsilon samples are archived per tick (protocol 4.1: 'do not rely only on random seeds').",
+    "distribution": "uniform",
+    "label_10_percent_actual_bound": 0.05,
+    "label_20_percent_actual_bound": 0.1,
+    "clip_perceived_at_zero": true,
+    "independent_per_candidate_per_tick": true,
+    "stream_condition_to_u": {
+      "_doc": "_supplied. Maps the archived episode conditions onto the protocol's two noise labels. 'jitter' physically WAS extra perceived-signal perturbation, so it carries the 20% label; everything else carries the 10% label.",
+      "clean": 0.05,
+      "no_alt": 0.05,
+      "degraded": 0.05,
+      "jitter": 0.1
+    }
+  },
+  "region": {
+    "_doc": "d_t = |QoS_A - QoS_B| / max(QoS_A, QoS_B). Guard: if max == 0 -> d_t := 0 (both dead => indistinguishable) [_supplied: protocol 6 leaves 0/0 undefined].",
+    "overlap_rule_protocol": "d_t <= 2u",
+    "overlap_rule_proposed": "d_t <= theta_overlap",
+    "theta_overlap": 0.55,
+    "_theta_doc": "_supplied + THE OPEN QUESTION FOR RENXI. See results/DESIGN_CONFLICT.md. 'd_t <= 2u' ties the overlap region to the SENSOR NOISE; on this geometry that band is ~12 cm wide, so DCA-C's conditional branch and the three +Risk baselines almost never activate. theta_overlap = 0.55 instead ties it to the MAP GEOMETRY (the physical boundary band), which is what Sec. VI means by 'boundary region'; it makes overlap == the hover corridor x in [-1.75,-0.75] and clear == the two antenna approaches.",
+    "active": "proposed"
+  },
+  "timing": {
+    "_doc": "Protocol 8.1 gives these in SECONDS with tick equivalents at 2 Hz. We keep the SECONDS exact and derive ticks from the actual stream rate, so the archived 5 Hz streams (paper Sec. VI: '100 immutable 5 Hz streams') are used at full resolution. A 2 Hz decimation is run as a predeclared sensitivity check.",
+    "switch_penalty_seconds": 2.0,
+    "expected_qoe_horizon_seconds": 5.0,
+    "stability_window_seconds": 5.0,
+    "governance_rate_hz_primary": 5,
+    "governance_rate_hz_sensitivity": 2,
+    "tick0_switch_lock": false,
+    "_tick0_doc": "_supplied: protocol 10.1 leaves tick-0 ambiguous (there is no 'current' candidate to switch from). We treat the tick-0 assignment as free; otherwise every episode would open with 4 locked ticks and LockRate would carry a constant +5% artefact."
+  },
+  "stability": {
+    "operator": "blocked_fraction_over_window",
+    "blocked_condition": "perceived_qoe < 0.5",
+    "max_blocked_fraction_for_strict": 0.2,
+    "stability_dependent_metrics_exclude_warmup": true,
+    "max_blocked_fraction_relaxed": 0.5,
+    "_relaxed_doc": "_supplied. The paper (Sec. V) makes the contextual regime an OBSERVABLE RELAXED STABILITY envelope (chi_R <= chi_R_bar). Protocol 10.2 instead re-applies the STRICT instantaneous bar (expected QoE >= 0.5 AND no RTA trigger) to the incumbent, so the conditional branch cannot absorb the transient dips it exists to absorb: measured LockRate 0.98 and MeanQoE_exp 0.254 (remote<->Local thrash). theta_relaxed = 0.5 gives the conditional branch its own, looser, WINDOWED bound, which is what Sec. V prescribes."
+  },
+  "methods": {
+    "common": {
+      "utility_definition": "expected_experienced_qoe_after_switch_penalty",
+      "tie_break_rule": [
+        "retain_current",
+        "C_edge_A",
+        "C_edge_B",
+        "C_local"
+      ],
+      "initial_candidate_rule": "highest_expected_experienced_qoe_at_tick_0"
+    },
+    "global_utility": {
+      "ranking_domain": [
+        "C_edge_A",
+        "C_edge_B",
+        "C_local"
+      ]
+    },
+    "qoe_hysteresis": {
+      "hysteresis_threshold": 0.25
+    },
+    "rta": {
+      "trigger": "selected_remote_perceived_qos < 2.0",
+      "safe_candidate": "C_local",
+      "ignores_switch_lock_qoe": true,
+      "absorbing": true,
+      "_absorbing_doc": "protocol 20.1: once Local is selected the RTA trigger is false, so the transfer is absorbing. Matches the archived v1 RuntimeAssurance and yields PHR = 0 by construction (paper: RTA 'reacts AT the violation, never before it')."
+    },
+    "su_a": {
+      "ranking_domain": [
+        "C_edge_A",
+        "C_edge_B"
+      ],
+      "absolute_acceptance_threshold": 0.5,
+      "abstention_target": "C_local"
+    },
+    "utility_risk": {
+      "risky_region_switch_cost": 0.1
+    },
+    "qoe_hysteresis_risk": {
+      "normal_threshold": 0.25,
+      "risky_region_threshold": 0.35
+    },
+    "su_a_risk": {
+      "retain_current_if_best_minus_current_leq": 0.25
+    },
+    "dca_s": {
+      "strict_eligibility": [
+        "available == 1",
+        "perceived_qos >= 2.0",
+        "expected_experienced_qoe >= 0.5",
+        "stability_window_full",
+        "blocked_fraction <= 0.2"
+      ],
+      "regime_switch_hysteresis": 0.35,
+      "_hysteresis_doc": "_supplied, but NOT new: this is delta_RS from the ARCHIVED v1 freeze (config/dca_params.json, arbitrator.rs_hysteresis = 0.35), calibrated in Phase 1 to sit above the boundary-oscillation tension swing (0.303). Protocol 10.2 drops it entirely, which is why DCA oscillates as badly as Global Utility under the protocol as written."
+    },
+    "dca_c": {
+      "conditional_retention": [
+        "overlap_risk_flag",
+        "current in {C_edge_A, C_edge_B}",
+        "current_expected_qoe >= 0.5",
+        "best_minus_current <= 0.25",
+        "no_rta_trigger"
+      ],
+      "conditional_yield_threshold_protocol": 0.25,
+      "conditional_yield_threshold_proposed": 0.45,
+      "_yield_doc": "_supplied. With the 3-level step QoE and the 2s/5s penalty the ONLY attainable values of (best - current) are {0.00, 0.20, 0.40, 0.70}. Protocol 10.2's 0.25 falls in the dead gap between 0.20 and 0.40, so conditional retention can fire ONLY when the incumbent is at QoE 0.5 and the alternative at QoE 1.0 -- and NEVER when the incumbent is blocked, which is precisely the case it exists to absorb. 0.45 separates 'alternative only marginally better' (0.40, hold) from 'alternative fully healthy' (0.70, yield)."
+    },
+    "reference": {
+      "_doc": "Retrospective strict reference: same strict contract, same switch-penalty convention, same 5 s horizon and tie-break, but evaluated on the NOISE-FREE MAP QoS. Non-operational.",
+      "uses_map_qos": true
+    }
+  },
+  "contract_variant": {
+    "_doc": "THE TWO CORRECTIONS WE ARE ASKING RENXI TO RULE ON. Run --contract protocol to reproduce his text literally, --contract proposed for the corrected contract. See results/DESIGN_CONFLICT.md for the evidence.",
+    "active": "proposed",
+    "eligibility_basis": {
+      "protocol": "switch_penalised",
+      "proposed": "retention",
+      "_doc": "Protocol 10.2 puts 'expected_experienced_qoe >= 0.5' inside the strict ELIGIBILITY list, and SU-A's absolute_acceptance_threshold = 0.5 is applied the same way. But the expected value of a candidate that requires a switch is E_switch(q) = (L*0.25 + (H-L)*q)/H = 0.5 - 0.25*(L/H) when q = 0.5 -- STRICTLY below 0.5 for every finite horizon. A QoE-0.5 candidate can therefore never be certified or accepted unless the method is ALREADY on it, and no horizon extension fixes it (protocol 18.2 step 3 is ineffective by construction). Proposed: admissibility is a property of the CANDIDATE (raw QoE >= failsafe), the switch penalty is a property of the TRANSITION and belongs only in the ranking."
+    },
+    "dca_conditional": {
+      "protocol": "retain_only",
+      "proposed": "acquire_or_retain",
+      "_doc": "Protocol 10.2 allows conditional authority only over the 'current remote'. Combined with 20.1 ('during the first 10 ticks strict authority is not issued'), DCA opens every episode with no strict authority, falls to the response target (C_local), and the precondition 'current in [cloud, edge]' is then false forever: DCA-C collapses onto DCA-S identically and CVR has a zero denominator in every episode. Proposed: conditional authority is a property of the candidate (overlap-risk + raw QoE >= failsafe + no RTA trigger), with retention as a TIE-BREAK preference rather than a precondition."
+    },
+    "dca_warmup": {
+      "protocol": "response",
+      "proposed": "seed_utility",
+      "_doc": "Proposed: while the stability window is filling, DCA tracks the utility-max admissible remote under regime 'warmup' (asserts no authority, excluded from strict claims). Without this the governor cannot be on a remote when the window fills."
+    }
+  },
+  "hard_admissibility": {
+    "_doc": "_supplied but NOT invented: these are the archived v1 HardEnvelope limits (dca/baselines.py:106), applied to the REAL measured network evidence (latency / freshness / availability from edge-result arrival over the physical 5G-ERA relay). The map supplies the signal channel; the physical network still supplies the rest, exactly as paper Sec. VI-A states (e_t = [m_sig, m_lat, m_loss, m_fresh, m_act]). This is what keeps the 12 unavailable-alternative and 8 degraded episodes meaningful.",
+    "latency_ceiling": 0.9,
+    "freshness_ceiling": 0.9,
+    "available_floor": 0.5
+  },
+  "populations": {
+    "_doc": "Paper Sec. VI-B 'Evaluation populations'.",
+    "phr_over": "50 crossing episodes",
+    "hover_scored_interval_s": 10.0,
+    "hover_scored_over": "scored interval of the 50 hover episodes"
+  }
+}

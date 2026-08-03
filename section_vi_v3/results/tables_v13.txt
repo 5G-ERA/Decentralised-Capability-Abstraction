@@ -1,0 +1,51 @@
+========================================================================
+TABLE II  Replayed operational outcomes
+  (PHR: crossing population n=50; MOS/SCR/RR: hover population n=50)
+  Strict-reference SCR = retrospectively strict-valid edge continuity.
+========================================================================
+  Method             PHR      MOS      SCR       RR
+  ------------------------------------------------
+  Utility          1.000    5.040    1.000      N/A
+  QoE-Hyst         1.000    4.920    1.000      N/A
+  RTA              0.000    0.000    1.000      N/A
+  SU-A             1.000    5.240    1.000    0.000
+  DCA-S            1.000    4.240    1.000    0.000
+  DCA-C            1.000    4.240    1.000    0.000
+  Strict ref.      1.000    4.700    1.000    0.000
+
+========================================================================
+TABLE III  Authority-validity outcomes  (hover population n=50)
+  N/A: inapplicable / undefined denominator.  – : true by construction.
+========================================================================
+  Method             FAR      CER      CVR       UC
+  ------------------------------------------------
+  Utility            N/A    0.000      N/A      N/A
+  QoE-Hyst           N/A    0.000      N/A      N/A
+  RTA                N/A      N/A      N/A      N/A
+  SU-A               N/A    0.000      N/A      N/A
+  DCA-S              N/A    0.000      N/A    1.000
+  DCA-C              N/A    0.000    1.000    1.000
+  Strict ref.          –        –      N/A      N/A
+
+Legend:
+  PHR Proactive Handoff Rate   MOS Mean Oscillatory Switches
+  SCR Service Continuity Rate  RR  Response Rate
+  FAR False Authority Rate     CER Contextual Error Rate
+  CVR Conditional Validity Rate (DCA-C)  UC Empirical Uncertainty Coverage
+
+Notes:
+  - FAR is N/A on the clean synthetic bank: every hover instant admits a
+    retrospectively strict-valid option (a valid edge is always available),
+    so the FAR denominator (instants with no strict-valid option) is zero.
+    CER=0.000 is the substantive result: no method asserted strict authority
+    over an unsupported configuration. FAR is exercised by the unavailable-
+    alternative and degraded runs, which live in the archived 5 Hz streams
+    (Protocol s17.2 replay) rather than the clean synthetic generators.
+  - SCR=1.000 for all methods: no Local fallback occurs in the clean hover
+    (both edges stay admissible); SCR differentiates under the safety suite.
+  - MOS is the key stability result: DCA-S/DCA-C = 4.24 vs 4.92-5.24 baselines
+    (r^H-driven oscillation suppression); DCA-S == DCA-C by strict identity.
+
+Source: V13 / Protocol-v5 Regret-Risk engine, held-out evaluation bank.
+Development parameters (Annex A TBD) frozen on the disjoint dev bank;
+PROVISIONAL pending independent review.

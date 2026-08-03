@@ -1,0 +1,92 @@
+{
+  "table_II": {
+    "Utility": {
+      "PHR": 1.0,
+      "MOS": 5.04,
+      "SCR": 1.0,
+      "RR": "N/A"
+    },
+    "QoE-Hyst": {
+      "PHR": 1.0,
+      "MOS": 4.92,
+      "SCR": 1.0,
+      "RR": "N/A"
+    },
+    "RTA": {
+      "PHR": 0.0,
+      "MOS": 0.0,
+      "SCR": 1.0,
+      "RR": "N/A"
+    },
+    "SU-A": {
+      "PHR": 1.0,
+      "MOS": 5.24,
+      "SCR": 1.0,
+      "RR": 0.0
+    },
+    "DCA-S": {
+      "PHR": 1.0,
+      "MOS": 4.24,
+      "SCR": 1.0,
+      "RR": 0.0
+    },
+    "DCA-C": {
+      "PHR": 1.0,
+      "MOS": 4.24,
+      "SCR": 1.0,
+      "RR": 0.0
+    },
+    "Strict ref.": {
+      "PHR": 1.0,
+      "MOS": 4.7,
+      "SCR": 1.0,
+      "RR": 0.0
+    }
+  },
+  "table_III": {
+    "Utility": {
+      "FAR": "N/A",
+      "CER": 0.0,
+      "CVR": "N/A",
+      "UC": "N/A"
+    },
+    "QoE-Hyst": {
+      "FAR": "N/A",
+      "CER": 0.0,
+      "CVR": "N/A",
+      "UC": "N/A"
+    },
+    "RTA": {
+      "FAR": "N/A",
+      "CER": "N/A",
+      "CVR": "N/A",
+      "UC": "N/A"
+    },
+    "SU-A": {
+      "FAR": "N/A",
+      "CER": 0.0,
+      "CVR": "N/A",
+      "UC": "N/A"
+    },
+    "DCA-S": {
+      "FAR": "N/A",
+      "CER": 0.0,
+      "CVR": "N/A",
+      "UC": 1.0
+    },
+    "DCA-C": {
+      "FAR": "N/A",
+      "CER": 0.0,
+      "CVR": 1.0,
+      "UC": 1.0
+    },
+    "Strict ref.": {
+      "FAR": "\u2013",
+      "CER": "\u2013",
+      "CVR": "N/A",
+      "UC": "N/A"
+    }
+  },
+  "n_crossing": 50,
+  "n_hover": 50
+}
