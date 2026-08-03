@@ -1,8 +1,8 @@
 # Development results, 3 Aug 2026 — noise ±10/±20% + remaining paper results at ±5%
 
-Answers both supervisor requests of 3 Aug. Report:
-`EDCA_v7_dev_results_2026-08-03.pdf` (package + Desktop), built by
-`scripts/make_noise_report.py` from the CSVs only.
+Two studies, both on the development bank. A typeset report of the same content
+can be rebuilt at any time with `scripts/make_noise_report.py`, which reads only
+the CSVs listed below.
 
 - **Part A** (below): noise robustness ±10% / ±20%.
 - **Part B** (end of file): Table II, six-method Table III, §7.3 suppression
