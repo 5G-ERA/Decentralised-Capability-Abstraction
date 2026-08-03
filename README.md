@@ -25,6 +25,17 @@ services**, where quality indicators for the two edges flicker in anti-phase, a
 naive controller chatters, and — worse — keeps *certifying* whichever edge
 momentarily looks best. If the thesis works anywhere, it must work there.
 
+![The boundary-region scenario: two edge capabilities along an 11 m corridor, and the recorded signal evidence showing where neither edge is strictly valid](docs/figures/scenario.png)
+
+*The experimental scenario. **Left:** two edge capabilities serve one corridor
+from opposite ends; the robot either crosses from A to B or hovers on the
+boundary. **Right:** the signal evidence actually recorded during a clean
+crossing. Outside the boundary region one edge is clearly the valid choice.
+Inside it the two are indistinguishable — they cross at ≈0.58, well above the
+hard protection floor, so both look perfectly deployable while neither is
+strictly valid. That is the gap between* reachable *and* deployable *that DCA
+governs. Regenerate with `python3 experiments/make_scenario_figure.py`.*
+
 ## Two levels of abstraction — DCA and E-DCA
 
 The manuscript develops two related levels, and the distinction runs through
