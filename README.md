@@ -100,6 +100,28 @@ noise robustness at +-10/20%, Tables II and III, the suppression attribution, th
 counterfactual-horizon evidence and Table V-B, with the open decisions listed in
 the cover note.
 
+## Reproducibility
+
+**[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)** is the dedicated specification:
+the experimental platform (three machines, their roles, network topology and DDS
+isolation), the full software stack with versions, which 5G-ERA components were
+in the loop and which were not, the experimental design and fault modes, the
+calibration and freeze procedure with SHA-256 pins, the determinism guarantees of
+the simulation study, the exact commands that regenerate every table, and the
+known deviations and threats to validity.
+
+Two bodies of evidence with different reproducibility properties are documented
+separately: the **physical boundary-region campaign** (100 recorded streams,
+replayed offline — the replay reproduces from this repository alone; re-recording
+needs the hardware) and the **E-DCA simulation study** (fully seeded, bit-exact,
+regenerates in under a minute with no ROS and no network).
+
+Two verification procedures are built into the code rather than performed by
+hand: `run_noise_robustness.py --check` re-derives overlapping sweep cells and
+asserts they reproduce the archived results exactly, and `replay_mdr.py` is an
+independent replayer that consumes only the persisted decision record and checks
+nine invariants under injected faults.
+
 ## Design notes
 
 - **QoE is evidence, not authority**: baselines treat quality indicators as
