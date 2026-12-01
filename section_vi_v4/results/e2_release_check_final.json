@@ -1,0 +1,40 @@
+{
+ "faithful|dca": {
+  "trajectories": 180,
+  "identical": 164,
+  "decided": 35433,
+  "grounds": 35433,
+  "reconstructed": 35433,
+  "compliant": 35433,
+  "value_cited": 36001,
+  "value_true": 36001,
+  "border_cited": 35433,
+  "border_true": 35433
+ },
+ "faithful|dca_ap": {
+  "trajectories": 180,
+  "identical": 164,
+  "decided": 35433,
+  "grounds": 35433,
+  "reconstructed": 35433,
+  "compliant": 35433,
+  "value_cited": 36001,
+  "value_true": 36001,
+  "border_cited": 35433,
+  "border_true": 35433
+ },
+ "truncation|report stands": {
+  "trajectories": 60,
+  "injected": 60,
+  "invalid": 68,
+  "max_run": 2,
+  "recalled": 0
+ },
+ "truncation|called again": {
+  "trajectories": 60,
+  "injected": 60,
+  "invalid": 60,
+  "max_run": 1,
+  "recalled": 60
+ }
+}

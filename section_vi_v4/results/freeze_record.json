@@ -1,0 +1,79 @@
+{
+ "commit": null,
+ "tag": "dca-v2.3-freeze",
+ "tag_commit": null,
+ "gate": "not inside a git work tree",
+ "release_C": {
+  "setting": {
+   "T_R": 2,
+   "half_life": 6.7,
+   "eps_sw": 0.028,
+   "T_K": 6.9,
+   "p_next": 0.26
+  },
+  "params_sha256": "f87abcded97e7a05e7dd7c5d0720fa4d94df2a5dd7fd515378502141671b7892"
+ },
+ "config_files": {
+  "frozen_candidate_v1.json": "9d5db3a46965bae3beb88d40677c8304487c299f0074ee577e22356a870b3fb9"
+ },
+ "prompts": {
+  "functions_sha256": "e0339170d2b987c5f9119f8b3aa6bd6c1b2825271927e7bf1da536adb0869c6c",
+  "rendered_sha256": {
+   "manager, family with load": "51f718eeb6f0adceda0654a226af6a54e167c5bddf13041360058788bfde3583",
+   "manager, family without load": "ea39058e21ed391f719cbe86241d47328eb10679bf77844d383348105c06d76d",
+   "agent raw local, family with load": "a2fdd10bc1a27a5a182177915f5d582bb84311ae3234f71fdcb114a0764d7ea3",
+   "agent raw edge1, family with load": "b0affacb73931ab34e9090173dd7506a68561e985e3198f3bd4b0015b306e988",
+   "agent raw edge2, family with load": "a66cf7fc13108ece732b7c3c59a28cfa8ac78c22ed832e1e7be273f6db0d7f5a",
+   "agent dca_ap local, family with load": "c2342a09d8510e0d29413a19e51364f288bac3b57bddd4cfbf82c15e8c4ce6a6",
+   "agent dca_ap edge1, family with load": "9a537015eb9044216bacbabeacfeed5015b68bc33a209927cf233b8e13f4522b",
+   "agent dca_ap edge2, family with load": "c6a102fdb8c719bbe364c4ec625bfcded71d2c2d288349ca27353807ab34c61e",
+   "agent dca local, family with load": "c2342a09d8510e0d29413a19e51364f288bac3b57bddd4cfbf82c15e8c4ce6a6",
+   "agent dca edge1, family with load": "9a537015eb9044216bacbabeacfeed5015b68bc33a209927cf233b8e13f4522b",
+   "agent dca edge2, family with load": "c6a102fdb8c719bbe364c4ec625bfcded71d2c2d288349ca27353807ab34c61e"
+  }
+ },
+ "verifier": {
+  "functions_sha256": "85f1fd49fdc92c69ce70c5254416cf837bd620e6a4a66800caf9b5a7798df9b8",
+  "constants": {
+   "FACT_TOL": 0.011,
+   "NEW_EVIDENCE_DELTA": 0.01,
+   "RECORD_TOL": null,
+   "OBSERVABLE": [
+    "current_experience",
+    "signal",
+    "support_status"
+   ]
+  }
+ },
+ "selection_scripts": {
+  "e2_heldout_selection.py": "df2f7b63f08d3843f646475fea2a26638ef0b49ab74b56c2ea94ea14fb10b3d7",
+  "e2_magentic_points.py": "d406d4ad64f4e118d8682f9fc23a867c487c8c13ec45ff0091bc9bd26429430a"
+ },
+ "estimation_scripts": {
+  "h2_estimate.py": "1f0f60755f518b70a87a97068c45eef91cdbcccd03e84e1b722a278b087bf593"
+ },
+ "runners": {
+  "edca_core.py": "979c04c27bdca08c10b6973160032405d9b38431fdd73bd9da817ef025dc5104",
+  "scenarios.py": "eb7eded519fd45f01a3bcaecfd7ae71446ba1fadd510a65202b30a8925a40f21",
+  "param_study.py": "ff732905d76e314198043097dbe9a9f125048aa2093add5e408027d8b599be50",
+  "e1_families.py": "1a09ae0d0afc06e03e826f634e92e4749c02db6eaa7fa8700a8c69d9593d1743",
+  "e2_arms.py": "1a7e1ea82c07f33c85418350a7e2420c9c6898a0ddb66152e906fc1fa6473b27",
+  "e2_bedrock.py": "e7831a5d7234e8facafae4eca1dc09028ca0b97e29d8bcddc76eb0d6acd99422",
+  "e2_magentic_run.py": "d149d2c5d84416dffe38fc394ea723106422b4dc16bbb23bbf070e8eb7158e44",
+  "heldout_gate.py": "e2a3006b2c7199147a42702fbf74444695391037a9ba6f11f57a0b8d929dd044"
+ },
+ "model": "moonshotai.kimi-k2.5",
+ "framework": {
+  "agent-framework-core": "1.26.0",
+  "agent-framework-orchestrations": "1.4.2",
+  "agent-framework-openai": "1.18.2"
+ },
+ "harness_version": "e2-arms-v2.3-2026-11-30",
+ "held_out_banks": {
+  "S-base": "9000-9099 (20 s), 9100-9199 (4 s), 9200-9299 (40 s)",
+  "S-asym": "9300-9324 (20 s), 9325-9349 (40 s)",
+  "S-load": "9350-9374 (20 s), 9375-9399 (40 s)",
+  "S-dip": "9400-9424 (20 s), 9425-9449 (40 s)"
+ },
+ "held_out_selection": "the first eligible seeds of each bank, in order (e2_heldout_selection.py --held-out), computed once the gate is open and before any run; appended to this record"
+}

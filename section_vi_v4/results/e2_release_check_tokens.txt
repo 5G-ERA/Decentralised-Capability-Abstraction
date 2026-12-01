@@ -1,0 +1,3 @@
+without load: largest predicted input of a call 2447 tokens (call 485, agent:edge2, 2347 tokens as run); the ledger reserves 2500 per call
+with load: largest predicted input of a call 2576 tokens (call 485, agent:edge2, 2347 tokens as run); the ledger reserves 2500 per call
+largest output of a call as run: 341 tokens; the ledger reserves 512

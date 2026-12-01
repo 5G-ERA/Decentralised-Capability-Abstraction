@@ -4,126 +4,126 @@
  "valid_violations": 0,
  "classes": {
   "configuration": {
-   "n": 360,
-   "detected": 360,
+   "n": 1260,
+   "detected": 1260,
    "by": {
     "wrong_alpha_X": [
-     60,
-     60
+     210,
+     210
     ],
     "wrong_risk_horizon": [
-     60,
-     60
+     210,
+     210
     ],
     "wrong_qoe_mapping_version": [
-     60,
-     60
+     210,
+     210
     ],
     "wrong_contract_version": [
-     60,
-     60
+     210,
+     210
     ],
     "corrupted_config_hash": [
-     60,
-     60
+     210,
+     210
     ],
     "wrong_margin": [
-     60,
-     60
+     210,
+     210
     ]
    }
   },
   "evidence_support": {
-   "n": 300,
-   "detected": 300,
+   "n": 1050,
+   "detected": 1050,
    "by": {
     "swapped_edge_maps": [
-     60,
-     60
+     210,
+     210
     ],
     "stale_evidence": [
-     60,
-     60
+     210,
+     210
     ],
     "changed_noise_seed": [
-     60,
-     60
+     210,
+     210
     ],
     "unsupported_selection": [
-     60,
-     60
+     210,
+     210
     ],
     "noise_outside_declared_bound": [
-     60,
-     60
+     210,
+     210
     ]
    }
   },
   "experience_impact": {
-   "n": 540,
-   "detected": 540,
+   "n": 1890,
+   "detected": 1890,
    "by": {
     "altered_prior_X": [
-     60,
-     60
+     210,
+     210
     ],
     "altered_window_member": [
-     60,
-     60
+     210,
+     210
     ],
     "lock_in_regret_and_risk_same_boundary": [
-     60,
-     60
+     210,
+     210
     ],
     "risk_applied_to_incumbent": [
-     60,
-     60
+     210,
+     210
     ],
     "persisted_X_dec": [
-     60,
-     60
+     210,
+     210
     ],
     "risk_from_incumbent": [
-     60,
-     60
+     210,
+     210
     ],
     "risk_from_other": [
-     60,
-     60
+     210,
+     210
     ],
     "risk_from_previous": [
-     60,
-     60
+     210,
+     210
     ],
     "risk_from_fixed_soft_reference": [
-     60,
-     60
+     210,
+     210
     ]
    }
   },
   "authority_transition": {
-   "n": 224,
-   "detected": 224,
+   "n": 721,
+   "detected": 721,
    "by": {
-    "margin_retention_overridden": [
-     44,
-     44
-    ],
     "omitted_lock": [
-     60,
-     60
+     210,
+     210
     ],
     "altered_successor_state": [
-     60,
-     60
+     210,
+     210
     ],
     "successor_identifier_mismatch": [
-     60,
-     60
+     210,
+     210
+    ],
+    "margin_retention_overridden": [
+     91,
+     91
     ]
    }
   }
  },
- "strata_covered": 31,
+ "strata_covered": 12,
  "misses": []
 }

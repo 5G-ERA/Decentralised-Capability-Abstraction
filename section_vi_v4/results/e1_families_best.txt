@@ -1,0 +1,9 @@
+1019 candidates (resolver and setting)
+   S-base  best in family: history-use configuration at lhs085 {"T_R": 4, "half_life": 30.766221898756672, "eps_sw": 0.025579379286102558, "T_K": 7.564927136106707, "p_next": 0.007500437019979917}: median shortfall 0.0052
+           lowest per resolver: Fixed Utility 0.0052 (window 4, T_K 5.00); QoE-Max 0.0080 (window 5); context-use configuration 0.0095 (lhs008); history-use configuration 0.0052 (lhs085); reference resolver 0.0105 (lhs008); shared global state 0.0064 (lhs029)
+   S-dip   best in family: shared global state at lhs011 {"T_R": 9, "half_life": 7.199159084577869, "eps_sw": 0.15267841587275582, "T_K": 7.225891046171728, "p_next": 0.013321246662374048}: median shortfall 0.0050
+           lowest per resolver: Fixed Utility 0.0063 (window 2, T_K 6.87); QoE-Max 0.0057 (window 2); context-use configuration 0.0172 (lhs008); history-use configuration 0.0061 (lhs008); reference resolver 0.0172 (lhs008); shared global state 0.0050 (lhs011)
+   S-load  best in family: Fixed Utility at window 3, T_K 5.46 {"W_R": 3, "T_K": 5.455522035120673}: median shortfall 0.0082
+           lowest per resolver: Fixed Utility 0.0082 (window 3, T_K 5.46); QoE-Max 0.0096 (window 5); context-use configuration 0.0139 (lhs037); history-use configuration 0.0101 (lhs133); reference resolver 0.0137 (lhs187); shared global state 0.0097 (lhs010)
+   S-asym  best in family: shared global state at lhs011 {"T_R": 9, "half_life": 7.199159084577869, "eps_sw": 0.15267841587275582, "T_K": 7.225891046171728, "p_next": 0.013321246662374048}: median shortfall 0.0079
+           lowest per resolver: Fixed Utility 0.0095 (window 4, T_K 7.56); QoE-Max 0.0124 (window 7); context-use configuration 0.0178 (lhs008); history-use configuration 0.0110 (lhs165); reference resolver 0.0171 (lhs008); shared global state 0.0079 (lhs011)

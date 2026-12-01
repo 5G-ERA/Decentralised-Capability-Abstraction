@@ -1,0 +1,58 @@
+{
+ "S-load | 3 % setting (window 2 s, half-life 6.7 s, margin 0.028, T_K 6.9 s, p_next 0.26)": {
+  "1 clairvoyant": true,
+  "2 activation": true,
+  "3 sensitivity": true,
+  "4 headroom": true
+ },
+ "S-load-v1 | 3 % setting (window 2 s, half-life 6.7 s, margin 0.028, T_K 6.9 s, p_next 0.26)": {
+  "2 activation": true,
+  "3 sensitivity": true,
+  "4 headroom": true
+ },
+ "S-dip | 3 % setting (window 2 s, half-life 6.7 s, margin 0.028, T_K 6.9 s, p_next 0.26)": {
+  "1 clairvoyant": true,
+  "2 activation": true,
+  "3 sensitivity": true,
+  "4 headroom": true
+ },
+ "S-asym | 3 % setting (window 2 s, half-life 6.7 s, margin 0.028, T_K 6.9 s, p_next 0.26)": {
+  "1 clairvoyant": true,
+  "2 activation": true,
+  "3 sensitivity": true,
+  "4 headroom": true
+ },
+ "S-base | 3 % setting (window 2 s, half-life 6.7 s, margin 0.028, T_K 6.9 s, p_next 0.26)": {
+  "2 activation": true,
+  "3 sensitivity": true,
+  "4 headroom": true
+ },
+ "S-load | frozen_candidate_v1": {
+  "1 clairvoyant": true,
+  "2 activation": true,
+  "3 sensitivity": true,
+  "4 headroom": false
+ },
+ "S-load-v1 | frozen_candidate_v1": {
+  "2 activation": true,
+  "3 sensitivity": false,
+  "4 headroom": false
+ },
+ "S-dip | frozen_candidate_v1": {
+  "1 clairvoyant": true,
+  "2 activation": false,
+  "3 sensitivity": true,
+  "4 headroom": false
+ },
+ "S-asym | frozen_candidate_v1": {
+  "1 clairvoyant": true,
+  "2 activation": true,
+  "3 sensitivity": false,
+  "4 headroom": true
+ },
+ "S-base | frozen_candidate_v1": {
+  "2 activation": true,
+  "3 sensitivity": true,
+  "4 headroom": true
+ }
+}

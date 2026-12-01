@@ -1,0 +1,2018 @@
+[
+ {
+  "resolver": "qoe_max",
+  "T_R": 2,
+  "T_K": null,
+  "median_regret": 0.02836836849093377,
+  "mean_regret": 0.028322682387995443,
+  "mean_experience": 0.6585839064379124,
+  "median_switches": 27.0,
+  "mean_switches": 25.844444444444445,
+  "median_reversals": 26.0,
+  "mean_reversals": 24.633333333333333,
+  "median_delay": 0.3506858131799149,
+  "mean_d_auth": 0.0661111111111111,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.031095352772693152,
+    "mean_d_auth": 0.0975
+   },
+   "high_freq": {
+    "median_regret": 0.026247478405529323,
+    "mean_d_auth": 0.026833333333333334
+   },
+   "low_freq": {
+    "median_regret": 0.03045743598541717,
+    "mean_d_auth": 0.074
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 2,
+  "T_K": 2,
+  "median_regret": 0.30886991574749023,
+  "mean_regret": 0.22452704029552,
+  "mean_experience": 0.4623795485303879,
+  "median_switches": 1.0,
+  "mean_switches": 1.3888888888888888,
+  "median_reversals": 0.0,
+  "mean_reversals": 0.044444444444444446,
+  "median_delay": 84.59472846753745,
+  "mean_d_auth": 0.19244444444444445,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.31636048590445665,
+    "mean_d_auth": 0.32116666666666666
+   },
+   "high_freq": {
+    "median_regret": 0.2656256599940431,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.3104749648655596,
+    "mean_d_auth": 0.25566666666666665
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 2,
+  "T_K": 3,
+  "median_regret": 0.026823223681890662,
+  "mean_regret": 0.026345267378840555,
+  "mean_experience": 0.6605613214470674,
+  "median_switches": 25.0,
+  "mean_switches": 23.244444444444444,
+  "median_reversals": 24.0,
+  "mean_reversals": 21.877777777777776,
+  "median_delay": 0.48002952405005317,
+  "mean_d_auth": 0.0763888888888889,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.02925052769525005,
+    "mean_d_auth": 0.11016666666666668
+   },
+   "high_freq": {
+    "median_regret": 0.026699113095791538,
+    "mean_d_auth": 0.0255
+   },
+   "low_freq": {
+    "median_regret": 0.023617528230741813,
+    "mean_d_auth": 0.0935
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 2,
+  "T_K": 4,
+  "median_regret": 0.02747046543803572,
+  "mean_regret": 0.0268674700848702,
+  "mean_experience": 0.6600391187410377,
+  "median_switches": 25.0,
+  "mean_switches": 24.22222222222222,
+  "median_reversals": 24.0,
+  "mean_reversals": 22.9,
+  "median_delay": 0.7519578021763849,
+  "mean_d_auth": 0.06127777777777778,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.030114989127470737,
+    "mean_d_auth": 0.0905
+   },
+   "high_freq": {
+    "median_regret": 0.026699113095791538,
+    "mean_d_auth": 0.010666666666666666
+   },
+   "low_freq": {
+    "median_regret": 0.02540079580411264,
+    "mean_d_auth": 0.08266666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 2,
+  "T_K": 5,
+  "median_regret": 0.0276809540738287,
+  "mean_regret": 0.02736787272278977,
+  "mean_experience": 0.6595387161031181,
+  "median_switches": 25.0,
+  "mean_switches": 24.733333333333334,
+  "median_reversals": 24.0,
+  "mean_reversals": 23.455555555555556,
+  "median_delay": 0.6237498460526751,
+  "mean_d_auth": 0.06255555555555556,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.029702041996149897,
+    "mean_d_auth": 0.088
+   },
+   "high_freq": {
+    "median_regret": 0.026699113095791538,
+    "mean_d_auth": 0.010666666666666666
+   },
+   "low_freq": {
+    "median_regret": 0.027416343354177697,
+    "mean_d_auth": 0.089
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 2,
+  "T_K": 6,
+  "median_regret": 0.027512860475899847,
+  "mean_regret": 0.02755736196306476,
+  "mean_experience": 0.6593492268628431,
+  "median_switches": 25.0,
+  "mean_switches": 24.955555555555556,
+  "median_reversals": 24.0,
+  "mean_reversals": 23.666666666666668,
+  "median_delay": 0.6322454721839037,
+  "mean_d_auth": 0.06366666666666666,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.031201897580946825,
+    "mean_d_auth": 0.10033333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.026699113095791538,
+    "mean_d_auth": 0.010666666666666666
+   },
+   "low_freq": {
+    "median_regret": 0.025513968500316342,
+    "mean_d_auth": 0.08
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 2,
+  "T_K": 7,
+  "median_regret": 0.02761983156978498,
+  "mean_regret": 0.027822936592223457,
+  "mean_experience": 0.6590836522336844,
+  "median_switches": 25.0,
+  "mean_switches": 25.133333333333333,
+  "median_reversals": 24.0,
+  "mean_reversals": 23.855555555555554,
+  "median_delay": 0.5404125045862145,
+  "mean_d_auth": 0.0641111111111111,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.031201897580946825,
+    "mean_d_auth": 0.1
+   },
+   "high_freq": {
+    "median_regret": 0.026699113095791538,
+    "mean_d_auth": 0.016499999999999997
+   },
+   "low_freq": {
+    "median_regret": 0.02605640483819449,
+    "mean_d_auth": 0.07583333333333334
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 2,
+  "T_K": 8,
+  "median_regret": 0.0276809540738287,
+  "mean_regret": 0.027895799685978925,
+  "mean_experience": 0.6590107891399289,
+  "median_switches": 25.0,
+  "mean_switches": 25.2,
+  "median_reversals": 24.0,
+  "mean_reversals": 23.933333333333334,
+  "median_delay": 0.20661586313132574,
+  "mean_d_auth": 0.0575,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.031201897580946825,
+    "mean_d_auth": 0.09316666666666666
+   },
+   "high_freq": {
+    "median_regret": 0.026699113095791538,
+    "mean_d_auth": 0.011999999999999999
+   },
+   "low_freq": {
+    "median_regret": 0.027026103362846887,
+    "mean_d_auth": 0.06733333333333333
+   }
+  }
+ },
+ {
+  "resolver": "qoe_max",
+  "T_R": 3,
+  "T_K": null,
+  "median_regret": 0.0115901211102315,
+  "mean_regret": 0.01440185107198149,
+  "mean_experience": 0.6725047377539264,
+  "median_switches": 11.0,
+  "mean_switches": 15.333333333333334,
+  "median_reversals": 8.0,
+  "mean_reversals": 13.255555555555556,
+  "median_delay": 0.04864394737445821,
+  "mean_d_auth": 0.035555555555555556,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.007370828311978217,
+    "mean_d_auth": 0.0235
+   },
+   "high_freq": {
+    "median_regret": 0.025289989091597298,
+    "mean_d_auth": 0.059333333333333335
+   },
+   "low_freq": {
+    "median_regret": 0.010433806420087066,
+    "mean_d_auth": 0.02383333333333333
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 3,
+  "T_K": 2,
+  "median_regret": 0.30748855077562176,
+  "mean_regret": 0.21237795422727362,
+  "mean_experience": 0.47452863459863426,
+  "median_switches": 1.0,
+  "mean_switches": 1.2555555555555555,
+  "median_reversals": 0.0,
+  "mean_reversals": 0.022222222222222223,
+  "median_delay": 82.71030096289007,
+  "mean_d_auth": 0.15722222222222224,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.31416411243147624,
+    "mean_d_auth": 0.236
+   },
+   "high_freq": {
+    "median_regret": 0.2656256599940431,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.3067996711078733,
+    "mean_d_auth": 0.23516666666666666
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 3,
+  "T_K": 3,
+  "median_regret": 0.00651915391051433,
+  "mean_regret": 0.006897151353031702,
+  "mean_experience": 0.6800094374728761,
+  "median_switches": 3.0,
+  "mean_switches": 3.7555555555555555,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.5333333333333334,
+  "median_delay": 0.7804178204386361,
+  "mean_d_auth": 0.014666666666666666,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.010131958894123272,
+    "mean_d_auth": 0.0105
+   },
+   "high_freq": {
+    "median_regret": 0.003275742365851375,
+    "mean_d_auth": 0.024333333333333332
+   },
+   "low_freq": {
+    "median_regret": 0.007104574456699819,
+    "mean_d_auth": 0.009166666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 3,
+  "T_K": 4,
+  "median_regret": 0.00773854195892848,
+  "mean_regret": 0.010021380342907036,
+  "mean_experience": 0.6768852084830008,
+  "median_switches": 7.0,
+  "mean_switches": 8.977777777777778,
+  "median_reversals": 3.0,
+  "mean_reversals": 6.733333333333333,
+  "median_delay": 0.2784661356276814,
+  "mean_d_auth": 0.027777777777777776,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.0075033334735084,
+    "mean_d_auth": 0.0095
+   },
+   "high_freq": {
+    "median_regret": 0.01796583086660586,
+    "mean_d_auth": 0.06633333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.005095644150220402,
+    "mean_d_auth": 0.0075
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 3,
+  "T_K": 5,
+  "median_regret": 0.007489556798171204,
+  "mean_regret": 0.011340430252086179,
+  "mean_experience": 0.6755661585738217,
+  "median_switches": 7.0,
+  "mean_switches": 11.311111111111112,
+  "median_reversals": 4.0,
+  "mean_reversals": 9.077777777777778,
+  "median_delay": 0.04821969203797494,
+  "mean_d_auth": 0.0305,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.007186824733002473,
+    "mean_d_auth": 0.008833333333333334
+   },
+   "high_freq": {
+    "median_regret": 0.022929824384236908,
+    "mean_d_auth": 0.0745
+   },
+   "low_freq": {
+    "median_regret": 0.004391396597360653,
+    "mean_d_auth": 0.008166666666666668
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 3,
+  "T_K": 6,
+  "median_regret": 0.007479674043739226,
+  "mean_regret": 0.011805838217375193,
+  "mean_experience": 0.6751007506085327,
+  "median_switches": 7.0,
+  "mean_switches": 12.044444444444444,
+  "median_reversals": 4.0,
+  "mean_reversals": 9.822222222222223,
+  "median_delay": 0.15631083431308923,
+  "mean_d_auth": 0.028555555555555556,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.006691468433695058,
+    "mean_d_auth": 0.007666666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.02376875130876871,
+    "mean_d_auth": 0.06683333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.005378521217280052,
+    "mean_d_auth": 0.011166666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 3,
+  "T_K": 7,
+  "median_regret": 0.008035667452037654,
+  "mean_regret": 0.012151539582524084,
+  "mean_experience": 0.6747550492433838,
+  "median_switches": 7.0,
+  "mean_switches": 12.8,
+  "median_reversals": 5.0,
+  "mean_reversals": 10.588888888888889,
+  "median_delay": 0.0632310265724243,
+  "mean_d_auth": 0.034444444444444444,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.006310690447438816,
+    "mean_d_auth": 0.009
+   },
+   "high_freq": {
+    "median_regret": 0.023242710112979237,
+    "mean_d_auth": 0.07966666666666666
+   },
+   "low_freq": {
+    "median_regret": 0.005650932826321509,
+    "mean_d_auth": 0.014666666666666666
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 3,
+  "T_K": 8,
+  "median_regret": 0.008035667452037654,
+  "mean_regret": 0.012557978256717223,
+  "mean_experience": 0.6743486105691906,
+  "median_switches": 7.0,
+  "mean_switches": 13.133333333333333,
+  "median_reversals": 4.5,
+  "mean_reversals": 10.933333333333334,
+  "median_delay": -0.009204066253616361,
+  "mean_d_auth": 0.031166666666666665,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.00560027389617801,
+    "mean_d_auth": 0.0075
+   },
+   "high_freq": {
+    "median_regret": 0.026070430410536582,
+    "mean_d_auth": 0.06783333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.005450158182641829,
+    "mean_d_auth": 0.018166666666666668
+   }
+  }
+ },
+ {
+  "resolver": "qoe_max",
+  "T_R": 4,
+  "T_K": null,
+  "median_regret": 0.009243284901416904,
+  "mean_regret": 0.011353288324470936,
+  "mean_experience": 0.6755533005014369,
+  "median_switches": 7.0,
+  "mean_switches": 12.088888888888889,
+  "median_reversals": 6.0,
+  "mean_reversals": 9.911111111111111,
+  "median_delay": 0.5692204271659591,
+  "mean_d_auth": 0.04494444444444445,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.005971164459054712,
+    "mean_d_auth": 0.009666666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.020479107262805496,
+    "mean_d_auth": 0.10366666666666667
+   },
+   "low_freq": {
+    "median_regret": 0.007581082495065561,
+    "mean_d_auth": 0.021500000000000002
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 4,
+  "T_K": 2,
+  "median_regret": 0.2905184803308619,
+  "mean_regret": 0.1975125282805585,
+  "mean_experience": 0.48939406054534934,
+  "median_switches": 1.0,
+  "mean_switches": 1.1666666666666667,
+  "median_reversals": 0.0,
+  "mean_reversals": 0.044444444444444446,
+  "median_delay": 82.15906666863319,
+  "mean_d_auth": 0.11066666666666666,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.29871612725218744,
+    "mean_d_auth": 0.15383333333333332
+   },
+   "high_freq": {
+    "median_regret": 0.2656256599940431,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.2905184803308619,
+    "mean_d_auth": 0.17766666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 4,
+  "T_K": 3,
+  "median_regret": 0.007566568352702807,
+  "mean_regret": 0.008169793650308614,
+  "mean_experience": 0.6787367951755993,
+  "median_switches": 3.0,
+  "mean_switches": 3.511111111111111,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.3777777777777778,
+  "median_delay": 1.1441577130665763,
+  "mean_d_auth": 0.005833333333333334,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.012782174638165278,
+    "mean_d_auth": 0.010333333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0003333333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.0076986958478449385,
+    "mean_d_auth": 0.006833333333333334
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 4,
+  "T_K": 4,
+  "median_regret": 0.005955106174451663,
+  "mean_regret": 0.006571130364108725,
+  "mean_experience": 0.6803354584617991,
+  "median_switches": 3.0,
+  "mean_switches": 3.6222222222222222,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.4,
+  "median_delay": 1.0053830129443497,
+  "mean_d_auth": 0.0055,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.009791130808163573,
+    "mean_d_auth": 0.007166666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.003127854360236715,
+    "mean_d_auth": 0.0031666666666666666
+   },
+   "low_freq": {
+    "median_regret": 0.005973544184745938,
+    "mean_d_auth": 0.006166666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 4,
+  "T_K": 5,
+  "median_regret": 0.005156555621739611,
+  "mean_regret": 0.005832582840422615,
+  "mean_experience": 0.6810740059854853,
+  "median_switches": 3.0,
+  "mean_switches": 3.7777777777777777,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.5666666666666667,
+  "median_delay": 0.9878281979974304,
+  "mean_d_auth": 0.0071111111111111115,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.008541706155292206,
+    "mean_d_auth": 0.007166666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.0035110319857570294,
+    "mean_d_auth": 0.008166666666666668
+   },
+   "low_freq": {
+    "median_regret": 0.00489724415897691,
+    "mean_d_auth": 0.006
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 4,
+  "T_K": 6,
+  "median_regret": 0.005405306208081051,
+  "mean_regret": 0.005739930598774804,
+  "mean_experience": 0.6811666582271331,
+  "median_switches": 5.0,
+  "mean_switches": 4.355555555555555,
+  "median_reversals": 1.0,
+  "mean_reversals": 2.011111111111111,
+  "median_delay": 0.7804178204386361,
+  "mean_d_auth": 0.023777777777777776,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.007596966907537972,
+    "mean_d_auth": 0.008333333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.003127854360236715,
+    "mean_d_auth": 0.05633333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.004832225939150836,
+    "mean_d_auth": 0.006666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 4,
+  "T_K": 7,
+  "median_regret": 0.0053559037431542,
+  "mean_regret": 0.005769348019705425,
+  "mean_experience": 0.6811372408062024,
+  "median_switches": 5.0,
+  "mean_switches": 5.111111111111111,
+  "median_reversals": 2.0,
+  "mean_reversals": 2.6444444444444444,
+  "median_delay": 0.14415771306657632,
+  "mean_d_auth": 0.034333333333333334,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.007956068704215058,
+    "mean_d_auth": 0.008666666666666666
+   },
+   "high_freq": {
+    "median_regret": 0.004170541034525133,
+    "mean_d_auth": 0.08633333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.004619728927447331,
+    "mean_d_auth": 0.008
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 4,
+  "T_K": 8,
+  "median_regret": 0.006121642238586633,
+  "mean_regret": 0.006983069301258312,
+  "mean_experience": 0.6799235195246496,
+  "median_switches": 7.0,
+  "mean_switches": 6.488888888888889,
+  "median_reversals": 4.0,
+  "mean_reversals": 3.988888888888889,
+  "median_delay": 0.04821969203797494,
+  "mean_d_auth": 0.04627777777777778,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.0074408425964522795,
+    "mean_d_auth": 0.0085
+   },
+   "high_freq": {
+    "median_regret": 0.0066245139376960305,
+    "mean_d_auth": 0.12133333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.004657057141256693,
+    "mean_d_auth": 0.009
+   }
+  }
+ },
+ {
+  "resolver": "qoe_max",
+  "T_R": 5,
+  "T_K": null,
+  "median_regret": 0.009102372225718414,
+  "mean_regret": 0.01191919746032481,
+  "mean_experience": 0.6749873913655831,
+  "median_switches": 7.0,
+  "mean_switches": 12.511111111111111,
+  "median_reversals": 5.0,
+  "mean_reversals": 10.3,
+  "median_delay": 0.018848743427113845,
+  "mean_d_auth": 0.034,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.007444113808367514,
+    "mean_d_auth": 0.008166666666666668
+   },
+   "high_freq": {
+    "median_regret": 0.02211155704835499,
+    "mean_d_auth": 0.07966666666666666
+   },
+   "low_freq": {
+    "median_regret": 0.0055246318291401475,
+    "mean_d_auth": 0.014166666666666666
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 5,
+  "T_K": 2,
+  "median_regret": 0.2491516103247544,
+  "mean_regret": 0.16997098109808167,
+  "mean_experience": 0.5169356077278262,
+  "median_switches": 1.0,
+  "mean_switches": 1.0444444444444445,
+  "median_reversals": 0.0,
+  "mean_reversals": 0.011111111111111112,
+  "median_delay": 77.01930260157278,
+  "mean_d_auth": 0.05444444444444444,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.1429075698757668,
+    "mean_d_auth": 0.0605
+   },
+   "high_freq": {
+    "median_regret": 0.2656256599940431,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.018028809780049615,
+    "mean_d_auth": 0.10233333333333333
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 5,
+  "T_K": 3,
+  "median_regret": 0.008045084660881774,
+  "mean_regret": 0.009325964573679795,
+  "mean_experience": 0.6775806242522281,
+  "median_switches": 3.0,
+  "mean_switches": 3.488888888888889,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.3,
+  "median_delay": 1.194400841713616,
+  "mean_d_auth": 0.005555555555555556,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.015469833309247782,
+    "mean_d_auth": 0.010333333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0003333333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.008074936208599115,
+    "mean_d_auth": 0.006
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 5,
+  "T_K": 4,
+  "median_regret": 0.007070175206858154,
+  "mean_regret": 0.007445288531011455,
+  "mean_experience": 0.6794613002948964,
+  "median_switches": 3.0,
+  "mean_switches": 3.577777777777778,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.4333333333333333,
+  "median_delay": 1.0053830129443497,
+  "mean_d_auth": 0.01622222222222222,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.012599824353169031,
+    "mean_d_auth": 0.008833333333333334
+   },
+   "high_freq": {
+    "median_regret": 0.002846471077627921,
+    "mean_d_auth": 0.034166666666666665
+   },
+   "low_freq": {
+    "median_regret": 0.006944436197771298,
+    "mean_d_auth": 0.005666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 5,
+  "T_K": 5,
+  "median_regret": 0.008039663960476506,
+  "mean_regret": 0.008068977912012644,
+  "mean_experience": 0.6788376109138953,
+  "median_switches": 5.0,
+  "mean_switches": 5.688888888888889,
+  "median_reversals": 2.0,
+  "mean_reversals": 3.2777777777777777,
+  "median_delay": 0.4421829108845259,
+  "mean_d_auth": 0.03205555555555556,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.011141297958542795,
+    "mean_d_auth": 0.008
+   },
+   "high_freq": {
+    "median_regret": 0.0058980124392563615,
+    "mean_d_auth": 0.0825
+   },
+   "low_freq": {
+    "median_regret": 0.006007806752413636,
+    "mean_d_auth": 0.005666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 5,
+  "T_K": 6,
+  "median_regret": 0.008764177599560496,
+  "mean_regret": 0.009166190299643344,
+  "mean_experience": 0.6777403985262646,
+  "median_switches": 7.0,
+  "mean_switches": 7.688888888888889,
+  "median_reversals": 4.0,
+  "mean_reversals": 5.333333333333333,
+  "median_delay": 0.15127423895897607,
+  "mean_d_auth": 0.03211111111111111,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.010147497951163376,
+    "mean_d_auth": 0.006333333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.011094338906554146,
+    "mean_d_auth": 0.08533333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.005518662117788564,
+    "mean_d_auth": 0.004666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 5,
+  "T_K": 7,
+  "median_regret": 0.00924555944518557,
+  "mean_regret": 0.009855074427014103,
+  "mean_experience": 0.6770515143988938,
+  "median_switches": 7.0,
+  "mean_switches": 9,
+  "median_reversals": 4.0,
+  "mean_reversals": 6.655555555555556,
+  "median_delay": -0.07804351878681359,
+  "mean_d_auth": 0.034944444444444445,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.009877671880369976,
+    "mean_d_auth": 0.0075
+   },
+   "high_freq": {
+    "median_regret": 0.014441567126930843,
+    "mean_d_auth": 0.09083333333333334
+   },
+   "low_freq": {
+    "median_regret": 0.004851952359160694,
+    "mean_d_auth": 0.0065
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 5,
+  "T_K": 8,
+  "median_regret": 0.00936042340461124,
+  "mean_regret": 0.010539079714573765,
+  "mean_experience": 0.6763675091113341,
+  "median_switches": 7.0,
+  "mean_switches": 9.933333333333334,
+  "median_reversals": 4.0,
+  "mean_reversals": 7.655555555555556,
+  "median_delay": -0.07804351878681359,
+  "mean_d_auth": 0.033666666666666664,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.009534811222812245,
+    "mean_d_auth": 0.008333333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.016535969212781776,
+    "mean_d_auth": 0.08666666666666667
+   },
+   "low_freq": {
+    "median_regret": 0.004851952359160694,
+    "mean_d_auth": 0.006
+   }
+  }
+ },
+ {
+  "resolver": "qoe_max",
+  "T_R": 6,
+  "T_K": null,
+  "median_regret": 0.010084009184395837,
+  "mean_regret": 0.01332788627360668,
+  "mean_experience": 0.6735787025523012,
+  "median_switches": 7.0,
+  "mean_switches": 12.733333333333333,
+  "median_reversals": 4.0,
+  "mean_reversals": 10.555555555555555,
+  "median_delay": 0.15325076427414785,
+  "mean_d_auth": 0.009222222222222222,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.00935591448805867,
+    "mean_d_auth": 0.007666666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.024561016277963088,
+    "mean_d_auth": 0.012
+   },
+   "low_freq": {
+    "median_regret": 0.0043265196119435245,
+    "mean_d_auth": 0.008
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 6,
+  "T_K": 2,
+  "median_regret": 0.2491516103247544,
+  "mean_regret": 0.16982732442896306,
+  "mean_experience": 0.5170792643969448,
+  "median_switches": 1.0,
+  "mean_switches": 1.011111111111111,
+  "median_reversals": 0.0,
+  "mean_reversals": 0,
+  "median_delay": 77.01930260157278,
+  "mean_d_auth": 0.03261111111111111,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.015121325507771566,
+    "mean_d_auth": 0.0038333333333333336
+   },
+   "high_freq": {
+    "median_regret": 0.2656256599940431,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.018700760124036653,
+    "mean_d_auth": 0.0935
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 6,
+  "T_K": 3,
+  "median_regret": 0.009537779081141451,
+  "mean_regret": 0.010397836691163514,
+  "mean_experience": 0.6765087521347444,
+  "median_switches": 3.0,
+  "mean_switches": 3.422222222222222,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.3,
+  "median_delay": 1.1441577130665763,
+  "mean_d_auth": 0.006222222222222222,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.018510057154732917,
+    "mean_d_auth": 0.011
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.009755465407273067,
+    "mean_d_auth": 0.007166666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 6,
+  "T_K": 4,
+  "median_regret": 0.007364427050769395,
+  "mean_regret": 0.00865676667171522,
+  "mean_experience": 0.6782498221541926,
+  "median_switches": 3.0,
+  "mean_switches": 3.5555555555555554,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.3888888888888888,
+  "median_delay": 0.9084956092068595,
+  "mean_d_auth": 0.014166666666666666,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.015289823690122994,
+    "mean_d_auth": 0.008166666666666666
+   },
+   "high_freq": {
+    "median_regret": 0.0035596617153489385,
+    "mean_d_auth": 0.029166666666666667
+   },
+   "low_freq": {
+    "median_regret": 0.007364427050769395,
+    "mean_d_auth": 0.005166666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 6,
+  "T_K": 5,
+  "median_regret": 0.008333058930041382,
+  "mean_regret": 0.008479794663207843,
+  "mean_experience": 0.6784267941627,
+  "median_switches": 5.0,
+  "mean_switches": 4.933333333333334,
+  "median_reversals": 2.0,
+  "mean_reversals": 2.6444444444444444,
+  "median_delay": 0.08673395477498502,
+  "mean_d_auth": 0.035055555555555555,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.013692350380826779,
+    "mean_d_auth": 0.007666666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.005068030496720333,
+    "mean_d_auth": 0.0915
+   },
+   "low_freq": {
+    "median_regret": 0.006573176214026033,
+    "mean_d_auth": 0.006
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 6,
+  "T_K": 6,
+  "median_regret": 0.011440075065638267,
+  "mean_regret": 0.011322061621505699,
+  "mean_experience": 0.6755845272044022,
+  "median_switches": 7.0,
+  "mean_switches": 8.777777777777779,
+  "median_reversals": 3.5,
+  "mean_reversals": 6.566666666666666,
+  "median_delay": -0.044996314148917804,
+  "mean_d_auth": 0.0335,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01304593830933426,
+    "mean_d_auth": 0.006666666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.015509177557382625,
+    "mean_d_auth": 0.08800000000000001
+   },
+   "low_freq": {
+    "median_regret": 0.006485345739098924,
+    "mean_d_auth": 0.005833333333333334
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 6,
+  "T_K": 7,
+  "median_regret": 0.012372910253761804,
+  "mean_regret": 0.012876961491230085,
+  "mean_experience": 0.6740296273346778,
+  "median_switches": 7.0,
+  "mean_switches": 10.866666666666667,
+  "median_reversals": 4.0,
+  "mean_reversals": 8.633333333333333,
+  "median_delay": -0.06832387010921082,
+  "mean_d_auth": 0.02677777777777778,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.012372910253761804,
+    "mean_d_auth": 0.007666666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.020357123703311164,
+    "mean_d_auth": 0.06733333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.00620525699589175,
+    "mean_d_auth": 0.005333333333333333
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 6,
+  "T_K": 8,
+  "median_regret": 0.011973586239339251,
+  "mean_regret": 0.01339772773944647,
+  "mean_experience": 0.6735088610864614,
+  "median_switches": 7.0,
+  "mean_switches": 11.511111111111111,
+  "median_reversals": 4.0,
+  "mean_reversals": 9.311111111111112,
+  "median_delay": -0.022912892935195828,
+  "mean_d_auth": 0.03261111111111111,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01179554344888567,
+    "mean_d_auth": 0.007333333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.02133217335123805,
+    "mean_d_auth": 0.08433333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.0057884616813803635,
+    "mean_d_auth": 0.006166666666666667
+   }
+  }
+ },
+ {
+  "resolver": "qoe_max",
+  "T_R": 7,
+  "T_K": null,
+  "median_regret": 0.01136546659231008,
+  "mean_regret": 0.0134668183118497,
+  "mean_experience": 0.6734397705140581,
+  "median_switches": 7.0,
+  "mean_switches": 12.044444444444444,
+  "median_reversals": 4.0,
+  "mean_reversals": 9.833333333333334,
+  "median_delay": 0.31546729825943487,
+  "mean_d_auth": 0.02638888888888889,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01108306632135636,
+    "mean_d_auth": 0.008333333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.02328736055025521,
+    "mean_d_auth": 0.064
+   },
+   "low_freq": {
+    "median_regret": 0.005239568723088672,
+    "mean_d_auth": 0.006833333333333334
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 7,
+  "T_K": 2,
+  "median_regret": 0.1328044908594516,
+  "mean_regret": 0.1659373733875514,
+  "mean_experience": 0.5209692154383565,
+  "median_switches": 1.0,
+  "mean_switches": 1,
+  "median_reversals": 0.0,
+  "mean_reversals": 0,
+  "median_delay": 39.8741530379051,
+  "mean_d_auth": 0.019833333333333335,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.015121325507771566,
+    "mean_d_auth": 0.0006666666666666666
+   },
+   "high_freq": {
+    "median_regret": 0.2656256599940431,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.01844174279410593,
+    "mean_d_auth": 0.058333333333333334
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 7,
+  "T_K": 3,
+  "median_regret": 0.010571759679488257,
+  "mean_regret": 0.01144804844821731,
+  "mean_experience": 0.6754585403776906,
+  "median_switches": 3.0,
+  "mean_switches": 3.3777777777777778,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.2666666666666666,
+  "median_delay": 1.061685422520739,
+  "mean_d_auth": 0.006222222222222223,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.02078262653159102,
+    "mean_d_auth": 0.013166666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.010571759679488257,
+    "mean_d_auth": 0.005
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 7,
+  "T_K": 4,
+  "median_regret": 0.0084642212826192,
+  "mean_regret": 0.009626713545642554,
+  "mean_experience": 0.6772798752802653,
+  "median_switches": 3.0,
+  "mean_switches": 3.466666666666667,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.3222222222222222,
+  "median_delay": 1.061685422520739,
+  "mean_d_auth": 0.005388888888888889,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01640779892239047,
+    "mean_d_auth": 0.011
+   },
+   "high_freq": {
+    "median_regret": 0.0036644585826383635,
+    "mean_d_auth": 0.0006666666666666666
+   },
+   "low_freq": {
+    "median_regret": 0.0084642212826192,
+    "mean_d_auth": 0.0045
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 7,
+  "T_K": 5,
+  "median_regret": 0.007349775090695176,
+  "mean_regret": 0.008567605046051627,
+  "mean_experience": 0.6783389837798562,
+  "median_switches": 3.0,
+  "mean_switches": 3.6222222222222222,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.4444444444444444,
+  "median_delay": 0.8456748941519976,
+  "mean_d_auth": 0.015333333333333334,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.015219214544132442,
+    "mean_d_auth": 0.0105
+   },
+   "high_freq": {
+    "median_regret": 0.002743601207507662,
+    "mean_d_auth": 0.03216666666666667
+   },
+   "low_freq": {
+    "median_regret": 0.007327957790972561,
+    "mean_d_auth": 0.0033333333333333335
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 7,
+  "T_K": 6,
+  "median_regret": 0.0077149333218948235,
+  "mean_regret": 0.008874752310555565,
+  "mean_experience": 0.6780318365153523,
+  "median_switches": 3.0,
+  "mean_switches": 4.355555555555555,
+  "median_reversals": 1.0,
+  "mean_reversals": 2.066666666666667,
+  "median_delay": 0.821296286092462,
+  "mean_d_auth": 0.02238888888888889,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.015056326883619908,
+    "mean_d_auth": 0.008833333333333334
+   },
+   "high_freq": {
+    "median_regret": 0.003965565263653104,
+    "mean_d_auth": 0.0545
+   },
+   "low_freq": {
+    "median_regret": 0.007128028698063171,
+    "mean_d_auth": 0.0038333333333333336
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 7,
+  "T_K": 7,
+  "median_regret": 0.008398632580498222,
+  "mean_regret": 0.009058560117361626,
+  "mean_experience": 0.6778480287085462,
+  "median_switches": 5.0,
+  "mean_switches": 5.022222222222222,
+  "median_reversals": 2.0,
+  "mean_reversals": 2.7333333333333334,
+  "median_delay": 0.5333113221875294,
+  "mean_d_auth": 0.022944444444444444,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.014546182566232024,
+    "mean_d_auth": 0.009333333333333334
+   },
+   "high_freq": {
+    "median_regret": 0.004852146677553182,
+    "mean_d_auth": 0.054
+   },
+   "low_freq": {
+    "median_regret": 0.006651342333899579,
+    "mean_d_auth": 0.0055
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 7,
+  "T_K": 8,
+  "median_regret": 0.009468605548842768,
+  "mean_regret": 0.009730955802178429,
+  "mean_experience": 0.6771756330237294,
+  "median_switches": 5.0,
+  "mean_switches": 6.088888888888889,
+  "median_reversals": 2.0,
+  "mean_reversals": 3.811111111111111,
+  "median_delay": 0.2784661356276814,
+  "mean_d_auth": 0.02288888888888889,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.014263013647949074,
+    "mean_d_auth": 0.009166666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.005021246350597197,
+    "mean_d_auth": 0.05383333333333334
+   },
+   "low_freq": {
+    "median_regret": 0.006184122257042957,
+    "mean_d_auth": 0.005666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "qoe_max",
+  "T_R": 8,
+  "T_K": null,
+  "median_regret": 0.012716393055432484,
+  "mean_regret": 0.012607801829075917,
+  "mean_experience": 0.674298786996832,
+  "median_switches": 7.0,
+  "mean_switches": 10.577777777777778,
+  "median_reversals": 4.0,
+  "mean_reversals": 8.222222222222221,
+  "median_delay": 0.11635144833614675,
+  "mean_d_auth": 0.035444444444444445,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.012716393055432484,
+    "mean_d_auth": 0.0155
+   },
+   "high_freq": {
+    "median_regret": 0.018205950890115175,
+    "mean_d_auth": 0.08516666666666667
+   },
+   "low_freq": {
+    "median_regret": 0.005950412420645368,
+    "mean_d_auth": 0.005666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 8,
+  "T_K": 2,
+  "median_regret": 0.13346737784468302,
+  "mean_regret": 0.16568468048422802,
+  "mean_experience": 0.5212219083416798,
+  "median_switches": 1.0,
+  "mean_switches": 1,
+  "median_reversals": 0.0,
+  "mean_reversals": 0,
+  "median_delay": 39.8741530379051,
+  "mean_d_auth": 0.011055555555555555,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.015121325507771566,
+    "mean_d_auth": 0.0006666666666666666
+   },
+   "high_freq": {
+    "median_regret": 0.2656256599940431,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.019256903371329293,
+    "mean_d_auth": 0.032
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 8,
+  "T_K": 3,
+  "median_regret": 0.011721216080279706,
+  "mean_regret": 0.012090167222464013,
+  "mean_experience": 0.6748164216034439,
+  "median_switches": 3.0,
+  "mean_switches": 3.311111111111111,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.0333333333333334,
+  "median_delay": 1.0053830129443497,
+  "mean_d_auth": 0.007666666666666667,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.021332626829362822,
+    "mean_d_auth": 0.015833333333333335
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.01181081630060038,
+    "mean_d_auth": 0.006666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 8,
+  "T_K": 4,
+  "median_regret": 0.009557195611004377,
+  "mean_regret": 0.010612285792615365,
+  "mean_experience": 0.6762943030332925,
+  "median_switches": 3.0,
+  "mean_switches": 3.488888888888889,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.1666666666666667,
+  "median_delay": 1.1441577130665763,
+  "mean_d_auth": 0.0067777777777777775,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.018093328161153555,
+    "mean_d_auth": 0.013833333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.009557195611004377,
+    "mean_d_auth": 0.006
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 8,
+  "T_K": 5,
+  "median_regret": 0.00884518945414492,
+  "mean_regret": 0.009719221663110726,
+  "mean_experience": 0.6771873671627971,
+  "median_switches": 3.0,
+  "mean_switches": 3.511111111111111,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.1888888888888889,
+  "median_delay": 1.1441577130665763,
+  "mean_d_auth": 0.007277777777777778,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.016485281410666852,
+    "mean_d_auth": 0.015333333333333334
+   },
+   "high_freq": {
+    "median_regret": 0.0036644585826383635,
+    "mean_d_auth": 0.0021666666666666666
+   },
+   "low_freq": {
+    "median_regret": 0.00884518945414492,
+    "mean_d_auth": 0.004333333333333333
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 8,
+  "T_K": 6,
+  "median_regret": 0.007653421556906237,
+  "mean_regret": 0.009026601510954798,
+  "mean_experience": 0.677879987314953,
+  "median_switches": 3.0,
+  "mean_switches": 3.5555555555555554,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.1888888888888889,
+  "median_delay": 0.9878281979974304,
+  "mean_d_auth": 0.0095,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01591234788402801,
+    "mean_d_auth": 0.012
+   },
+   "high_freq": {
+    "median_regret": 0.0033344729516649463,
+    "mean_d_auth": 0.011166666666666667
+   },
+   "low_freq": {
+    "median_regret": 0.007653421556906237,
+    "mean_d_auth": 0.005333333333333333
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 8,
+  "T_K": 7,
+  "median_regret": 0.007558905721014864,
+  "mean_regret": 0.008475739851647584,
+  "mean_experience": 0.6784308489742603,
+  "median_switches": 3.0,
+  "mean_switches": 3.6444444444444444,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.288888888888889,
+  "median_delay": 0.7291584614973488,
+  "mean_d_auth": 0.02288888888888889,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.014977594464029353,
+    "mean_d_auth": 0.014333333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.002999005217512396,
+    "mean_d_auth": 0.05
+   },
+   "low_freq": {
+    "median_regret": 0.007558905721014864,
+    "mean_d_auth": 0.004333333333333333
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 8,
+  "T_K": 8,
+  "median_regret": 0.007827449309290024,
+  "mean_regret": 0.008363516463110673,
+  "mean_experience": 0.6785430723627972,
+  "median_switches": 3.0,
+  "mean_switches": 3.977777777777778,
+  "median_reversals": 1.0,
+  "mean_reversals": 1.4666666666666666,
+  "median_delay": 0.5141722619880227,
+  "mean_d_auth": 0.030333333333333334,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.014456088274386436,
+    "mean_d_auth": 0.014
+   },
+   "high_freq": {
+    "median_regret": 0.00295011584105781,
+    "mean_d_auth": 0.0725
+   },
+   "low_freq": {
+    "median_regret": 0.007410439610145314,
+    "mean_d_auth": 0.0045
+   }
+  }
+ },
+ {
+  "resolver": "qoe_max",
+  "T_R": 9,
+  "T_K": null,
+  "median_regret": 0.013208210867937054,
+  "mean_regret": 0.01338220825847733,
+  "mean_experience": 0.6735243805674306,
+  "median_switches": 7.0,
+  "mean_switches": 11.022222222222222,
+  "median_reversals": 4.0,
+  "mean_reversals": 8.822222222222223,
+  "median_delay": 0.004261664229147755,
+  "mean_d_auth": 0.035222222222222224,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.013446387259502979,
+    "mean_d_auth": 0.016333333333333335
+   },
+   "high_freq": {
+    "median_regret": 0.019915370354961492,
+    "mean_d_auth": 0.08416666666666667
+   },
+   "low_freq": {
+    "median_regret": 0.006271952731970065,
+    "mean_d_auth": 0.005166666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 9,
+  "T_K": 2,
+  "median_regret": 0.1337008428029174,
+  "mean_regret": 0.16548938954254502,
+  "mean_experience": 0.5214171992833628,
+  "median_switches": 1.0,
+  "mean_switches": 1,
+  "median_reversals": 0.0,
+  "mean_reversals": 0,
+  "median_delay": 39.8741530379051,
+  "mean_d_auth": 0.003,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.015121325507771566,
+    "mean_d_auth": 0.0006666666666666666
+   },
+   "high_freq": {
+    "median_regret": 0.2656256599940431,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.019919790356560718,
+    "mean_d_auth": 0.007833333333333335
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 9,
+  "T_K": 3,
+  "median_regret": 0.012902774963075847,
+  "mean_regret": 0.012899589843037374,
+  "mean_experience": 0.6740069989828705,
+  "median_switches": 3.0,
+  "mean_switches": 3.2222222222222223,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.211111111111111,
+  "median_delay": 1.0053830129443497,
+  "mean_d_auth": 0.008555555555555556,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.022246007459173656,
+    "mean_d_auth": 0.019333333333333334
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.013403491403550238,
+    "mean_d_auth": 0.005833333333333334
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 9,
+  "T_K": 4,
+  "median_regret": 0.01046166280377503,
+  "mean_regret": 0.011224719191267905,
+  "mean_experience": 0.6756818696346399,
+  "median_switches": 3.0,
+  "mean_switches": 3.3777777777777778,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.4,
+  "median_delay": 1.0188487434271138,
+  "mean_d_auth": 0.0071111111111111115,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.020107419237103574,
+    "mean_d_auth": 0.0155
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.010663927498783032,
+    "mean_d_auth": 0.005333333333333333
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 9,
+  "T_K": 5,
+  "median_regret": 0.00975297705606315,
+  "mean_regret": 0.010703682223379592,
+  "mean_experience": 0.6762029066025282,
+  "median_switches": 3.0,
+  "mean_switches": 3.511111111111111,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.3888888888888888,
+  "median_delay": 1.061685422520739,
+  "mean_d_auth": 0.006555555555555556,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.018935832616999715,
+    "mean_d_auth": 0.013833333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0003333333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.00975297705606315,
+    "mean_d_auth": 0.0055
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 9,
+  "T_K": 6,
+  "median_regret": 0.008972427427397789,
+  "mean_regret": 0.009750984227936261,
+  "mean_experience": 0.6771556045979716,
+  "median_switches": 3.0,
+  "mean_switches": 3.5555555555555554,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.3555555555555556,
+  "median_delay": 0.9645006420371374,
+  "mean_d_auth": 0.017944444444444443,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01767077819623647,
+    "mean_d_auth": 0.0115
+   },
+   "high_freq": {
+    "median_regret": 0.002743601207507662,
+    "mean_d_auth": 0.0375
+   },
+   "low_freq": {
+    "median_regret": 0.008972427427397789,
+    "mean_d_auth": 0.004833333333333334
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 9,
+  "T_K": 7,
+  "median_regret": 0.008819180922344405,
+  "mean_regret": 0.009798007651403495,
+  "mean_experience": 0.6771085811745043,
+  "median_switches": 3.0,
+  "mean_switches": 4.2444444444444445,
+  "median_reversals": 1.0,
+  "mean_reversals": 1.9444444444444444,
+  "median_delay": 0.5141722619880227,
+  "mean_d_auth": 0.0255,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01663903126536287,
+    "mean_d_auth": 0.010166666666666668
+   },
+   "high_freq": {
+    "median_regret": 0.0034823362940907265,
+    "mean_d_auth": 0.062
+   },
+   "low_freq": {
+    "median_regret": 0.008579353729250228,
+    "mean_d_auth": 0.004333333333333333
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 9,
+  "T_K": 8,
+  "median_regret": 0.009345060885964596,
+  "mean_regret": 0.010208487206567515,
+  "mean_experience": 0.6766981016193404,
+  "median_switches": 5.0,
+  "mean_switches": 5.177777777777778,
+  "median_reversals": 2.0,
+  "mean_reversals": 2.933333333333333,
+  "median_delay": 0.5366227103233996,
+  "mean_d_auth": 0.030166666666666668,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.016236057432000184,
+    "mean_d_auth": 0.013333333333333334
+   },
+   "high_freq": {
+    "median_regret": 0.00567775375622348,
+    "mean_d_auth": 0.0725
+   },
+   "low_freq": {
+    "median_regret": 0.007914635868864373,
+    "mean_d_auth": 0.004666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "qoe_max",
+  "T_R": 10,
+  "T_K": null,
+  "median_regret": 0.014923191587177975,
+  "mean_regret": 0.015166292733062109,
+  "mean_experience": 0.6717402960928458,
+  "median_switches": 7.0,
+  "mean_switches": 11.8,
+  "median_reversals": 4.0,
+  "mean_reversals": 9.844444444444445,
+  "median_delay": 0.10972396209243129,
+  "mean_d_auth": 0.024055555555555556,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.014923191587177975,
+    "mean_d_auth": 0.009666666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.022189996037451032,
+    "mean_d_auth": 0.057833333333333334
+   },
+   "low_freq": {
+    "median_regret": 0.007566568352702807,
+    "mean_d_auth": 0.004666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 10,
+  "T_K": 2,
+  "median_regret": 0.1337008428029174,
+  "mean_regret": 0.16534662844252968,
+  "mean_experience": 0.5215599603833782,
+  "median_switches": 1.0,
+  "mean_switches": 1,
+  "median_reversals": 0.0,
+  "mean_reversals": 0,
+  "median_delay": 39.8741530379051,
+  "mean_d_auth": 0.0016666666666666668,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.015121325507771566,
+    "mean_d_auth": 0.0006666666666666666
+   },
+   "high_freq": {
+    "median_regret": 0.2656256599940431,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.019919790356560718,
+    "mean_d_auth": 0.0038333333333333336
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 10,
+  "T_K": 3,
+  "median_regret": 0.013610929391145443,
+  "mean_regret": 0.01362733159320194,
+  "mean_experience": 0.673279257232706,
+  "median_switches": 3.0,
+  "mean_switches": 3.1333333333333333,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.4,
+  "median_delay": 0.9166703555944551,
+  "mean_d_auth": 0.008277777777777778,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.024635795691771156,
+    "mean_d_auth": 0.018000000000000002
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.014341151750772774,
+    "mean_d_auth": 0.006333333333333333
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 10,
+  "T_K": 4,
+  "median_regret": 0.011347901602073052,
+  "mean_regret": 0.012071731826717202,
+  "mean_experience": 0.6748348569991907,
+  "median_switches": 3.0,
+  "mean_switches": 3.3333333333333335,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.511111111111111,
+  "median_delay": 1.1309870747321966,
+  "mean_d_auth": 0.006388888888888889,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.0220930843913823,
+    "mean_d_auth": 0.013666666666666667
+   },
+   "high_freq": {
+    "median_regret": 0.0038292888861291563,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.011423817140152281,
+    "mean_d_auth": 0.005
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 10,
+  "T_K": 5,
+  "median_regret": 0.010435298179287567,
+  "mean_regret": 0.011052616173092682,
+  "mean_experience": 0.6758539726528152,
+  "median_switches": 3.0,
+  "mean_switches": 3.3555555555555556,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.5,
+  "median_delay": 1.0053830129443497,
+  "mean_d_auth": 0.004888888888888889,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01961318152389363,
+    "mean_d_auth": 0.0095
+   },
+   "high_freq": {
+    "median_regret": 0.0035110319857570294,
+    "mean_d_auth": 0.0005
+   },
+   "low_freq": {
+    "median_regret": 0.010557757021967262,
+    "mean_d_auth": 0.004666666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 10,
+  "T_K": 6,
+  "median_regret": 0.009804096291654185,
+  "mean_regret": 0.010778323881609639,
+  "mean_experience": 0.6761282649442982,
+  "median_switches": 3.0,
+  "mean_switches": 3.511111111111111,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.5555555555555556,
+  "median_delay": 0.8456748941519976,
+  "mean_d_auth": 0.013111111111111112,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01937990424685887,
+    "mean_d_auth": 0.009833333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.00295011584105781,
+    "mean_d_auth": 0.025333333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.010055567940660981,
+    "mean_d_auth": 0.004166666666666667
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 10,
+  "T_K": 7,
+  "median_regret": 0.009966183358054048,
+  "mean_regret": 0.010217697118947853,
+  "mean_experience": 0.67668889170696,
+  "median_switches": 3.0,
+  "mean_switches": 3.688888888888889,
+  "median_reversals": 0.0,
+  "mean_reversals": 1.6777777777777778,
+  "median_delay": 0.6243814835328863,
+  "mean_d_auth": 0.026055555555555557,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.018939041521688738,
+    "mean_d_auth": 0.010333333333333333
+   },
+   "high_freq": {
+    "median_regret": 0.0030005437420702052,
+    "mean_d_auth": 0.06383333333333334
+   },
+   "low_freq": {
+    "median_regret": 0.009966183358054048,
+    "mean_d_auth": 0.004
+   }
+  }
+ },
+ {
+  "resolver": "fixed_utility",
+  "T_R": 10,
+  "T_K": 8,
+  "median_regret": 0.009745591673512799,
+  "mean_regret": 0.01041604786674706,
+  "mean_experience": 0.6764905409591608,
+  "median_switches": 4.0,
+  "mean_switches": 4.511111111111111,
+  "median_reversals": 2.0,
+  "mean_reversals": 2.4555555555555557,
+  "median_delay": 0.23912044783648412,
+  "mean_d_auth": 0.029611111111111112,
+  "by_family": {
+   "normal": {
+    "median_regret": 0.01800685212537506,
+    "mean_d_auth": 0.011000000000000001
+   },
+   "high_freq": {
+    "median_regret": 0.004236978974622108,
+    "mean_d_auth": 0.07233333333333333
+   },
+   "low_freq": {
+    "median_regret": 0.009050043584198086,
+    "mean_d_auth": 0.0055
+   }
+  }
+ }
+]

@@ -1,0 +1,52 @@
+development bank, seeds {'normal': [1000, 1029], 'high_freq': [1100, 1129], 'low_freq': [1200, 1229]}; FullEDCA; config 4dd36c4427c85b3c
+record set sha256 e6d7bef4ab6d47e89de39d2786bc5c8d9d7d71528e854c21dd3112606617ad43
+
+A. Natural records (independent replay of persisted records)
+  Total valid records:        18000
+  Selection reconstructed:    18000/18000
+  Grounds reconstructed:      18000/18000
+  Successor reconstructed:    18000/18000
+  Fully reconstructed:        18000/18000
+  Maximum numerical error:    0.000e+00
+  Permitted tolerance:        1e-06
+  (trials clean 90/90; decided 17910, lock-frozen 90, transfers 90; 755730 numerical comparisons, 0 with non-zero error)
+  max error at: None
+  by decision ground: {'forced_reselection': 90, 'locked': 90, 'margin_retention': 367, 'retain_incumbent_winner': 17453}
+
+  normal     N=6000  sel 6000  grd 6000  succ 6000  full 6000
+  high_freq  N=6000  sel 6000  grd 6000  succ 6000  full 6000
+  low_freq   N=6000  sel 6000  grd 6000  succ 6000  full 6000
+
+B. Controlled witness records (Table V-B), Pass counts
+  scalar_qoe_utility           N=3  sel 3/3  grd 0/3  succ 0/3  full 0/3  {'grounds:Unresolved': 3, 'successor:Ambiguous': 3}
+  utility_interface_complete   N=3  sel 3/3  grd 3/3  succ 3/3  full 3/3  
+  global_state_native          N=3  sel 3/3  grd 0/3  succ 3/3  full 0/3  {'grounds:Unresolved': 3}
+  full_edca                    N=3  sel 3/3  grd 3/3  succ 3/3  full 3/3  
+
+C. Injected faults: records sets in which each level is falsified
+  fault                                                         n  det  sel  grd succ
+  authority_transition/altered_successor_state                210  210    2  210  210
+  authority_transition/margin_retention_overridden             91   91   91   91   91
+  authority_transition/omitted_lock                           210  210    0    0  210
+  authority_transition/successor_identifier_mismatch          210  210    0    0  210
+  configuration/corrupted_config_hash                         210  210    0  210    0
+  configuration/wrong_alpha_X                                 210  210    0  210    0
+  configuration/wrong_contract_version                        210  210    0  210    0
+  configuration/wrong_margin                                  210  210    0  210    0
+  configuration/wrong_qoe_mapping_version                     210  210    0  210    0
+  configuration/wrong_risk_horizon                            210  210    0  210    0
+  evidence_support/changed_noise_seed                         210  210    0  210    0
+  evidence_support/noise_outside_declared_bound               210  210    4  210  161
+  evidence_support/stale_evidence                             210  210   12  210  189
+  evidence_support/swapped_edge_maps                          210  210  122  210  210
+  evidence_support/unsupported_selection                      210  210  210  210  210
+  experience_impact/altered_prior_X                           210  210    5  210  210
+  experience_impact/altered_window_member                     210  210    0  210    0
+  experience_impact/lock_in_regret_and_risk_same_boundary     210  210    0  210    0
+  experience_impact/persisted_X_dec                           210  210    0    0  210
+  experience_impact/risk_applied_to_incumbent                 210  210    0  210    0
+  experience_impact/risk_from_fixed_soft_reference            210  210    0  210    0
+  experience_impact/risk_from_incumbent                       210  210    0  210    0
+  experience_impact/risk_from_other                           210  210    0  210    0
+  experience_impact/risk_from_previous                        210  210    0  210    0
+  total                                                      4921 4921

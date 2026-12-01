@@ -1,0 +1,5 @@
+prompt: "border" 4 times, "risk" 0; "value" listed among the facts: False
+faithful dca     authority identical to the reference resolver in 164/180; compliant 35433/35433; grounds 35433/35433; reconstructed 35433/35433; "value" verified 36001/36001; "border" verified 35433/35433
+faithful dca_ap  authority identical to the reference resolver in 164/180; compliant 35433/35433; grounds 35433/35433; reconstructed 35433/35433; "value" verified 36001/36001; "border" verified 35433/35433
+truncation|report stands         60 truncations injected in 60 trajectories (DCA arm, S-dip and S-load): 68 invalid boundaries, at most 2 in one trajectory; agent called again 0 times
+truncation|called again          60 truncations injected in 60 trajectories (DCA arm, S-dip and S-load): 60 invalid boundaries, at most 1 in one trajectory; agent called again 60 times

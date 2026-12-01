@@ -1,0 +1,152 @@
+{
+ "candidates": 1019,
+ "S-base": {
+  "resolver": "history-use configuration",
+  "setting_id": "lhs085",
+  "setting": {
+   "T_R": 4,
+   "half_life": 30.766221898756672,
+   "eps_sw": 0.025579379286102558,
+   "T_K": 7.564927136106707,
+   "p_next": 0.007500437019979917
+  },
+  "median_shortfall": 0.005193258758996733,
+  "lowest_per_resolver": {
+   "Fixed Utility": [
+    "window 4, T_K 5.00",
+    0.005193258758996733
+   ],
+   "QoE-Max": [
+    "window 5",
+    0.008015874955208169
+   ],
+   "context-use configuration": [
+    "lhs008",
+    0.00947245964799226
+   ],
+   "history-use configuration": [
+    "lhs085",
+    0.005193258758996733
+   ],
+   "reference resolver": [
+    "lhs008",
+    0.010457381408644995
+   ],
+   "shared global state": [
+    "lhs029",
+    0.006448577108301212
+   ]
+  }
+ },
+ "S-dip": {
+  "resolver": "shared global state",
+  "setting_id": "lhs011",
+  "setting": {
+   "T_R": 9,
+   "half_life": 7.199159084577869,
+   "eps_sw": 0.15267841587275582,
+   "T_K": 7.225891046171728,
+   "p_next": 0.013321246662374048
+  },
+  "median_shortfall": 0.005039536180948212,
+  "lowest_per_resolver": {
+   "Fixed Utility": [
+    "window 2, T_K 6.87",
+    0.00626624204493248
+   ],
+   "QoE-Max": [
+    "window 2",
+    0.005732924718051258
+   ],
+   "context-use configuration": [
+    "lhs008",
+    0.01722410077368014
+   ],
+   "history-use configuration": [
+    "lhs008",
+    0.006145257591030129
+   ],
+   "reference resolver": [
+    "lhs008",
+    0.01722410077368014
+   ],
+   "shared global state": [
+    "lhs011",
+    0.005039536180948212
+   ]
+  }
+ },
+ "S-load": {
+  "resolver": "Fixed Utility",
+  "setting_id": "window 3, T_K 5.46",
+  "setting": {
+   "W_R": 3,
+   "T_K": 5.455522035120673
+  },
+  "median_shortfall": 0.008209709432795531,
+  "lowest_per_resolver": {
+   "Fixed Utility": [
+    "window 3, T_K 5.46",
+    0.008209709432795531
+   ],
+   "QoE-Max": [
+    "window 5",
+    0.00964892276372492
+   ],
+   "context-use configuration": [
+    "lhs037",
+    0.013904233550069589
+   ],
+   "history-use configuration": [
+    "lhs133",
+    0.01014460748871604
+   ],
+   "reference resolver": [
+    "lhs187",
+    0.013651282949507626
+   ],
+   "shared global state": [
+    "lhs010",
+    0.009664963149106587
+   ]
+  }
+ },
+ "S-asym": {
+  "resolver": "shared global state",
+  "setting_id": "lhs011",
+  "setting": {
+   "T_R": 9,
+   "half_life": 7.199159084577869,
+   "eps_sw": 0.15267841587275582,
+   "T_K": 7.225891046171728,
+   "p_next": 0.013321246662374048
+  },
+  "median_shortfall": 0.007869783664669117,
+  "lowest_per_resolver": {
+   "Fixed Utility": [
+    "window 4, T_K 7.56",
+    0.009501101554499403
+   ],
+   "QoE-Max": [
+    "window 7",
+    0.012399635295899991
+   ],
+   "context-use configuration": [
+    "lhs008",
+    0.01782555412362069
+   ],
+   "history-use configuration": [
+    "lhs165",
+    0.01098072530205163
+   ],
+   "reference resolver": [
+    "lhs008",
+    0.017101853902544373
+   ],
+   "shared global state": [
+    "lhs011",
+    0.007869783664669117
+   ]
+  }
+ }
+}

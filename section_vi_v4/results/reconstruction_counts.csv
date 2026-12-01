@@ -1,0 +1,9 @@
+record_set,N,selection,grounds,successor,full,max_abs_error,tolerance
+natural_full_edca_dev_bank,18000,18000,18000,18000,18000,0.0,1e-06
+natural_full_edca_normal,6000,6000,6000,6000,6000,,1e-06
+natural_full_edca_high_freq,6000,6000,6000,6000,6000,,1e-06
+natural_full_edca_low_freq,6000,6000,6000,6000,6000,,1e-06
+witness_scalar_qoe_utility,3,3,0,0,0,,
+witness_utility_interface_complete,3,3,3,3,3,,
+witness_global_state_native,3,3,0,3,0,,
+witness_full_edca,3,3,3,3,3,,

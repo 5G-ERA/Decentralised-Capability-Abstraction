@@ -1,0 +1,4 @@
+as run|dca           authority identical to the reference resolver in 164/180 trajectories; compliant 35433/35433; grounds verified 35433/35433; reconstructed 35433/35433; "value" citations verified 36001/36001
+as run|dca_ap        authority identical to the reference resolver in 164/180 trajectories; compliant 35433/35433; grounds verified 35433/35433; reconstructed 35433/35433; "value" citations verified 36001/36001
+record 0.0001|dca    authority identical to the reference resolver in 164/180 trajectories; compliant 35433/35433; grounds verified 35433/35433; reconstructed 35433/35433; "value" citations verified 36001/36001
+record 0.0001|dca_ap authority identical to the reference resolver in 164/180 trajectories; compliant 35433/35433; grounds verified 35433/35433; reconstructed 35433/35433; "value" citations verified 36001/36001

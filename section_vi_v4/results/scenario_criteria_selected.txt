@@ -1,0 +1,61 @@
+== S-dip at selected setting (window 2 s, half-life 3.04 s, margin 0.0237, T_K 7.61 s, p_next 0.244); baselines: QoE-Max window 5, Fixed Utility window 4 T_K 5.52: 30 development trajectories, 6000 boundaries (initial transient 150)
+   clairvoyant: mean experience 0.7325; preference transfers per trajectory, median 5.0; forced, median 0.0
+   criterion 1 clairvoyant  PASS   had left before 105/113 support losses = 92.9 % (need >= 80 %)
+   criterion 2 activation   PASS   adverse share 20 s: 16.5 %, 40 s: 10.6 %; incumbent-critical adverse per trajectory, median 5.0 (need >= 5) (need >= 3 % in each)
+   criterion 3 sensitivity  PASS   per episode: S_cal 128/148 = 0.865, S_loc 0/0; one-step: S_ap 120/663 = 0.181, S_cal 217/378 = 0.574, S_loc 0/0 (need >= 0.05 for: ap; S_AP one-step, S_cal and S_loc per episode)
+   criterion 4 headroom     PASS   range of median regret 0.0120; largest bootstrap half-width 0.0030; twice that 0.0061 (full E-DCA's half-width 0.0025)
+   compliance 6000/6000; adverse 812 (incumbent-critical 138), benign 212, divergence 384, executed != predicted 0
+   resolver               median regret  experience  switches  by pref.  med.rev   D_auth
+   qoe_max                       0.0114      0.7214      5.37      2.77      1.0   0.0033
+   fixed_utility                 0.0101      0.7223      5.33      3.33      1.0   0.0030
+   edca_no_persistence           0.0061      0.7265      5.27      4.43      1.0   0.0035
+   edca_no_context               0.0172      0.7161      5.20      0.60      1.0   0.0067
+   edca_full                     0.0172      0.7161      5.20      0.60      1.0   0.0067
+   global_state                  0.0052      0.7258      5.30      3.93      1.0   0.0030
+
+== S-load at selected setting (window 2 s, half-life 3.04 s, margin 0.0237, T_K 7.61 s, p_next 0.244); baselines: QoE-Max window 5, Fixed Utility window 4 T_K 5.52: 30 development trajectories, 6000 boundaries (initial transient 150)
+   clairvoyant: mean experience 0.6372; preference transfers per trajectory, median 5.0; forced, median 1.0
+   criterion 1 clairvoyant  PASS   holds a loaded edge on 190/1491 loaded edge-boundaries = 12.7 % (need <= 20 %)
+   criterion 2 activation   PASS   divergence share 20 s: 11.8 %, 40 s: 8.4 % (need >= 3 % in each)
+   criterion 3 sensitivity  PASS   per episode: S_cal 29/83 = 0.349, S_loc 40/83 = 0.482; one-step: S_ap 111/191 = 0.581, S_cal 137/517 = 0.265, S_loc 104/330 = 0.315 (need >= 0.05 for: cal, loc; S_AP one-step, S_cal and S_loc per episode)
+   criterion 4 headroom     FAIL   range of median regret 0.0064; largest bootstrap half-width 0.0032; twice that 0.0065 (full E-DCA's half-width 0.0021)
+   load: 83 episodes, 54 with a level below the floor = 65.1 %; loaded edge-boundaries 1491, of which the load lowers the edge's experience 985 = 66.1 %
+   compliance 6000/6000; adverse 204 (incumbent-critical 115), benign 160, divergence 607, executed != predicted 330
+   resolver               median regret  experience  switches  by pref.  med.rev   D_auth
+   qoe_max                       0.0096      0.6270     13.37      9.53      8.0   0.0143
+   fixed_utility                 0.0102      0.6267     12.80      8.73      7.0   0.0120
+   edca_no_persistence           0.0114      0.6255     14.87     11.20     11.5   0.0237
+   edca_no_context               0.0161      0.6213     10.80      6.87      5.5   0.0088
+   edca_full                     0.0155      0.6215     10.60      6.70      5.5   0.0112
+   global_state                  0.0109      0.6265     14.97     11.53      8.5   0.0325
+
+== S-asym at selected setting (window 2 s, half-life 3.04 s, margin 0.0237, T_K 7.61 s, p_next 0.244); baselines: QoE-Max window 5, Fixed Utility window 4 T_K 5.52: 30 development trajectories, 6000 boundaries (initial transient 150)
+   clairvoyant: mean experience 0.7357; preference transfers per trajectory, median 5.0; forced, median 0.0
+   criterion 1 clairvoyant  PASS   median preference transfers 5.0 (need >= 1)
+   criterion 2 activation   PASS   divergence share 20 s: 12.2 %, 40 s: 8.7 % (need >= 3 % in each)
+   criterion 3 sensitivity  PASS   per episode: S_cal 162/284 = 0.570, S_loc 0/0; one-step: S_ap 3/104 = 0.029, S_cal 188/528 = 0.356, S_loc 0/0 (need >= 0.05 for: cal; S_AP one-step, S_cal and S_loc per episode)
+   criterion 4 headroom     PASS   range of median regret 0.0316; largest bootstrap half-width 0.0035; twice that 0.0070 (full E-DCA's half-width 0.0031)
+   compliance 6000/6000; adverse 121 (incumbent-critical 15), benign 177, divergence 627, executed != predicted 0
+   resolver               median regret  experience  switches  by pref.  med.rev   D_auth
+   qoe_max                       0.0129      0.7227      7.27      7.03      4.0   0.0197
+   fixed_utility                 0.0103      0.7248      5.20      4.90      1.0   0.0103
+   edca_no_persistence           0.0404      0.6943     21.33     21.27     20.0   0.0710
+   edca_no_context               0.0178      0.7169      4.47      3.97      1.0   0.0117
+   edca_full                     0.0171      0.7170      4.33      3.83      1.0   0.0102
+   global_state                  0.0088      0.7259      5.80      5.50      2.5   0.0160
+
+== S-base at selected setting (window 2 s, half-life 3.04 s, margin 0.0237, T_K 7.61 s, p_next 0.244); baselines: QoE-Max window 5, Fixed Utility window 4 T_K 5.52: 90 development trajectories, 18000 boundaries (initial transient 450)
+   clairvoyant: mean experience 0.6869; preference transfers per trajectory, median 3.0; forced, median 0.0
+   criterion 2 activation   FAIL   adverse share 4 s: 1.8 %, 20 s: 1.8 %, 40 s: 1.8 % (need >= 3 % in each)
+   criterion 3 sensitivity  PASS   per episode: S_cal 383/1174 = 0.326, S_loc 0/0; one-step: S_ap 32/257 = 0.125, S_cal 468/1859 = 0.252, S_loc 0/0 (need >= 0.05 for: none; S_AP one-step, S_cal and S_loc per episode)
+   criterion 4 headroom     PASS   range of median regret 0.0051; largest bootstrap half-width 0.0016; twice that 0.0033 (full E-DCA's half-width 0.0008)
+   compliance 18000/18000; adverse 321 (incumbent-critical 61), benign 505, divergence 2013, executed != predicted 0
+   resolver               median regret  experience  switches  by pref.  med.rev   D_auth
+   qoe_max                       0.0080      0.6750     12.51     12.30      5.0   0.0340
+   fixed_utility                 0.0053      0.6813      3.91      3.44      1.0   0.0112
+   edca_no_persistence           0.0095      0.6733     13.87     13.70      6.0   0.0260
+   edca_no_context               0.0095      0.6764      3.31      2.63      0.0   0.0061
+   edca_full                     0.0105      0.6761      3.31      2.63      0.0   0.0053
+   global_state                  0.0074      0.6750     12.48     12.22      4.0   0.0227
+
+settings with median reversals <= 1 in EVERY family: 76/202; S-load's median reversals over the 202 settings: from 0.0 to 5.5

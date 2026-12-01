@@ -1,0 +1,40 @@
+{
+ "setting": {
+  "T_R": 2,
+  "half_life": 3.037780566685635,
+  "eps_sw": 0.023655631482713622,
+  "T_K": 7.609783000608827,
+  "p_next": 0.24400389891031404
+ },
+ "id": "lhs008",
+ "baselines": {
+  "qoe_W": 5,
+  "fu_W": 4,
+  "fu_TK": 5.5187535688036835
+ },
+ "criteria": {
+  "S-dip": {
+   "1 clairvoyant": true,
+   "2 activation": true,
+   "3 sensitivity": true,
+   "4 headroom": true
+  },
+  "S-load": {
+   "1 clairvoyant": true,
+   "2 activation": true,
+   "3 sensitivity": true,
+   "4 headroom": false
+  },
+  "S-asym": {
+   "1 clairvoyant": true,
+   "2 activation": true,
+   "3 sensitivity": true,
+   "4 headroom": true
+  },
+  "S-base": {
+   "2 activation": false,
+   "3 sensitivity": true,
+   "4 headroom": true
+  }
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "bank": "development",
+ "seed_ranges": {
+  "normal": [
+   1000,
+   1029
+  ],
+  "high_freq": [
+   1100,
+   1129
+  ],
+  "low_freq": [
+   1200,
+   1229
+  ]
+ },
+ "method": "FullEDCA",
+ "params": {
+  "alpha_X": 0.15,
+  "eps_sw": 0.1,
+  "T_K": 4.0,
+  "W_R": 6,
+  "X0": 0.5,
+  "gs_slope_w": 4,
+  "gs_horizon": 6,
+  "tie_tol": 1e-09,
+  "noise_level": 0.05,
+  "hover_amp": 0.6
+ },
+ "config_hash": "4dd36c4427c85b3c",
+ "natural_records": {
+  "counts": {
+   "N": 18000,
+   "selection": 18000,
+   "grounds": 18000,
+   "successor": 18000,
+   "full": 18000,
+   "trials": 90,
+   "trials_clean": 90,
+   "decided": 17910,
+   "locked": 90,
+   "transfers": 90,
+   "violations": 0
+  },
+  "by_family": {
+   "normal": {
+    "N": 6000,
+    "selection": 6000,
+    "grounds": 6000,
+    "successor": 6000,
+    "full": 6000
+   },
+   "high_freq": {
+    "N": 6000,
+    "selection": 6000,
+    "grounds": 6000,
+    "successor": 6000,
+    "full": 6000
+   },
+   "low_freq": {
+    "N": 6000,
+    "selection": 6000,
+    "grounds": 6000,
+    "successor": 6000,
+    "full": 6000
+   }
+  },
+  "by_decision_ground": {
+   "forced_reselection": 90,
+   "locked": 90,
+   "margin_retention": 367,
+   "retain_incumbent_winner": 17453
+  },
+  "numerical": {
+   "comparisons": 755730,
+   "comparisons_with_nonzero_error": 0,
+   "max_abs_error": 0.0,
+   "max_error_at": null,
+   "tolerance": 1e-06,
+   "window_members": "compared after rounding to 1e-9 (exact agreement, not counted above)"
+  },
+  "records_sha256": "e6d7bef4ab6d47e89de39d2786bc5c8d9d7d71528e854c21dd3112606617ad43"
+ },
+ "fault_attribution": {
+  "fault_trials_per_family": 10,
+  "rounds": 7,
+  "by_fault": {
+   "authority_transition/altered_successor_state": {
+    "n": 210,
+    "detected": 210,
+    "selection": 2,
+    "grounds": 210,
+    "successor": 210
+   },
+   "authority_transition/margin_retention_overridden": {
+    "n": 91,
+    "detected": 91,
+    "selection": 91,
+    "grounds": 91,
+    "successor": 91
+   },
+   "authority_transition/omitted_lock": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 0,
+    "successor": 210
+   },
+   "authority_transition/successor_identifier_mismatch": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 0,
+    "successor": 210
+   },
+   "configuration/corrupted_config_hash": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "configuration/wrong_alpha_X": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "configuration/wrong_contract_version": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "configuration/wrong_margin": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "configuration/wrong_qoe_mapping_version": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "configuration/wrong_risk_horizon": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "evidence_support/changed_noise_seed": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "evidence_support/noise_outside_declared_bound": {
+    "n": 210,
+    "detected": 210,
+    "selection": 4,
+    "grounds": 210,
+    "successor": 161
+   },
+   "evidence_support/stale_evidence": {
+    "n": 210,
+    "detected": 210,
+    "selection": 12,
+    "grounds": 210,
+    "successor": 189
+   },
+   "evidence_support/swapped_edge_maps": {
+    "n": 210,
+    "detected": 210,
+    "selection": 122,
+    "grounds": 210,
+    "successor": 210
+   },
+   "evidence_support/unsupported_selection": {
+    "n": 210,
+    "detected": 210,
+    "selection": 210,
+    "grounds": 210,
+    "successor": 210
+   },
+   "experience_impact/altered_prior_X": {
+    "n": 210,
+    "detected": 210,
+    "selection": 5,
+    "grounds": 210,
+    "successor": 210
+   },
+   "experience_impact/altered_window_member": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "experience_impact/lock_in_regret_and_risk_same_boundary": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "experience_impact/persisted_X_dec": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 0,
+    "successor": 210
+   },
+   "experience_impact/risk_applied_to_incumbent": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "experience_impact/risk_from_fixed_soft_reference": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "experience_impact/risk_from_incumbent": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "experience_impact/risk_from_other": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   },
+   "experience_impact/risk_from_previous": {
+    "n": 210,
+    "detected": 210,
+    "selection": 0,
+    "grounds": 210,
+    "successor": 0
+   }
+  }
+ },
+ "witness_records": {
+  "scalar_qoe_utility": {
+   "projection_version": "proj-scalar-v1",
+   "N": 3,
+   "selection": 3,
+   "grounds": 0,
+   "successor": 0,
+   "full": 0,
+   "not_passed": {
+    "grounds:Unresolved": 3,
+    "successor:Ambiguous": 3
+   }
+  },
+  "utility_interface_complete": {
+   "projection_version": "proj-utility-ic-v1",
+   "N": 3,
+   "selection": 3,
+   "grounds": 3,
+   "successor": 3,
+   "full": 3,
+   "not_passed": {}
+  },
+  "global_state_native": {
+   "projection_version": "proj-gs-native-v1",
+   "N": 3,
+   "selection": 3,
+   "grounds": 0,
+   "successor": 3,
+   "full": 0,
+   "not_passed": {
+    "grounds:Unresolved": 3
+   }
+  },
+  "full_edca": {
+   "projection_version": "proj-full-edca-v1",
+   "N": 3,
+   "selection": 3,
+   "grounds": 3,
+   "successor": 3,
+   "full": 3,
+   "not_passed": {}
+  }
+ }
+}

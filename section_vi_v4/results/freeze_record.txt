@@ -1,0 +1,10 @@
+commit: none: not yet committed; tag dca-v2.3-freeze: none; gate: not inside a git work tree
+release C: {"T_R": 2, "half_life": 6.7, "eps_sw": 0.028, "T_K": 6.9, "p_next": 0.26}; parameters sha256 f87abcded97e7a05e7dd7c5d0720fa4d94df2a5dd7fd515378502141671b7892
+configuration files: frozen_candidate_v1.json 9d5db3a46965bae3
+prompts: functions e0339170d2b987c5; rendered manager prompt (with load) 51f718eeb6f0adce
+verifier: functions 85f1fd49fdc92c69; {"FACT_TOL": 0.011, "NEW_EVIDENCE_DELTA": 0.01, "RECORD_TOL": null, "OBSERVABLE": ["current_experience", "signal", "support_status"]}
+selection: e2_heldout_selection.py df2f7b63f08d3843, e2_magentic_points.py d406d4ad64f4e118
+estimation: h2_estimate.py 1f0f60755f518b70
+runners: edca_core.py 979c04c27bdca08c, scenarios.py eb7eded519fd45f0, param_study.py ff732905d76e3141, e1_families.py 1a09ae0d0afc06e0, e2_arms.py 1a7e1ea82c07f33c, e2_bedrock.py e7831a5d7234e8fa, e2_magentic_run.py d149d2c5d84416df, heldout_gate.py e2a3006b2c719914
+model: moonshotai.kimi-k2.5; framework: {'agent-framework-core': '1.26.0', 'agent-framework-orchestrations': '1.4.2', 'agent-framework-openai': '1.18.2'}; harness e2-arms-v2.3-2026-11-30
+held-out banks: S-base 9000-9099 (20 s), 9100-9199 (4 s), 9200-9299 (40 s); S-asym 9300-9324 (20 s), 9325-9349 (40 s); S-load 9350-9374 (20 s), 9375-9399 (40 s); S-dip 9400-9424 (20 s), 9425-9449 (40 s)

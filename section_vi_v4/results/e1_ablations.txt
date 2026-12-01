@@ -1,0 +1,20 @@
+E1 — six resolvers and three ablations; development bank, 30/family, config 4dd36c4427c85b3c
+engine equivalence: 540/540 trials reproduced record for record
+
+arm                        compliant       grounds succ.confl  failed localised  D_auth  switch   rev    FP  delay    exp
+qoe_max                  18000/18000   18000/18000          0       0         0  0.0092   12.73 10.56  8.64   0.57  0.674
+fixed_utility            18000/18000   18000/18000          0       0         0  0.0142    3.56  1.39  0.30   0.80  0.678
+edca_no_persistence      18000/18000   18000/18000          0       0         0  0.0005    1.00  0.00  0.00   1.53  0.676
+edca_no_context          18000/18000   18000/18000          0       0         0  0.0005    1.00  0.00  0.00   1.53  0.676
+edca_full                18000/18000   18000/18000          0       0         0  0.0005    1.00  0.00  0.00   1.53  0.676
+global_state             18000/18000   18000/18000          0       0         0  0.0245   12.41 10.10  8.20   0.60  0.675
+minus_C_auth             17612/18000   17612/18000          0     388       388  0.0002    1.00  0.00  0.00   5.84  0.657
+minus_C_loc              18000/18000   17820/18000        180     180       180  0.0005    1.00  0.00  0.00   1.53  0.676
+minus_successor          18000/18000   18000/18000         90      90        90  0.0005    1.00  0.00  0.00   1.53  0.676
+
+Activation check on full E-DCA records (Table II relevant pairs)
+           boundaries transfers C_ctx lock C_loc ex≠pr C_auth gate  border sup≠hist decisive
+total           18000        90        180         180          90    4031     2050     6081
+normal           6000        30         60          60          30    1381      681     2062
+high_freq        6000        30         60          60          30    1327      687     2014
+low_freq         6000        30         60          60          30    1323      682     2005

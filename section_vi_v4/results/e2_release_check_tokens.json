@@ -1,0 +1,19 @@
+{
+ "no_load": {
+  "max_predicted_input_tokens": 2447.4415997009905,
+  "call": [
+   485,
+   "agent:edge2",
+   2347
+  ]
+ },
+ "load": {
+  "max_predicted_input_tokens": 2575.515604559895,
+  "call": [
+   485,
+   "agent:edge2",
+   2347
+  ]
+ },
+ "output_max_as_run": 341
+}

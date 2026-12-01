@@ -1,0 +1,208 @@
+[
+ {
+  "id": "lhs008",
+  "setting": {
+   "T_R": 2,
+   "half_life": 3.037780566685635,
+   "eps_sw": 0.023655631482713622,
+   "T_K": 7.609783000608827,
+   "p_next": 0.24400389891031404
+  },
+  "pooled_median_regret": 0.013853099133530333,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom"
+  ]
+ },
+ {
+  "id": "lhs187",
+  "setting": {
+   "T_R": 2,
+   "half_life": 5.025571176818111,
+   "eps_sw": 0.02261339969872803,
+   "T_K": 3.7638860514379635,
+   "p_next": 0.25367142922904473
+  },
+  "pooled_median_regret": 0.014022049452427965,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom"
+  ]
+ },
+ {
+  "id": "lhs107",
+  "setting": {
+   "T_R": 3,
+   "half_life": 2.74267089927641,
+   "eps_sw": 0.024138559533211715,
+   "T_K": 2.465769272849991,
+   "p_next": 0.19040322952452515
+  },
+  "pooled_median_regret": 0.014059397435543297,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom",
+   "S-asym:3 sensitivity"
+  ]
+ },
+ {
+  "id": "lhs037",
+  "setting": {
+   "T_R": 3,
+   "half_life": 6.4024946304826535,
+   "eps_sw": 0.029443944076568532,
+   "T_K": 3.4457634441475165,
+   "p_next": 0.46879451889672263
+  },
+  "pooled_median_regret": 0.01414257302437183,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom"
+  ]
+ },
+ {
+  "id": "lhs138",
+  "setting": {
+   "T_R": 3,
+   "half_life": 2.908494251472315,
+   "eps_sw": 0.058017020589198866,
+   "T_K": 5.159372141134466,
+   "p_next": 0.24090389000835555
+  },
+  "pooled_median_regret": 0.014250770122596068,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom",
+   "S-asym:3 sensitivity"
+  ]
+ },
+ {
+  "id": "lhs112",
+  "setting": {
+   "T_R": 7,
+   "half_life": 5.056511411498674,
+   "eps_sw": 0.06560066519889617,
+   "T_K": 7.292503358205655,
+   "p_next": 0.16188813639578079
+  },
+  "pooled_median_regret": 0.014304643792895977,
+  "all_criteria": true,
+  "fails": []
+ },
+ {
+  "id": "lhs004",
+  "setting": {
+   "T_R": 7,
+   "half_life": 5.577464614575669,
+   "eps_sw": 0.060889225762073736,
+   "T_K": 4.938868939584694,
+   "p_next": 0.3019788811451862
+  },
+  "pooled_median_regret": 0.014304643792895977,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom"
+  ]
+ },
+ {
+  "id": "lhs170",
+  "setting": {
+   "T_R": 9,
+   "half_life": 2.1214679139576513,
+   "eps_sw": 0.07385509336322257,
+   "T_K": 3.780338300239208,
+   "p_next": 0.44934325546373244
+  },
+  "pooled_median_regret": 0.014304643792895977,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom",
+   "S-asym:3 sensitivity"
+  ]
+ },
+ {
+  "id": "3 % setting",
+  "setting": {
+   "T_R": 2,
+   "half_life": 6.7,
+   "eps_sw": 0.028,
+   "T_K": 6.9,
+   "p_next": 0.26
+  },
+  "pooled_median_regret": 0.014371464126393951,
+  "all_criteria": true,
+  "fails": []
+ },
+ {
+  "id": "lhs133",
+  "setting": {
+   "T_R": 2,
+   "half_life": 6.709741973302752,
+   "eps_sw": 0.028302364494193197,
+   "T_K": 6.86550908171728,
+   "p_next": 0.25942801041524477
+  },
+  "pooled_median_regret": 0.014371464126393951,
+  "all_criteria": true,
+  "fails": []
+ },
+ {
+  "id": "lhs003",
+  "setting": {
+   "T_R": 6,
+   "half_life": 5.845965820639983,
+   "eps_sw": 0.0002768543837372489,
+   "T_K": 3.1459032000338016,
+   "p_next": 0.11352835574700545
+  },
+  "pooled_median_regret": 0.01452743869129719,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom"
+  ]
+ },
+ {
+  "id": "lhs171",
+  "setting": {
+   "T_R": 8,
+   "half_life": 3.434233670479001,
+   "eps_sw": 0.03603558207615259,
+   "T_K": 3.3037553020531663,
+   "p_next": 0.0038887505881454805
+  },
+  "pooled_median_regret": 0.014574684048159703,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom",
+   "S-asym:3 sensitivity"
+  ]
+ },
+ {
+  "id": "lhs051",
+  "setting": {
+   "T_R": 4,
+   "half_life": 2.2268761007220874,
+   "eps_sw": 0.010051839000885705,
+   "T_K": 4.770437236648878,
+   "p_next": 0.2508963365114623
+  },
+  "pooled_median_regret": 0.015203144096215093,
+  "all_criteria": true,
+  "fails": []
+ },
+ {
+  "id": "lhs093",
+  "setting": {
+   "T_R": 8,
+   "half_life": 4.676325822341406,
+   "eps_sw": 0.03746508640252576,
+   "T_K": 5.602909718315832,
+   "p_next": 0.2073896768230182
+  },
+  "pooled_median_regret": 0.015428936229673007,
+  "all_criteria": false,
+  "fails": [
+   "S-load:4 headroom"
+  ]
+ }
+]

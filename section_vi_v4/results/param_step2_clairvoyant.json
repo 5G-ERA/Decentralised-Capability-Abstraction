@@ -1,0 +1,1007 @@
+[
+ {
+  "family": "normal",
+  "seed": 1000,
+  "mean_experience": 0.6782866060839156,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "stable": 1,
+   "hovering": 6
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1001,
+  "mean_experience": 0.7078349331444107,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1002,
+  "mean_experience": 0.710335525883316,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1003,
+  "mean_experience": 0.7090017102817598,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1004,
+  "mean_experience": 0.6621749334405297,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1005,
+  "mean_experience": 0.6625858387697027,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1006,
+  "mean_experience": 0.7174629062565916,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1007,
+  "mean_experience": 0.637193637140034,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1008,
+  "mean_experience": 0.6260986704419838,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1009,
+  "mean_experience": 0.6594824478653313,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1010,
+  "mean_experience": 0.6797980065500007,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1011,
+  "mean_experience": 0.6972094899700926,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "stable": 1,
+   "hovering": 4
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1012,
+  "mean_experience": 0.7349447307564706,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "stable": 1,
+   "hovering": 5,
+   "sustained_change": 1
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1013,
+  "mean_experience": 0.6329308588527432,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "stable": 1,
+   "hovering": 6
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1014,
+  "mean_experience": 0.6675693123553548,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1015,
+  "mean_experience": 0.7075534894871622,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1016,
+  "mean_experience": 0.6959332723667844,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1017,
+  "mean_experience": 0.6991532298476523,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1018,
+  "mean_experience": 0.6580273434908023,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "stable": 1,
+   "hovering": 6
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1019,
+  "mean_experience": 0.6703281129140914,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 6,
+   "sustained_change": 1
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1020,
+  "mean_experience": 0.6915533053526203,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1021,
+  "mean_experience": 0.7233686336837596,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1022,
+  "mean_experience": 0.6749751177302364,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1023,
+  "mean_experience": 0.7045565351304914,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1024,
+  "mean_experience": 0.6440468230488211,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1025,
+  "mean_experience": 0.7199934919321735,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1026,
+  "mean_experience": 0.7172062895551002,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1027,
+  "mean_experience": 0.6486080998220707,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1028,
+  "mean_experience": 0.6664816557325765,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "hovering": 5
+  }
+ },
+ {
+  "family": "normal",
+  "seed": 1029,
+  "mean_experience": 0.6721064969812819,
+  "transfers": 7,
+  "forced": 0,
+  "by_preference": 7,
+  "phases": {
+   "hovering": 7
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1100,
+  "mean_experience": 0.6339846833328252,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1101,
+  "mean_experience": 0.6211903313276865,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1102,
+  "mean_experience": 0.6704494807801047,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1103,
+  "mean_experience": 0.6645793964152314,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1104,
+  "mean_experience": 0.6648524098975621,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1105,
+  "mean_experience": 0.7188425602935636,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1106,
+  "mean_experience": 0.6981944704107859,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1107,
+  "mean_experience": 0.6455544209142103,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1108,
+  "mean_experience": 0.6805160168176485,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1109,
+  "mean_experience": 0.6201995151276346,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1110,
+  "mean_experience": 0.683208318127328,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1111,
+  "mean_experience": 0.7165666955166597,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1112,
+  "mean_experience": 0.6838906891486844,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "stable": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1113,
+  "mean_experience": 0.7335189466546168,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1114,
+  "mean_experience": 0.6741739679030129,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1115,
+  "mean_experience": 0.7030764598697162,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1116,
+  "mean_experience": 0.6946243373311867,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1117,
+  "mean_experience": 0.7180864632529,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1118,
+  "mean_experience": 0.6913355692864552,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1119,
+  "mean_experience": 0.6976822506167634,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1120,
+  "mean_experience": 0.7191236085340111,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1121,
+  "mean_experience": 0.6935999529135208,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1122,
+  "mean_experience": 0.6538362268404082,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1123,
+  "mean_experience": 0.6906200896672335,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1124,
+  "mean_experience": 0.680744527566432,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1125,
+  "mean_experience": 0.7228829498751389,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1126,
+  "mean_experience": 0.7132103698451597,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1127,
+  "mean_experience": 0.7010468114154473,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1128,
+  "mean_experience": 0.7345747340653561,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "high_freq",
+  "seed": 1129,
+  "mean_experience": 0.6248953239113963,
+  "transfers": 1,
+  "forced": 0,
+  "by_preference": 1,
+  "phases": {
+   "hovering": 1
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1200,
+  "mean_experience": 0.6568565442090437,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1201,
+  "mean_experience": 0.6796610554862093,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1202,
+  "mean_experience": 0.6617244107280732,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1203,
+  "mean_experience": 0.7125643003624343,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1204,
+  "mean_experience": 0.7247938861753149,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1205,
+  "mean_experience": 0.6744837333346068,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1206,
+  "mean_experience": 0.6986170003711707,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1207,
+  "mean_experience": 0.715138672650248,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1208,
+  "mean_experience": 0.6600531945526115,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1209,
+  "mean_experience": 0.7220923833256134,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1210,
+  "mean_experience": 0.6958849217642212,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1211,
+  "mean_experience": 0.6463249561881165,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "stable": 1,
+   "hovering": 4
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1212,
+  "mean_experience": 0.6793498341760558,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "stable": 1,
+   "hovering": 4
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1213,
+  "mean_experience": 0.699394461258014,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1214,
+  "mean_experience": 0.6751771794938556,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1215,
+  "mean_experience": 0.6711320081123536,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1216,
+  "mean_experience": 0.7290885609049077,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 2,
+   "sustained_change": 1
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1217,
+  "mean_experience": 0.6869825562242666,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "stable": 1,
+   "hovering": 2
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1218,
+  "mean_experience": 0.7152414170785765,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1219,
+  "mean_experience": 0.6776014215598062,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1220,
+  "mean_experience": 0.6741286761998593,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1221,
+  "mean_experience": 0.7105260029081443,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1222,
+  "mean_experience": 0.6866200686277041,
+  "transfers": 5,
+  "forced": 0,
+  "by_preference": 5,
+  "phases": {
+   "stable": 1,
+   "hovering": 4
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1223,
+  "mean_experience": 0.6487277511628982,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1224,
+  "mean_experience": 0.6974623872847345,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1225,
+  "mean_experience": 0.7165773633328422,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 2,
+   "sustained_change": 1
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1226,
+  "mean_experience": 0.7199490747535355,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1227,
+  "mean_experience": 0.7309071774294454,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 2,
+   "sustained_change": 1
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1228,
+  "mean_experience": 0.7037799470622876,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 2,
+   "sustained_change": 1
+  }
+ },
+ {
+  "family": "low_freq",
+  "seed": 1229,
+  "mean_experience": 0.7248889650882162,
+  "transfers": 3,
+  "forced": 0,
+  "by_preference": 3,
+  "phases": {
+   "hovering": 3
+  }
+ }
+]

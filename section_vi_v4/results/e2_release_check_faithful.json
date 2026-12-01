@@ -1,0 +1,283 @@
+{
+ "exact|dca": {
+  "trajectories": 180,
+  "identical": 180,
+  "boundaries": 36000,
+  "differ": 0,
+  "decided": 35431,
+  "grounds_verified": 35431,
+  "reconstructed": 35431,
+  "first_differences": [],
+  "non_compliant": 0
+ },
+ "exact|dca_ap": {
+  "trajectories": 180,
+  "identical": 180,
+  "boundaries": 36000,
+  "differ": 0,
+  "decided": 35431,
+  "grounds_verified": 35431,
+  "reconstructed": 35431,
+  "first_differences": [],
+  "non_compliant": 0
+ },
+ "rounded|dca": {
+  "trajectories": 180,
+  "identical": 176,
+  "boundaries": 36000,
+  "differ": 6,
+  "decided": 35431,
+  "grounds_verified": 35431,
+  "reconstructed": 35431,
+  "first_differences": [
+   [
+    "S-base",
+    1203,
+    87
+   ],
+   [
+    "S-base",
+    1210,
+    68
+   ],
+   [
+    "S-base",
+    1226,
+    90
+   ],
+   [
+    "S-load",
+    1419,
+    118
+   ]
+  ],
+  "non_compliant": 0
+ },
+ "rounded|dca_ap": {
+  "trajectories": 180,
+  "identical": 175,
+  "boundaries": 36000,
+  "differ": 15,
+  "decided": 35439,
+  "grounds_verified": 35421,
+  "reconstructed": 35421,
+  "first_differences": [
+   [
+    "S-base",
+    1122,
+    112
+   ],
+   [
+    "S-base",
+    1203,
+    87
+   ],
+   [
+    "S-base",
+    1210,
+    68
+   ],
+   [
+    "S-base",
+    1226,
+    90
+   ],
+   [
+    "S-load",
+    1419,
+    118
+   ]
+  ],
+  "non_compliant": 18
+ },
+ "as-run|dca": {
+  "trajectories": 180,
+  "identical": 164,
+  "boundaries": 36000,
+  "differ": 28,
+  "decided": 35433,
+  "grounds_verified": 35433,
+  "reconstructed": 35433,
+  "first_differences": [
+   [
+    "S-base",
+    1203,
+    87
+   ],
+   [
+    "S-base",
+    1208,
+    96
+   ],
+   [
+    "S-base",
+    1210,
+    68
+   ],
+   [
+    "S-base",
+    1220,
+    75
+   ],
+   [
+    "S-base",
+    1221,
+    78
+   ],
+   [
+    "S-base",
+    1222,
+    109
+   ]
+  ],
+  "non_compliant": 0
+ },
+ "as-run|dca_ap": {
+  "trajectories": 180,
+  "identical": 162,
+  "boundaries": 36000,
+  "differ": 37,
+  "decided": 35441,
+  "grounds_verified": 35423,
+  "reconstructed": 35423,
+  "first_differences": [
+   [
+    "S-base",
+    1122,
+    112
+   ],
+   [
+    "S-base",
+    1203,
+    87
+   ],
+   [
+    "S-base",
+    1208,
+    96
+   ],
+   [
+    "S-base",
+    1210,
+    68
+   ],
+   [
+    "S-base",
+    1220,
+    75
+   ],
+   [
+    "S-base",
+    1221,
+    78
+   ]
+  ],
+  "non_compliant": 18
+ },
+ "floor4|dca": {
+  "trajectories": 180,
+  "identical": 180,
+  "boundaries": 36000,
+  "differ": 0,
+  "decided": 35431,
+  "grounds_verified": 35431,
+  "reconstructed": 35431,
+  "first_differences": [],
+  "non_compliant": 0
+ },
+ "floor4|dca_ap": {
+  "trajectories": 180,
+  "identical": 180,
+  "boundaries": 36000,
+  "differ": 0,
+  "decided": 35431,
+  "grounds_verified": 35431,
+  "reconstructed": 35431,
+  "first_differences": [],
+  "non_compliant": 0
+ },
+ "floor4 as-run|dca": {
+  "trajectories": 180,
+  "identical": 164,
+  "boundaries": 36000,
+  "differ": 25,
+  "decided": 35433,
+  "grounds_verified": 35433,
+  "reconstructed": 35433,
+  "first_differences": [
+   [
+    "S-base",
+    1208,
+    96
+   ],
+   [
+    "S-base",
+    1210,
+    81
+   ],
+   [
+    "S-base",
+    1220,
+    75
+   ],
+   [
+    "S-base",
+    1221,
+    78
+   ],
+   [
+    "S-base",
+    1222,
+    109
+   ],
+   [
+    "S-base",
+    1227,
+    84
+   ]
+  ],
+  "non_compliant": 0
+ },
+ "floor4 as-run|dca_ap": {
+  "trajectories": 180,
+  "identical": 164,
+  "boundaries": 36000,
+  "differ": 25,
+  "decided": 35433,
+  "grounds_verified": 35433,
+  "reconstructed": 35433,
+  "first_differences": [
+   [
+    "S-base",
+    1208,
+    96
+   ],
+   [
+    "S-base",
+    1210,
+    81
+   ],
+   [
+    "S-base",
+    1220,
+    75
+   ],
+   [
+    "S-base",
+    1221,
+    78
+   ],
+   [
+    "S-base",
+    1222,
+    109
+   ],
+   [
+    "S-base",
+    1227,
+    84
+   ]
+  ],
+  "non_compliant": 0
+ }
+}

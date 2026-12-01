@@ -1,0 +1,31 @@
+AP-decisive partition; development bank, 30/family, config 4dd36c4427c85b3c
+
+1. Activation on full E-DCA records
+   phase              boundaries AP-decisive   share transient  border
+   stable                   4471         904   20.2%       540       0
+   hovering                 5310           0    0.0%         0    3975
+   sustained_change         4443         606   13.6%         0      56
+   recovery                 3776           0    0.0%         0       0
+   all                     18000        1510    8.4%       540    4031
+   per trajectory (transient excluded): min 15, median 17.0, max 19; share of 200: min 7.5%
+   initial transient length: min 6, median 6.0, max 6 boundaries
+
+2. -C_auth (support gate removed): non-compliant boundaries by set
+   ap_decisive      388 of   1510 boundaries
+   non_decisive       0 of  15950 boundaries
+   transient          0 of    540 boundaries
+
+3. D_auth by family: all boundaries | AP-decisive | border region
+   resolver                                      normal                     high_freq                      low_freq
+   qoe_max                     0.0077 | 0.0020 | 0.0311      0.0120 | 0.0059 | 0.0422      0.0080 | 0.0020 | 0.0348
+   fixed_utility               0.0082 | 0.0060 | 0.0167      0.0292 | 0.0020 | 0.0957      0.0052 | 0.0020 | 0.0219
+   edca_no_persistence         0.0007 | 0.0080 | 0.0000      0.0005 | 0.0039 | 0.0000      0.0003 | 0.0020 | 0.0000
+   edca_no_context             0.0007 | 0.0080 | 0.0000      0.0005 | 0.0039 | 0.0000      0.0003 | 0.0020 | 0.0000
+   edca_full                   0.0007 | 0.0080 | 0.0000      0.0005 | 0.0039 | 0.0000      0.0003 | 0.0020 | 0.0000
+   global_state                0.0078 | 0.0020 | 0.0333      0.0550 | 0.0178 | 0.1756      0.0107 | 0.0020 | 0.0461
+   (denominators per family: all 6000, AP-decisive 501, 507, 502; border 1381, 1327, 1323)
+
+4. Trajectory selection rule (border episode while hovering AND a sustained change of the map-preferred capability)
+   normal     30/30 trajectories
+   high_freq  30/30 trajectories
+   low_freq   30/30 trajectories

@@ -1,0 +1,42 @@
+{
+ "as run|dca": {
+  "trajectories": 180,
+  "identical": 164,
+  "decided": 35433,
+  "grounds": 35433,
+  "reconstructed": 35433,
+  "compliant": 35433,
+  "value_cited": 36001,
+  "value_true": 36001
+ },
+ "as run|dca_ap": {
+  "trajectories": 180,
+  "identical": 164,
+  "decided": 35433,
+  "grounds": 35433,
+  "reconstructed": 35433,
+  "compliant": 35433,
+  "value_cited": 36001,
+  "value_true": 36001
+ },
+ "record 0.0001|dca": {
+  "trajectories": 180,
+  "identical": 164,
+  "decided": 35433,
+  "grounds": 35433,
+  "reconstructed": 35433,
+  "compliant": 35433,
+  "value_cited": 36001,
+  "value_true": 36001
+ },
+ "record 0.0001|dca_ap": {
+  "trajectories": 180,
+  "identical": 164,
+  "decided": 35433,
+  "grounds": 35433,
+  "reconstructed": 35433,
+  "compliant": 35433,
+  "value_cited": 36001,
+  "value_true": 36001
+ }
+}
