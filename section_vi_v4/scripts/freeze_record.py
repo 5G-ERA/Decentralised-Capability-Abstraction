@@ -25,9 +25,9 @@ import scenarios as S
 HERE = Path(__file__).resolve().parent
 MODEL = "moonshotai.kimi-k2.5"
 SELECTION = ("e2_heldout_selection.py", "e2_magentic_points.py")
-ESTIMATION = ("h2_estimate.py",)
+ESTIMATION = ("h2_estimate.py", "e2_tests.py", "e2_replicate_report.py")
 RUNNERS = ("edca_core.py", "scenarios.py", "param_study.py", "e1_families.py", "e2_arms.py", "e2_bedrock.py",
-           "e2_magentic_run.py", "heldout_gate.py")
+           "e2_magentic_run.py", "heldout_gate.py", "launch_heldout.py")
 VERIFIER = ("parse_decision", "declared_value", "same", "numbers", "in_record", "verify", "release_value")
 PROMPTS = ("definitions", "orchestrator_prompt", "agent_prompt")
 VENV_MAGENTIC = Path.home() / "Documents/_agentes/bedrock_dca_2026-11-29/venv_magentic"
@@ -80,6 +80,17 @@ def main():
         "tag": G.FREEZE_TAG, "tag_commit": git("rev-list", "-n", "1", G.FREEZE_TAG),
         "gate": G.why_closed() or "open",
         "release_C": {"setting": rel, "params_sha256": sha(json.dumps(p, sort_keys=True))},
+        "releases_A_B": {t: {"setting": s_, "params_sha256": sha(json.dumps(P.params_of(base, s_), sort_keys=True))}
+                         for t, s_ in F.releases(base).items() if t in ("A", "B")},
+        "best_in_family": {k: {x: v[x] for x in ("resolver", "setting_id", "setting", "median_shortfall")}
+                           for k, v in json.load(open(HERE.parent / "results/e1_families_best.json")).items()
+                           if k in F.FAMILIES},
+        "seeds": {"H2 bootstrap over trajectories (h2_estimate.py)": 20261130,
+                  "paired bootstrap of the utilisation table (e1_families.paired_interval)": 20261130,
+                  "bootstrap half-width of the headroom criterion (scenarios.half_width)": 20261129,
+                  "Latin-hypercube points of the selection (param_study.LHS_SEED)": 20261129,
+                  "Magentic point draws (e2_magentic_points.SEED)": 20261130,
+                  "bootstrap resamples": 2000},
         "config_files": {f.name: sha(f.read_bytes()) for f in sorted((HERE.parent / "config").glob("*")) if f.is_file()},
         "prompts": {"functions_sha256": sha("".join(inspect.getsource(getattr(A, n)) for n in PROMPTS)),
                     "rendered_sha256": {k: sha(v) for k, v in rendered.items()}},
@@ -101,6 +112,10 @@ def main():
     lines = [f"commit: {rec['commit'] or 'none: not yet committed'}; tag {rec['tag']}: {rec['tag_commit'] or 'none'}; "
              f"gate: {rec['gate']}",
              f"release C: {json.dumps(rel)}; parameters sha256 {rec['release_C']['params_sha256']}",
+             "releases A and B: " + "; ".join(f"{t} {json.dumps(v['setting'])}" for t, v in rec["releases_A_B"].items()),
+             "best in family (development, S1 section 24): " + "; ".join(
+                 f"{k} {v['resolver']} at {v['setting_id']} ({v['median_shortfall']:.4f})" for k, v in rec["best_in_family"].items()),
+             "seeds: " + "; ".join(f"{k} {v}" for k, v in rec["seeds"].items()),
              "configuration files: " + ", ".join(f"{k} {v[:16]}" for k, v in rec["config_files"].items()),
              f"prompts: functions {rec['prompts']['functions_sha256'][:16]}; rendered manager prompt (with load) "
              f"{rec['prompts']['rendered_sha256']['manager, family with load'][:16]}",

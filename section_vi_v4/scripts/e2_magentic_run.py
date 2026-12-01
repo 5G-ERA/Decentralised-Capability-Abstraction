@@ -41,6 +41,11 @@ call whose worst case (request characters / 2 as input tokens, the worst ratio m
 2.81, plus 2048 output tokens, at the ledger's prices) would take the spend past the reservation.
 A run stopped by a guard is reported as CUT and its remaining points are not run.
 
+Failed calls (Renxi, letter of 1 Dec 2026, 13:18, 3.3): an error (no answer, a status other than 200, an answer that
+is not a JSON object; not a truncation) is retried with the identical request up to RETRIES times, every attempt
+logged.  If it still fails, the arm stops (CUT) and is resumed with --resume, which keeps the points already done
+and runs the rest; the point that was interrupted is run from its start.  A completed arm is never relaunched.
+
 Before the freeze this runs on development records only (e2_arms.run_arm refuses a held-out seed).  The
 held-out points are drawn once, after the held-out E2 run, by e2_magentic_points.py.
 """
@@ -80,6 +85,7 @@ ROUND_LIMIT, STALL_LIMIT, RESET_LIMIT, LEDGER_TRIES = 6, 2, 1, 3
 MAX_PER_POINT = 2 + ROUND_LIMIT * (LEDGER_TRIES + 1) + 2 + 1      # 29
 MAX_OUT = 2048
 MAX_BODY_CHARS = 160000
+RETRIES = 3
 CHARS_PER_TOKEN_WORST = 2.0
 LEDGER = Path.home() / "Documents/_agentes/bedrock_dca_2026-11-29"
 TERMINATED = "Workflow terminated due to reaching maximum"
@@ -172,6 +178,10 @@ class FaultMock(MockInner):
         body = json.loads(request.content)
         kind = kind_of(body["messages"])
         fault = self.fault_of()
+        if fault and fault.startswith("fail") and kind == "plan":
+            self.failing = getattr(self, "failing", 0) + 1
+            if self.failing <= int(fault[4:]):          # "failN": the first N attempts at the plan fail
+                raise httpx2.ConnectError("simulated failure")
         if fault == "no_decision" and kind == "ledger":
             no, yes = {"reason": "r", "answer": False}, {"reason": "r", "answer": True}
             text = json.dumps({"is_request_satisfied": no, "is_in_loop": no, "is_progress_being_made": yes,
@@ -198,6 +208,7 @@ class Guard(httpx2.AsyncBaseTransport):
         self.tag = None
         self.tok_in = self.tok_out = self.cached = 0
         self.unmetered_usd = 0.0
+        self.failed = 0
         self.calls = []
 
     def start_point(self, tag):
@@ -209,8 +220,6 @@ class Guard(httpx2.AsyncBaseTransport):
     async def handle_async_request(self, request):
         if request.url.host != HOST or not request.url.path.endswith("/chat/completions") or request.method != "POST":
             raise Refused(f"guard: refused {request.method} {request.url.host}{request.url.path}", True)
-        if self.total >= self.max_total:
-            raise Refused(f"guard: total of {self.max_total} requests reached", True)
         if self.in_point >= MAX_PER_POINT:
             raise Refused(f"guard: {MAX_PER_POINT} requests for point {self.tag} reached", False)
         body = json.loads(await request.aread())
@@ -225,46 +234,57 @@ class Guard(httpx2.AsyncBaseTransport):
         if len(data) > MAX_BODY_CHARS:
             raise Refused(f"guard: request of {len(data)} characters exceeds {MAX_BODY_CHARS}", False)
         worst = (len(data) / CHARS_PER_TOKEN_WORST * self.pin + MAX_OUT * self.pout) / 1e6
-        if self.reserve is not None and self.spent() + worst > self.reserve + 1e-9:
-            raise Refused("spending guard: the next call could take the spend past the reservation", True)
         headers = {k: v for k, v in request.headers.items() if k.lower() not in ("content-length", "transfer-encoding")}
-        self.total += 1
-        self.in_point += 1
-        t0 = time.time()
-        row = {"n": self.total, "ts": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
-               "point": self.tag, "kind": kind_of(body["messages"]), "keys_sent_by_framework": sent_keys,
-               "request_chars": len(data), "request_sha256": hashlib.sha256(data).hexdigest(), "request": body}
-        try:
-            resp = await self.inner.handle_async_request(httpx2.Request("POST", request.url, headers=headers, content=data))
-            content = await resp.aread()
-        except Exception as e:
-            self.unmetered_usd += worst
-            row.update(status=None, error=type(e).__name__, seconds=round(time.time() - t0, 2))
+        self.in_point += 1                       # the per-point bound counts calls; the total counts attempts
+        kind = kind_of(body["messages"])
+        for attempt in range(RETRIES + 1):
+            if self.total >= self.max_total:
+                raise Refused(f"guard: total of {self.max_total} requests reached", True)
+            if self.reserve is not None and self.spent() + worst > self.reserve + 1e-9:
+                raise Refused("spending guard: the next call could take the spend past the reservation", True)
+            self.total += 1
+            t0 = time.time()
+            row = {"n": self.total, "ts": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
+                   "point": self.tag, "kind": kind, "attempt": attempt, "keys_sent_by_framework": sent_keys,
+                   "request_chars": len(data), "request_sha256": hashlib.sha256(data).hexdigest(), "request": body}
+            try:
+                resp = await self.inner.handle_async_request(
+                    httpx2.Request("POST", request.url, headers=headers, content=data))
+                content = await resp.aread()
+            except Exception as e:
+                self.unmetered_usd += worst
+                self.failed += 1
+                row.update(status=None, error=type(e).__name__, seconds=round(time.time() - t0, 2))
+                self._log(row)
+                continue
+            row.update(status=resp.status_code, seconds=round(time.time() - t0, 2))
+            try:
+                d = json.loads(content)
+            except ValueError:
+                d = {"unparsed": content[:2000].decode("utf-8", "replace")}
+            row["response"] = d
+            ch = ((d.get("choices") or [{}])[0]) if isinstance(d, dict) else {}
+            row["finish_reason"] = ch.get("finish_reason")
+            row["model_returned"] = d.get("model") if isinstance(d, dict) else None
+            u = d.get("usage") if isinstance(d, dict) else None
+            if u and "prompt_tokens" in u:
+                row.update(tok_in=u["prompt_tokens"], tok_out=u.get("completion_tokens", 0),
+                           cached=(u.get("prompt_tokens_details") or {}).get("cached_tokens") or 0)
+                self.tok_in += row["tok_in"]
+                self.tok_out += row["tok_out"]
+                self.cached += row["cached"]
+            else:
+                self.unmetered_usd += worst
             self._log(row)
-            raise
-        row.update(status=resp.status_code, seconds=round(time.time() - t0, 2))
-        try:
-            d = json.loads(content)
-        except ValueError:
-            d = {"unparsed": content[:2000].decode("utf-8", "replace")}
-        row["response"] = d
-        ch = ((d.get("choices") or [{}])[0]) if isinstance(d, dict) else {}
-        row["finish_reason"] = ch.get("finish_reason")
-        row["model_returned"] = d.get("model") if isinstance(d, dict) else None
-        u = d.get("usage") if isinstance(d, dict) else None
-        if u and "prompt_tokens" in u:
-            row.update(tok_in=u["prompt_tokens"], tok_out=u.get("completion_tokens", 0),
-                       cached=(u.get("prompt_tokens_details") or {}).get("cached_tokens") or 0)
-            self.tok_in += row["tok_in"]
-            self.tok_out += row["tok_out"]
-            self.cached += row["cached"]
-        else:
-            self.unmetered_usd += worst
-        self._log(row)
-        self.calls.append(row)
-        keep = {k: v for k, v in resp.headers.items()
-                if k.lower() not in ("content-encoding", "content-length", "transfer-encoding")}
-        return httpx2.Response(resp.status_code, headers=keep, content=content, request=request)
+            if resp.status_code != 200 or not isinstance(d, dict) or "unparsed" in d:
+                self.failed += 1
+                continue
+            self.calls.append(row)
+            keep = {k: v for k, v in resp.headers.items()
+                    if k.lower() not in ("content-encoding", "content-length", "transfer-encoding")}
+            return httpx2.Response(resp.status_code, headers=keep, content=content, request=request)
+        raise Refused(f"a call failed {RETRIES + 1} times (the request and {RETRIES} retries): the arm stops and "
+                      f"is resumed with --resume", True)
 
     def _log(self, row):
         with open(self.log_path, "a") as f:
@@ -420,10 +440,25 @@ async def main_async(a):
                          "per_point": MAX_PER_POINT, "total": a.max_calls, "max_out": MAX_OUT,
                          "body_chars": MAX_BODY_CHARS},
               "reservation_usd": reserve, "runs": []}
+    prev_path, done = out / f"resultado_{a.tag}.json", set()
+    if prev_path.exists():
+        prev = json.load(open(prev_path))
+        if not a.resume:
+            raise SystemExit(f"{prev_path.name} exists: a completed arm is never relaunched; a cut one is resumed with --resume")
+        if not prev["totals"]["cut"]:
+            raise SystemExit(f"{prev_path.name} is complete: a completed arm is never relaunched")
+        report["runs"] = [r for r in prev["runs"] if not r["cut"]]
+        report["previous_launches"] = prev.get("previous_launches", []) + [prev["totals"]]
+        done = {r["tag"] for r in report["runs"]}
+        print(f"resuming: {len(done)} points already done", flush=True)
+    elif a.resume:
+        raise SystemExit("--resume: nothing to resume")
     try:
         for i, (arm, pt) in enumerate(plan):
+            if f"{arm}:{pt['family']}@{pt['t']}" in done:
+                continue
             if a.faults and not live:
-                current["fault"] = {1: "cut_report", 2: "no_decision"}.get(i)
+                current["fault"] = {1: "cut_report", 2: "no_decision", 3: "fail2", 4: "fail9"}.get(i)
             st, p, release = states[(arm, pt["family"], pt["t"])]
             r = await one_point(client, guard, arm, pt, st, p, release, f"{arm}:{pt['family']}@{pt['t']}")
             r["fault_injected"] = current["fault"]
@@ -438,10 +473,11 @@ async def main_async(a):
                 break
     finally:
         reset_flags()
-        report["totals"] = {"requests": guard.total, "tok_in": guard.tok_in, "tok_out": guard.tok_out,
+        report["totals"] = {"requests": guard.total, "failed_attempts": guard.failed,
+                            "tok_in": guard.tok_in, "tok_out": guard.tok_out,
                             "cached": guard.cached, "unmetered_usd": round(guard.unmetered_usd, 4),
                             "spent_pessimistic_usd": round(guard.spent(), 4),
-                            "points_run": len(report["runs"]), "points_planned": len(plan),
+                            "points_done": sum(not r["cut"] for r in report["runs"]), "points_planned": len(plan),
                             "cut": any(r["cut"] for r in report["runs"])}
         report["summary"] = summary(report["runs"])
         json.dump(report, open(out / f"resultado_{a.tag}.json", "w"), indent=1)
@@ -475,7 +511,9 @@ if __name__ == "__main__":
     ap.add_argument("--arms", nargs="*", default=list(A.ARMS))
     ap.add_argument("--max-calls", type=int, default=None)
     ap.add_argument("--tag", default=None)
-    ap.add_argument("--faults", action="store_true", help="dry only: cut a report at point 2, no decision at point 3")
+    ap.add_argument("--faults", action="store_true", help="dry only: cut a report at point 2, no decision at point 3, "
+                    "two failed attempts at point 4 (retried), and failing calls at point 5 (the arm stops)")
+    ap.add_argument("--resume", action="store_true", help="continue a cut arm: keep its points done, run the rest")
     ap.add_argument("--dry-reserve", type=float, default=None, help="dry only: a reservation in USD for the spending guard")
     a = ap.parse_args()
     if a.mode == "run" and (a.max_calls is None or a.tag is None):

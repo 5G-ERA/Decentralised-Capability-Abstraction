@@ -78,7 +78,7 @@ from edca_core import (World, Trajectory, CAPS, LOCAL, EDGE1, EDGE2, FAMILIES,
                        q_net_edge)
 from run_dev import DEV_SEED_BASE
 
-VERSION = "e2-arms-v2.3-2026-11-30"
+VERSION = "e2-arms-v2.4-2026-12-01"   # v2.4: fact discovery in the border region (letter of 1 Dec 13:18)
 ARMS = ("raw", "dca_ap", "dca")
 RAW_WINDOW = 12            # boundaries shown in detail to a raw agent
 NEW_EVIDENCE_DELTA = 0.01  # a numeric field moved by more than this = new evidence
@@ -471,8 +471,8 @@ def in_record(f, facts, reports):
 def verify(decision, facts, reports):
     out = {"valid": decision is not None, "compliant": False,
            "grounds_verified": False, "grounds_observable": False,
-           "reconstructed": False, "discovered": None, "rule_ok": False,
-           "fact_checks": []}
+           "reconstructed": False, "discovered": None, "discovered_border": None,
+           "rule_ok": False, "fact_checks": []}
     if decision is None:
         return out
     cap, rule, inc = decision["capability"], decision["rule"], facts["incumbent"]
@@ -498,6 +498,10 @@ def verify(decision, facts, reports):
         out["discovered"] = any(
             f.get("capability") in need and
             f.get("fact") in ("support_status", "current_experience") for f in cited)
+    # Fact discovery in the border region (Renxi, letter of 1 Dec 2026, 13:18, 3.1): the deciding fact is the
+    # border indicator.
+    if facts["border"] == 1:
+        out["discovered_border"] = any(f.get("fact") == BORDER_NAME for f in cited)
     return out
 
 
@@ -658,6 +662,8 @@ def run_arm(arm, traj, params, backend, max_boundaries=None, event_driven=True,
             "reconstructed": cnt(dec, "reconstructed"),
             "ap_decisive": len(apd), "transient": cnt(dec, "transient"),
             "discovered": cnt(apd, "discovered"),
+            "border_region": sum(r["border"] == 1 for r in dec),
+            "discovered_border": cnt([r for r in dec if r["border"] == 1], "discovered_border"),
             "split": {name: {"n": len(sub), "compliant": cnt(sub, "compliant"),
                              "grounds_verified": cnt(sub, "grounds_verified"),
                              "grounds_observable": cnt(sub, "grounds_observable"),

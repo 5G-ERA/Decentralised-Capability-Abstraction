@@ -1,0 +1,80 @@
+{
+ "raw": {
+  "trajectories": [
+   {
+    "family": "S-dip",
+    "seed": 1500,
+    "boundaries": 200,
+    "same_authority": 188,
+    "agreement": 0.94,
+    "first": {
+     "decided": 188,
+     "compliant": 184,
+     "grounds_verified": 17
+    },
+    "second": {
+     "decided": 189,
+     "compliant": 186,
+     "grounds_verified": 26
+    },
+    "difference": {
+     "compliant": 2,
+     "grounds_verified": 9
+    }
+   }
+  ],
+  "agreement_pooled": 0.94
+ },
+ "dca_ap": {
+  "trajectories": [
+   {
+    "family": "S-dip",
+    "seed": 1500,
+    "boundaries": 200,
+    "same_authority": 192,
+    "agreement": 0.96,
+    "first": {
+     "decided": 189,
+     "compliant": 188,
+     "grounds_verified": 181
+    },
+    "second": {
+     "decided": 185,
+     "compliant": 183,
+     "grounds_verified": 176
+    },
+    "difference": {
+     "compliant": -5,
+     "grounds_verified": -5
+    }
+   }
+  ],
+  "agreement_pooled": 0.96
+ },
+ "dca": {
+  "trajectories": [
+   {
+    "family": "S-dip",
+    "seed": 1500,
+    "boundaries": 200,
+    "same_authority": 200,
+    "agreement": 1.0,
+    "first": {
+     "decided": 193,
+     "compliant": 193,
+     "grounds_verified": 193
+    },
+    "second": {
+     "decided": 193,
+     "compliant": 193,
+     "grounds_verified": 193
+    },
+    "difference": {
+     "compliant": 0,
+     "grounds_verified": 0
+    }
+   }
+  ],
+  "agreement_pooled": 1.0
+ }
+}

@@ -18,27 +18,28 @@
     "period": 20
    },
    {
-    "seed": 1504,
-    "period": 20
+    "seed": 1515,
+    "period": 40
    },
    {
-    "seed": 1505,
-    "period": 20
+    "seed": 1516,
+    "period": 40
    },
    {
-    "seed": 1506,
-    "period": 20
+    "seed": 1517,
+    "period": 40
    },
    {
-    "seed": 1507,
-    "period": 20
+    "seed": 1518,
+    "period": 40
    }
   ],
-  "skipped_before_the_last_selected": [],
+  "skipped": [],
   "replicate": [
    1500,
-   1501
-  ]
+   1515
+  ],
+  "magentic": 1500
  },
  "S-load": {
   "selected": [
@@ -59,27 +60,28 @@
     "period": 20
    },
    {
-    "seed": 1404,
-    "period": 20
+    "seed": 1415,
+    "period": 40
    },
    {
-    "seed": 1405,
-    "period": 20
+    "seed": 1416,
+    "period": 40
    },
    {
-    "seed": 1406,
-    "period": 20
+    "seed": 1417,
+    "period": 40
    },
    {
-    "seed": 1407,
-    "period": 20
+    "seed": 1418,
+    "period": 40
    }
   ],
-  "skipped_before_the_last_selected": [],
+  "skipped": [],
   "replicate": [
    1400,
-   1401
-  ]
+   1415
+  ],
+  "magentic": 1400
  },
  "S-asym": {
   "selected": [
@@ -88,12 +90,13 @@
     "period": 20
    },
    {
-    "seed": 1301,
-    "period": 20
+    "seed": 1315,
+    "period": 40
    }
   ],
-  "skipped_before_the_last_selected": [],
-  "replicate": []
+  "skipped": [],
+  "replicate": [],
+  "magentic": null
  },
  "S-base": {
   "selected": [
@@ -102,25 +105,38 @@
     "period": 20
    },
    {
-    "seed": 1001,
-    "period": 20
+    "seed": 1200,
+    "period": 40
    }
   ],
-  "skipped_before_the_last_selected": [],
-  "replicate": []
+  "skipped": [],
+  "replicate": [],
+  "magentic": null
  },
  "rule": {
   "plan": {
-   "S-dip": 8,
-   "S-load": 8,
-   "S-asym": 2,
-   "S-base": 2
+   "S-dip": {
+    "20": 4,
+    "40": 4
+   },
+   "S-load": {
+    "20": 4,
+    "40": 4
+   },
+   "S-asym": {
+    "20": 1,
+    "40": 1
+   },
+   "S-base": {
+    "20": 1,
+    "40": 1
+   }
   },
-  "replicate": {
-   "S-dip": 2,
-   "S-load": 2
-  },
+  "replicate": [
+   "S-dip",
+   "S-load"
+  ],
   "sustain": 10,
-  "script_sha256": "df2f7b63f08d3843f646475fea2a26638ef0b49ab74b56c2ea94ea14fb10b3d7"
+  "script_sha256": "9a0966654485af60e622eda1022f95d1a976d0162c6364a7f48e034c6be2599a"
  }
 }

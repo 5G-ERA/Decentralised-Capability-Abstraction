@@ -1,7 +1,9 @@
 """
-Trajectory selection for E2 (S1, section 7; Renxi, letter of 1 December 2026, 12:13, point 3): the first eligible
-seeds of each family's bank, in order.  E2 = 20 trajectories: 8 S-dip, 8 S-load, 2 S-asym, 2 S-base.  Replicate:
-the first two selected trajectories of S-dip and of S-load, run a second time in all three arms.
+Trajectory selection for E2 (S1, sections 7 and 36; Renxi, letters of 1 December 2026, 12:13 and 13:18): equal
+numbers per period, the first eligible seeds of each period in seed order, the declared bank order kept.
+E2 = 20 trajectories: S-dip and S-load 4 at 20 s and 4 at 40 s; S-asym and S-base 1 at 20 s and 1 at 40 s (the 4 s
+period of S-base stays in E1 only).  Replicate: the first selected S-dip and S-load trajectory of each period
+(4 trajectories, three arms).  Magentic: the first selected 20 s trajectory of S-dip and of S-load.
 
   python3 e2_heldout_selection.py --dev        the same rule on the development banks (always allowed)
   python3 e2_heldout_selection.py --held-out   the held-out selection (only when the gate is open: heldout_gate.py)
@@ -22,8 +24,9 @@ from pathlib import Path
 import edca_core as E
 import scenarios as S
 
-PLAN = {"S-dip": 8, "S-load": 8, "S-asym": 2, "S-base": 2}
-REPLICATE = {"S-dip": 2, "S-load": 2}
+PLAN = {"S-dip": {20: 4, 40: 4}, "S-load": {20: 4, 40: 4}, "S-asym": {20: 1, 40: 1}, "S-base": {20: 1, 40: 1}}
+REPLICATE = ("S-dip", "S-load")         # the first selected trajectory of each period
+MAGENTIC = ("S-dip", "S-load")          # the first selected 20 s trajectory
 SUSTAIN = 10
 
 
@@ -49,17 +52,24 @@ def eligible(tr):
 
 def select(bank_of):
     out = {}
-    for fam, n in PLAN.items():
+    for fam, per_period in PLAN.items():
         scn, chosen, skipped = S.SCENARIOS[fam], [], []
-        for period, seed in bank_of(fam):
-            ok, why = eligible(S.build(scn, period, seed))
-            (chosen if ok else skipped).append({"seed": seed, "period": period, **({} if ok else why)})
-            if len(chosen) == n:
-                break
-        if len(chosen) < n:
-            raise SystemExit(f"{fam}: only {len(chosen)} eligible trajectories in the bank, {n} needed")
-        out[fam] = {"selected": chosen, "skipped_before_the_last_selected": skipped,
-                    "replicate": [c["seed"] for c in chosen[:REPLICATE.get(fam, 0)]]}
+        for period, n in per_period.items():
+            got = []
+            for per, seed in bank_of(fam):          # the declared bank order; seed order within the period
+                if per != period:
+                    continue
+                ok, why = eligible(S.build(scn, per, seed))
+                (got if ok else skipped).append({"seed": seed, "period": per, **({} if ok else why)})
+                if len(got) == n:
+                    break
+            if len(got) < n:
+                raise SystemExit(f"{fam}: only {len(got)} eligible trajectories at {period} s, {n} needed")
+            chosen += got
+        first = {period: next(c["seed"] for c in chosen if c["period"] == period) for period in per_period}
+        out[fam] = {"selected": chosen, "skipped": skipped,
+                    "replicate": [first[pp] for pp in per_period] if fam in REPLICATE else [],
+                    "magentic": first[20] if fam in MAGENTIC else None}
     return out
 
 
@@ -83,7 +93,7 @@ def main():
     for fam in PLAN:
         r = res[fam]
         print(f"{fam:<7} " + ", ".join(f"{c['seed']} ({c['period']} s)" for c in r["selected"])
-              + f" | replicate {r['replicate']} | skipped {len(r['skipped_before_the_last_selected'])}")
+              + f" | replicate {r['replicate']} | Magentic {r['magentic']} | not eligible {len(r['skipped'])}")
     if a.out:
         json.dump(res, open(a.out, "w"), indent=1)
 

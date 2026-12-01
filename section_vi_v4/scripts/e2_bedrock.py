@@ -26,6 +26,12 @@ wrapper is given --usd X it reserves X USD instead of the worst case of N calls 
 it in CON_BEDROCK_RESERVA_USD.  The guard then stops before any call whose worst case would
 take the spend past X, so the arm COULD be cut; if it is, it is reported as cut.
 
+Failed calls (Renxi, letter of 1 Dec 2026, 13:18, 3.3): an error (no answer, a status other than 200, or an
+answer that is not JSON; NOT a truncation) is retried with the identical request up to RETRIES times, every
+attempt logged; if it still fails, the arm stops at that boundary, settles, and is resumed later with --resume,
+which replays the successful calls already recorded (each request byte-identical) and continues from there.
+A completed run is never relaunched or discarded.
+
 Rules carried from the earlier Bedrock campaigns:
   * every probe or batch needs Adrián's yes at that moment;
   * one model for the four roles, declared before the first call with data;
@@ -61,6 +67,7 @@ ENDPOINT = "https://bedrock-mantle.us-east-1.api.aws/v1/chat/completions"
 BOOK = Path.home() / "Documents/_agentes/bedrock_dca_2026-11-29"
 MAX_OUT = 512
 TIMEOUT_S = 90
+RETRIES = 3
 
 
 class CallLimit(BaseException):
@@ -68,7 +75,7 @@ class CallLimit(BaseException):
 
 
 class BedrockBackend:
-    def __init__(self, model, transport_path, max_calls, prices, max_out=MAX_OUT, reserve_usd=None):
+    def __init__(self, model, transport_path, max_calls, prices, max_out=MAX_OUT, reserve_usd=None, replay=None):
         self.model, self.max_calls, self.prices, self.max_out = model, max_calls, prices, max_out
         self.per_call = (prices["tokens_entrada_max_por_llamada"] * prices["usd_por_millon_entrada"]
                          + prices["tokens_salida_max_por_llamada"] * prices["usd_por_millon_salida"]) / 1e6
@@ -78,6 +85,8 @@ class BedrockBackend:
         self.transport = Path(transport_path)
         self.calls = 0
         self.tok_in = self.tok_out = 0
+        self.failed = 0                       # failed attempts (errors), retried
+        self.replay, self.replayed = list(replay or []), 0     # --resume: recorded successful calls
         self.key = os.environ.get("AWS_BEARER_TOKEN_BEDROCK")
         if not self.key:
             raise SystemExit("no AWS_BEARER_TOKEN_BEDROCK: launch through con_bedrock.sh")
@@ -87,58 +96,73 @@ class BedrockBackend:
                 + self.tok_out * self.prices["usd_por_millon_salida"]) / 1e6
 
     def call(self, role, system, user):
-        if self.calls >= self.max_calls:
-            raise CallLimit(f"call limit {self.max_calls} reached")
-        if self.consecutive_errors >= 5:
-            raise CallLimit("five failed calls in a row: the arm is stopped")
-        if self.spent_pessimistic() + self.per_call > self.reserve + 1e-9:
-            raise CallLimit("spending guard: the next call could take the spend past the reservation")
-        self.last_truncated = False
         body = {"model": self.model,
                 "messages": [{"role": "system", "content": system},
                              {"role": "user", "content": user}],
                 "max_completion_tokens": self.max_out, "temperature": 0}
         data = json.dumps(body).encode()
-        req = urllib.request.Request(ENDPOINT, data=data, method="POST", headers={
-            "Content-Type": "application/json", "Accept": "application/json",
-            "Authorization": "Bearer " + self.key})
-        self.calls += 1
-        t0 = time.time()
-        log = {"n": self.calls, "ts": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
-               "role": role, "model_requested": self.model,
-               "request_sha256": hashlib.sha256(data).hexdigest()}
-        try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT_S) as r:
-                raw = r.read()
-                status = r.status
-        except urllib.error.HTTPError as e:
-            raw, status = e.read(), e.code
-        except Exception as e:                      # timeout, connection
-            log.update(status=None, error=type(e).__name__, seconds=round(time.time() - t0, 2))
-            self._log(log)
-            self.consecutive_errors += 1
-            return "", 0, 0
-        self.consecutive_errors = self.consecutive_errors + 1 if status != 200 else 0
-        log.update(status=status, seconds=round(time.time() - t0, 2),
-                   response_sha256=hashlib.sha256(raw).hexdigest())
-        text, tin, tout = "", 0, 0
-        try:
-            d = json.loads(raw)
+        if self.replayed < len(self.replay):          # --resume: what was already answered, byte-identical
+            r = self.replay[self.replayed]
+            if hashlib.sha256(data).hexdigest() != r["request_sha256"]:
+                raise SystemExit(f"resume diverges from the record at call {self.replayed + 1} ({role})")
+            self.replayed += 1
+            self.last_truncated = r.get("finish_reason") == "length"
+            ch = ((r.get("response") or {}).get("choices") or [{}])[0]
+            return (ch.get("message") or {}).get("content") or "", r.get("tok_in", 0), r.get("tok_out", 0)
+        for attempt in range(RETRIES + 1):
+            if self.calls >= self.max_calls:
+                raise CallLimit(f"call limit {self.max_calls} reached")
+            if self.spent_pessimistic() + self.per_call > self.reserve + 1e-9:
+                raise CallLimit("spending guard: the next call could take the spend past the reservation")
+            self.last_truncated = False
+            req = urllib.request.Request(ENDPOINT, data=data, method="POST", headers={
+                "Content-Type": "application/json", "Accept": "application/json",
+                "Authorization": "Bearer " + self.key})
+            self.calls += 1
+            t0 = time.time()
+            log = {"n": self.calls, "ts": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
+                   "role": role, "model_requested": self.model, "attempt": attempt,
+                   "request_sha256": hashlib.sha256(data).hexdigest()}
+            try:
+                with urllib.request.urlopen(req, timeout=TIMEOUT_S) as r:
+                    raw = r.read()
+                    status = r.status
+            except urllib.error.HTTPError as e:
+                raw, status = e.read(), e.code
+            except Exception as e:                      # timeout, connection
+                log.update(status=None, error=type(e).__name__, seconds=round(time.time() - t0, 2))
+                self._log(log)
+                self.failed += 1
+                continue
+            log.update(status=status, seconds=round(time.time() - t0, 2),
+                       response_sha256=hashlib.sha256(raw).hexdigest())
+            try:
+                d = json.loads(raw)
+            except ValueError:
+                log.update(error="response is not JSON", body_head=raw[:300].decode("utf-8", "replace"))
+                self._log(log)
+                self.failed += 1
+                continue
+            if not isinstance(d, dict):
+                log.update(error="response is not a JSON object")
+                self._log(log)
+                self.failed += 1
+                continue
             u = d.get("usage") or {}
             tin, tout = u.get("prompt_tokens", 0), u.get("completion_tokens", 0)
+            self.tok_in += tin
+            self.tok_out += tout
             ch = (d.get("choices") or [{}])[0]
-            text = (ch.get("message") or {}).get("content") or ""
+            log.update(model_returned=d.get("model"),
+                       finish_reason=ch.get("finish_reason"), tok_in=tin, tok_out=tout, request=body, response=d)
+            self._log(log)
+            if status != 200:
+                self.failed += 1
+                continue
             self.last_truncated = ch.get("finish_reason") == "length"
-            log.update(model_returned=d.get("model"), finish_reason=ch.get("finish_reason"),
-                       tok_in=tin, tok_out=tout, request=body, response=d)
-            if status != 200 or d.get("model") != self.model or ch.get("finish_reason") != "stop":
-                text = "" if status != 200 else text
-        except ValueError:
-            log.update(error="response is not JSON", body_head=raw[:300].decode("utf-8", "replace"))
-        self.tok_in += tin
-        self.tok_out += tout
-        self._log(log)
-        return text, tin, tout
+            return (ch.get("message") or {}).get("content") or "", tin, tout
+        raise CallLimit(f"a call failed {RETRIES + 1} times (the request and {RETRIES} retries): the arm stops at "
+                        f"this boundary and is resumed with --resume")
 
     def _log(self, row):
         with self.transport.open("a") as f:
@@ -154,6 +178,7 @@ def settle(backend, n_reserved, step, prices, reserved_usd=None):
     row = {"cuando": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
            "llamadas": backend.calls, "reserva_usd": round(min(0.0, used - reserved), 4),
            "motivo": f"liquidación de {step}: {backend.calls} llamadas reales de {n_reserved} "
+                     + (f"({backend.failed} intentos fallidos, reintentados) " if backend.failed else "")
                      + (f"(reserva vigilada de {reserved:.2f} $) " if reserved_usd is not None else "")
                      + f"reservadas; {backend.tok_in} tokens de entrada y {backend.tok_out} de salida; "
                      f"consumido a los precios del libro {used:.4f} $"}
@@ -189,6 +214,8 @@ def main():
                          "again; 'value' lists \"value\" in the decision object (the first smoke test); "
                          "'step3' is the schema that ran in step 3")
     ap.add_argument("--dry", action="store_true", help="family mode with the simulated model")
+    ap.add_argument("--resume", action="store_true",
+                    help="family mode: continue an arm that stopped on a failed call, replaying its recorded calls")
     ap.add_argument("--display", choices=("floor4", "round3"), default="floor4",
                     help="how experience values are shown to the agents (family mode); round3 can "
                          "show a value just below the floor as 0.200")
@@ -292,11 +319,22 @@ def family(args):
     out = Path(args.outdir)
     out.mkdir(parents=True, exist_ok=True)
     tag = f"{args.step}_{args.family}_{args.seed}_{args.release}_{args.arm}" + ("_dry" if args.dry else "")
+    tr_path = out / f"transporte_{tag}.jsonl"
+    replay = []
+    if (out / f"resultado_{tag}.json").exists():
+        raise SystemExit(f"{tag} is complete: a completed run is never relaunched")
+    if args.resume:
+        if not tr_path.exists():
+            raise SystemExit(f"--resume: no transport log for {tag}")
+        replay = [r for r in (json.loads(l) for l in tr_path.open() if l.strip())
+                  if r.get("status") == 200 and isinstance(r.get("response"), dict)]
+    elif tr_path.exists() and not args.dry:
+        raise SystemExit(f"{tag} has a transport log but no result: resume it with --resume, never relaunch it")
     if args.dry:
         backend = E2.MockBackend()
     else:
-        backend = BedrockBackend(args.model, out / f"transporte_{tag}.jsonl", args.max_calls, prices,
-                                 args.max_out, reserve_usd=reserve_usd)
+        backend = BedrockBackend(args.model, tr_path, args.max_calls, prices,
+                                 args.max_out, reserve_usd=reserve_usd, replay=replay)
     head = {"model": "simulated" if args.dry else args.model, "harness": E2.VERSION,
             "family": args.family, "seed": args.seed, "period": period, "release": args.release,
             "setting": s, "config_hash": S.scenario_hash(scn, p, pn), "arm": args.arm,
@@ -304,9 +342,14 @@ def family(args):
             "value_fact": E2.VALUE_FACT, "border_fact": E2.BORDER_NAME,
             "truncated_report": "recalled" if E2.RECALL_TRUNCATED else "stands",
             "reservation": ({"kind": "guarded", "usd": reserve_usd} if reserve_usd is not None
-                            else {"kind": "exact", "calls": args.max_calls})}
+                            else {"kind": "exact", "calls": args.max_calls}),
+            "resumed_from_call": len(replay) if args.resume else None}
     try:
         r = E2.run_arm(args.arm, None, p, backend, series=tr, release=release)
+        if not args.dry:
+            rows = [json.loads(l) for l in tr_path.open() if l.strip()]
+            head["failed_attempts"] = sum(x.get("status") != 200 for x in rows)
+            head["calls_logged"] = len(rows)
         with (out / f"resultado_{tag}.json").open("w") as f:
             json.dump(dict(head, result=r), f, indent=1)
         print({k: r.get(k) for k in ("arm", "seed", "family", "decided", "valid", "no_decision",

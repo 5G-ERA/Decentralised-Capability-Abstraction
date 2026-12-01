@@ -5,6 +5,13 @@ E1 on the scenario families, development trajectories only (Renxi's letter of
   python3 e1_families.py ablations     section 3.3: condition ablations at release C
   python3 e1_families.py utilisation   section 3.2: releases A, B, C per family
   python3 e1_families.py best          section 3.1: best in family, on development data
+  python3 e1_families.py gate          gate invariance at release C: compliance of the six resolvers
+  python3 e1_families.py best_eval     the development best in family, evaluated without reselection
+                                       (S1, section 24), beside the reference resolver at A, B and C
+  ... [--held-out] [--out DIR]         --held-out reads the held-out banks (refused while the gate is closed;
+                                       S1, sections 36 and 37); best is development-only.  --out: where to write.
+
+Held-out E1 runs with this file, the section-23 form of the condition ablations (S1, section 8).
 
 Terms follow section 1 of the letter: "shortfall" is the shortfall against the
 clairvoyant bound; the reference resolver is full E-DCA; its history-use and
@@ -59,6 +66,7 @@ TOL = 1e-9
 FAMILIES = ("S-base", "S-dip", "S-load", "S-asym")
 OUT = Path("../results")
 BASELINE = {"qoe_W": 5, "fu_W": 4, "fu_TK": 5.5187535688036835}   # tuned over the four families
+BANK = S.dev_bank          # S.heldout_bank with --held-out (main)
 
 
 def releases(base):
@@ -145,7 +153,7 @@ def guards(base, rel):
         p, pn = P.params_of(base, s), s["p_next"]
         with P.p_next(pn):
             for name in FAMILIES:
-                for period, seed in S.dev_bank(name):
+                for period, seed in BANK(name):
                     tr = S.build(S.SCENARIOS[name], period, seed)
                     ref = S.run(E.FullEDCA, tr, p, pn)
                     mine = ablate_run(tr, p, pn)
@@ -153,11 +161,13 @@ def guards(base, rel):
                     if mine["auth"] != ref["auth"] or mine["exec_q"] != ref["exec_q"] or bad:
                         raise SystemExit(f"guard 1 fails: {tag} {name} {seed}")
                     n += 1
+    if BANK is not S.dev_bank:            # guard 2 is the development count of e1_ablations.py
+        return n, None
     s = rel["A"]
     p, pn = P.params_of(base, s), s["p_next"]
     c = collections.Counter()
     with P.p_next(pn):
-        for period, seed in S.dev_bank("S-base"):
+        for period, seed in BANK("S-base"):
             tr = S.build(S.SCENARIOS["S-base"], period, seed)
             for ab in ("auth", "loc", "successor"):
                 rows = ablate_run(tr, p, pn, ab)["rows"]
@@ -177,7 +187,7 @@ def ablations(base, rel):
     sh = lambda a_, b_: f"{a_}/{b_}" + (f" = {100 * a_ / b_:.1f} %" if b_ else "")
     with P.p_next(pn):
         for name in FAMILIES:
-            trs = [S.build(S.SCENARIOS[name], period, seed) for period, seed in S.dev_bank(name)]
+            trs = [S.build(S.SCENARIOS[name], period, seed) for period, seed in BANK(name)]
             lines.append(f"== {name}, release C: {len(trs)} development trajectories, "
                          f"{sum(len(t['ser']) for t in trs)} boundaries")
             for ab in ("auth", "loc", "successor"):
@@ -255,7 +265,7 @@ def utilisation(base, rel):
                 c = collections.Counter()
                 sf = collections.defaultdict(list)
                 pref, crit, differ = [], [], collections.Counter()
-                for period, seed in S.dev_bank(name):
+                for period, seed in BANK(name):
                     tr = S.build(S.SCENARIOS[name], period, seed)
                     cl = S.clairvoyant(tr)["mean"]
                     o = S.run(E.FullEDCA, tr, p, pn, facts=True, trace=True, states=True)
@@ -324,7 +334,7 @@ def best(base):
     bank = {}
     for name in FAMILIES:
         bank[name] = []
-        for period, seed in S.dev_bank(name):
+        for period, seed in BANK(name):
             tr = S.build(S.SCENARIOS[name], period, seed)
             bank[name].append((tr, S.clairvoyant(tr)["mean"]))
     cand = []                                   # (resolver, setting id, description, {family: median})
@@ -363,24 +373,109 @@ def best(base):
     return out, "\n".join(lines)
 
 
+def six(base, p):
+    """The six resolvers of section 10, as the E1 runs use them: the reference resolver and its two
+    configurations at the release; the shared global state at the release with its own 6 s window; the tuned
+    baselines (S1, section 12)."""
+    return (("QoE-Max", E.QoEMax, dict(base, W_R=BASELINE["qoe_W"])),
+            ("Fixed Utility", E.FixedUtility, dict(base, W_R=BASELINE["fu_W"], T_K=BASELINE["fu_TK"])),
+            ("history-use configuration", E.NoPersistence, p),
+            ("context-use configuration", E.NoContext, p),
+            ("reference resolver", E.FullEDCA, p),
+            ("shared global state", E.GlobalState, dict(p, W_R=base["W_R"])))
+
+
+def gate(base, rel):
+    """Gate invariance at release C (Renxi, letter of 1 Dec 2026, 13:18, point 2): every resolver shares the
+    support gate, so the capability holding authority after each decision is supported by its declared
+    evidence at every boundary, in every resolver.  Exact counts."""
+    s = rel["C"]
+    p, pn = P.params_of(base, s), s["p_next"]
+    out, lines = {}, ["gate invariance at release C: compliant boundaries / boundaries, per resolver and family"]
+    with P.p_next(pn):
+        for name in FAMILIES:
+            trs = [S.build(S.SCENARIOS[name], period, seed) for period, seed in BANK(name)]
+            row = []
+            for label, mcls, prm in six(base, p):
+                c = collections.Counter()
+                for tr in trs:
+                    c.update(S.run(mcls, tr, prm, pn, facts=True)["facts"])
+                out[f"{name}|{label}"] = {"compliant": c["compliant"], "boundaries": c["n"], "trajectories": len(trs)}
+                row.append(f"{label} {c['compliant']}/{c['n']}")
+            lines.append(f"   {name:<7} " + "; ".join(row))
+    return out, "\n".join(lines)
+
+
+def best_eval(base, rel):
+    """S1, section 24: per family, the development best in family (results/e1_families_best.json), evaluated on
+    this bank WITHOUT reselection; its median shortfall estimates the grounding shortfall, and the reference
+    resolver's reasoning shortfall at A, B and C is its median shortfall minus that value."""
+    dev = json.load(open(Path(__file__).resolve().parent.parent / "results/e1_families_best.json"))
+    cls = {"reference resolver": E.FullEDCA, "history-use configuration": E.NoPersistence,
+           "context-use configuration": E.NoContext, "shared global state": E.GlobalState,
+           "QoE-Max": E.QoEMax, "Fixed Utility": E.FixedUtility}
+    out, lines = {}, ["best in family (chosen on development data), evaluated without reselection"]
+    for name in FAMILIES:
+        b = dev[name]
+        bank = [(tr, S.clairvoyant(tr)["mean"]) for tr in
+                (S.build(S.SCENARIOS[name], period, seed) for period, seed in BANK(name))]
+        sset = b["setting"]
+        if b["resolver"] in ("QoE-Max", "Fixed Utility"):
+            prm, pn = dict(base, **sset), P.FROZEN_PNEXT
+        else:
+            prm, pn = P.params_of(base, sset), sset["p_next"]
+            if b["resolver"] == "shared global state":
+                prm = dict(prm, W_R=base["W_R"])
+        with P.p_next(pn):
+            g = st.median(cl - S.run(cls[b["resolver"]], tr, prm, pn)["mean"] for tr, cl in bank)
+        d = {"best": {"resolver": b["resolver"], "setting_id": b["setting_id"], "median_shortfall": g}}
+        txt = []
+        for tag, s in rel.items():
+            p, pn2 = P.params_of(base, s), s["p_next"]
+            with P.p_next(pn2):
+                r = st.median(cl - S.run(E.FullEDCA, tr, p, pn2)["mean"] for tr, cl in bank)
+            d[tag] = {"reference_median_shortfall": r, "reasoning_shortfall": r - g}
+            txt.append(f"{tag}: reference {r:.4f}, reasoning shortfall {r - g:+.4f}")
+        out[name] = d
+        lines.append(f"   {name:<7} grounding shortfall (best: {b['resolver']} at {b['setting_id']}) {g:.4f}; "
+                     + "; ".join(txt))
+    return out, "\n".join(lines)
+
+
 def main():
-    mode = sys.argv[1]
+    global BANK
+    args = sys.argv[1:]
+    mode = args[0]
+    held = "--held-out" in args
+    out_dir = Path(args[args.index("--out") + 1]) if "--out" in args else (OUT / "heldout" if held else OUT)
+    if held:
+        if mode == "best":
+            raise SystemExit("best in family is chosen on development data only (S1, section 24): use best_eval")
+        BANK = S.heldout_bank                  # refuses while the gate is closed
+    out_dir.mkdir(parents=True, exist_ok=True)
     base = P.base_params()
     rel = releases(base)
     if mode == "ablations":
         n, got = guards(base, rel)
         head = (f"guards: with no ablation the loop reproduces scenarios.run in {n}/{n} runs (releases "
-                f"A, B, C; four families) with no failure; on S-base at release A the ablations give "
-                f"{got}, as e1_ablations.py\n")
+                f"A, B, C; four families) with no failure"
+                + (f"; on S-base at release A the ablations give {got}, as e1_ablations.py\n" if got else "\n"))
         out, text = ablations(base, rel)
     elif mode == "utilisation":
         head = ""
         out, text = utilisation(base, rel)
+    elif mode == "gate":
+        head = ""
+        out, text = gate(base, rel)
+    elif mode == "best_eval":
+        head = ""
+        out, text = best_eval(base, rel)
     else:
         head = ""
         out, text = best(base)
-    json.dump(out, open(OUT / f"e1_families_{mode}.json", "w"), indent=1)
-    (OUT / f"e1_families_{mode}.txt").write_text(head + text + "\n")
+    suffix = "_heldout" if held else ""
+    json.dump(out, open(out_dir / f"e1_families_{mode}{suffix}.json", "w"), indent=1)
+    (out_dir / f"e1_families_{mode}{suffix}.txt").write_text(head + text + "\n")
     print(head + text)
 
 
