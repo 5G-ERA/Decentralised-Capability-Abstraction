@@ -140,7 +140,7 @@
   "e2_bedrock.py": "1dd1d721f9dcbe769a9e1dcca302a3f6bd1639d41939ad0b4acf8ca2ac597784",
   "e2_magentic_run.py": "64d4b2b2f19df074e44eccf44118353a4dece82efb2f35ae80e0c947a711288d",
   "heldout_gate.py": "e2a3006b2c7199147a42702fbf74444695391037a9ba6f11f57a0b8d929dd044",
-  "launch_heldout.py": "b1aa802da735adc7233381c7c2fddc76fb8f0192d4f058a5e05c14c0b9635089"
+  "launch_heldout.py": "2350b6a7733eab6401b7b9b38f08ffa362d018e3899e42190fa61a952bfcd38a"
  },
  "model": "moonshotai.kimi-k2.5",
  "framework": {

@@ -4,6 +4,8 @@ launched ONCE, from the tagged frozen commit (the gate, heldout_gate.py, refuses
 
   python3 launch_heldout.py PHASE --plan          what it would do, without running anything
   python3 launch_heldout.py PHASE                 runs it (only with AUTORIZACION_reservado_<PHASE>.txt in the ledger folder)
+  python3 launch_heldout.py PHASE --shard K/N     only the launches K, K+N, K+2N, ... of the phase (K from 1), so that N
+                                                  launchers run side by side on disjoint arms (scheduling only)
   python3 launch_heldout.py PHASE --dev-dry OUT   the same sequence on the DEVELOPMENT selection, with the simulated model:
                                                   no network, no key, no ledger (the test of this launcher)
 
@@ -108,8 +110,8 @@ def e2_jobs(sel, phase):
 
 
 class Launcher:
-    def __init__(self, phase, dev_dry):
-        self.phase, self.dev_dry = phase, dev_dry
+    def __init__(self, phase, dev_dry, shard=None):
+        self.phase, self.dev_dry, self.shard = phase, dev_dry, shard
         self.step = {"e1": "e1_reservado", "e2": "reservado", "replicate": "replica", "magentic": "magentic_reservado"}[phase]
         self.out = Path(dev_dry) if dev_dry else BOOK / self.step
         self.log = self.out / "lanzador.log"
@@ -143,7 +145,11 @@ class Launcher:
         if plan and G.why_closed() is not None:
             print("[plan shown on the DEVELOPMENT selection: the gate is closed, so the held-out seeds cannot be listed]")
         jobs = e2_jobs(sel, self.phase) if self.phase != "magentic" else ARMS
-        self.say(f"launcher {self.phase}: {len(jobs)} launches; authorisation {self.aut[:12]}")
+        if self.shard:
+            k, n = self.shard
+            jobs = jobs[k - 1::n]
+        self.say(f"launcher {self.phase}{f' shard {self.shard[0]}/{self.shard[1]}' if self.shard else ''}: "
+                 f"{len(jobs)} launches; authorisation {self.aut[:12]}")
         for job in jobs:
             ok = self.magentic(job, sel, plan) if self.phase == "magentic" else self.e2(job, plan)
             if not ok:
@@ -274,8 +280,15 @@ def main():
     ap.add_argument("phase", choices=("e1", "e2", "replicate", "magentic"))
     ap.add_argument("--plan", action="store_true")
     ap.add_argument("--dev-dry", metavar="OUT", default=None)
+    ap.add_argument("--shard", default=None, help="K/N: only every N-th launch, starting at the K-th")
     a = ap.parse_args()
-    sys.exit(Launcher(a.phase, a.dev_dry).run(a.plan))
+    shard = None
+    if a.shard:
+        k, n = (int(x) for x in a.shard.split("/"))
+        if not 1 <= k <= n:
+            raise SystemExit("--shard K/N with 1 <= K <= N")
+        shard = (k, n)
+    sys.exit(Launcher(a.phase, a.dev_dry, shard).run(a.plan))
 
 
 if __name__ == "__main__":
