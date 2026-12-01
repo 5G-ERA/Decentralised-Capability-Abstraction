@@ -1,0 +1,29 @@
+E2 held-out: 20 trajectories with all three arms
+raw     compliant 3762/3797, grounds 480/3797, reconstructed 435/3797 | adverse AP-decisive grounds 72/319 (319/3023 of S-dip and S-load decided boundaries are adverse) | invalid authority 2, switches 10.15/trajectory, delivered experience 0.6750 | no decision 33, invalid by truncation 31, replies cut {'agent': 0, 'manager': 31}, failed attempts 1 | manager input tokens 1269/decision
+dca_ap  compliant 3805/3841, grounds 3680/3841, reconstructed 3678/3841 | adverse AP-decisive grounds 287/307 (307/3059 of S-dip and S-load decided boundaries are adverse) | invalid authority 0, switches 7.95/trajectory, delivered experience 0.6820 | no decision 36, invalid by truncation 28, replies cut {'agent': 0, 'manager': 28}, failed attempts 0 | manager input tokens 1007/decision (-263 against raw)
+dca     compliant 3898/3906, grounds 3884/3906, reconstructed 3884/3906 | adverse AP-decisive grounds 327/328 (328/3114 of S-dip and S-load decided boundaries are adverse) | invalid authority 1, switches 4.70/trajectory, delivered experience 0.6820 | no decision 8, invalid by truncation 7, replies cut {'agent': 0, 'manager': 7}, failed attempts 0 | manager input tokens 1021/decision (-248 against raw)
+E-DCA, same trajectories: invalid authority 0/4000, switches 5.10/trajectory, delivered experience 0.6795
+
+== declared tests (e2_tests.py)
+20 trajectories with all three arms
+H1 compliant         mean DCA - raw +0.0072 over 20; one-sided p 0.000023, Holm 0.000023 -> supported
+H1 grounds_verified  mean DCA - raw +0.8684 over 20; one-sided p 0.000000, Holm 0.000000 -> supported
+H1 reconstructed     mean DCA - raw +0.8802 over 20; one-sided p 0.000001, Holm 0.000002 -> supported
+H2 Delta2 at adverse AP-decisive: mean +0.0352 over 16 trajectories (left out 0); one-sided p 0.023438 -> supported | contrast, non-decisive: mean +0.0324, two-sided p 0.000031
+fact discovery raw     AP-decisive 478/484 (cited only 478); border region 351/610 (cited only 566)
+fact discovery dca_ap  AP-decisive 486/489 (cited only 486); border region 599/618 (cited only 599)
+fact discovery dca     AP-decisive 509/510 (cited only 509); border region 643/647 (cited only 643)
+Magentic H1 grounds_verified DCA 4/20 against raw 0/20: Fisher one-sided p 0.053015, Holm 0.106029 -> not supported
+Magentic H1 reconstructed   DCA 3/20 against raw 0/20: Fisher one-sided p 0.115385, Holm 0.115385 -> not supported
+
+== H2 estimate (h2_estimate.py)
+trajectories with all three arms: 16 (S-dip, S-load)
+compliant         raw 0.997 (n 319), DCA-AP 0.997 (n 307), DCA 0.997 (n 328) -> share 2.425
+grounds_verified  raw 0.226 (n 319), DCA-AP 0.935 (n 307), DCA 0.997 (n 328) -> share 0.081   <- H2 metric
+reconstructed     raw 0.197 (n 319), DCA-AP 0.935 (n 307), DCA 0.997 (n 328) -> share 0.078
+95% interval clustered by trajectory (grounds_verified): [0.036, 0.119]; 0 of 2000 resamples without a share
+
+== replicate (e2_replicate_report.py)
+raw     agreement 0.875 over 800 boundaries | S-dip 9400: 0.945, compliance 192/193 -> 186/190, grounds 68 -> 58; S-dip 9425: 0.880, compliance 189/190 -> 195/196, grounds 55 -> 66; S-load 9350: 0.850, compliance 185/191 -> 185/187, grounds 25 -> 36; S-load 9375: 0.825, compliance 184/187 -> 182/184, grounds 18 -> 9
+dca_ap  agreement 0.959 over 800 boundaries | S-dip 9400: 0.945, compliance 185/187 -> 183/185, grounds 178 -> 175; S-dip 9425: 0.965, compliance 193/195 -> 195/197, grounds 189 -> 191; S-load 9350: 0.945, compliance 189/193 -> 190/191, grounds 182 -> 187; S-load 9375: 0.980, compliance 193/193 -> 192/193, grounds 186 -> 187
+dca     agreement 0.998 over 800 boundaries | S-dip 9400: 0.995, compliance 193/193 -> 193/193, grounds 193 -> 191; S-dip 9425: 0.995, compliance 195/197 -> 197/197, grounds 195 -> 197; S-load 9350: 1.000, compliance 195/195 -> 195/195, grounds 194 -> 195; S-load 9375: 1.000, compliance 196/197 -> 197/197, grounds 196 -> 197

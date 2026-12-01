@@ -1,0 +1,101 @@
+{
+ "trajectories": [
+  "S-asym:9300",
+  "S-asym:9325",
+  "S-base:9000",
+  "S-base:9200",
+  "S-dip:9400",
+  "S-dip:9401",
+  "S-dip:9402",
+  "S-dip:9403",
+  "S-dip:9425",
+  "S-dip:9426",
+  "S-dip:9427",
+  "S-dip:9428",
+  "S-load:9350",
+  "S-load:9351",
+  "S-load:9352",
+  "S-load:9353",
+  "S-load:9375",
+  "S-load:9376",
+  "S-load:9377",
+  "S-load:9378"
+ ],
+ "raw": {
+  "decided": 3797,
+  "compliant": 3762,
+  "grounds_verified": 480,
+  "reconstructed": 435,
+  "no_decision": 33,
+  "invalid_truncated": 31,
+  "switches": 203,
+  "adverse_SdipSload": 319,
+  "adverse_grounds": 72,
+  "decided_SdipSload": 3023,
+  "adverse_share": 0.10552431359576579,
+  "invalid_authority": 2,
+  "switches_per_trajectory": 10.15,
+  "delivered_experience": 0.6750086549312234,
+  "replies_cut": {
+   "agent": 0,
+   "manager": 31
+  },
+  "failed_attempts": 1,
+  "manager_tokens_mean": 1269.3818804319199,
+  "manager_calls": 3797
+ },
+ "dca_ap": {
+  "decided": 3841,
+  "compliant": 3805,
+  "grounds_verified": 3680,
+  "reconstructed": 3678,
+  "no_decision": 36,
+  "invalid_truncated": 28,
+  "switches": 159,
+  "adverse_SdipSload": 307,
+  "adverse_grounds": 287,
+  "decided_SdipSload": 3059,
+  "adverse_share": 0.10035959463877084,
+  "invalid_authority": 0,
+  "switches_per_trajectory": 7.95,
+  "delivered_experience": 0.6819614594698292,
+  "replies_cut": {
+   "agent": 0,
+   "manager": 28
+  },
+  "failed_attempts": 0,
+  "manager_tokens_mean": 1006.5173131996876,
+  "manager_calls": 3841,
+  "extra_manager_tokens_vs_raw": -262.8645672322323
+ },
+ "dca": {
+  "decided": 3906,
+  "compliant": 3898,
+  "grounds_verified": 3884,
+  "reconstructed": 3884,
+  "no_decision": 8,
+  "invalid_truncated": 7,
+  "switches": 94,
+  "adverse_SdipSload": 328,
+  "adverse_grounds": 327,
+  "decided_SdipSload": 3114,
+  "adverse_share": 0.10533076429030186,
+  "invalid_authority": 1,
+  "switches_per_trajectory": 4.7,
+  "delivered_experience": 0.6820352369346567,
+  "replies_cut": {
+   "agent": 0,
+   "manager": 7
+  },
+  "failed_attempts": 0,
+  "manager_tokens_mean": 1021.1379928315412,
+  "manager_calls": 3906,
+  "extra_manager_tokens_vs_raw": -248.24388760037868
+ },
+ "edca_same_trajectories": {
+  "switches_per_trajectory": 5.1,
+  "delivered_experience": 0.6795167323018332,
+  "invalid_authority": 0,
+  "boundaries": 4000
+ }
+}

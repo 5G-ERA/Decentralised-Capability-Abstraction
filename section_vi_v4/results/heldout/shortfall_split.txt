@@ -1,0 +1,17 @@
+Shortfall split on the held-out banks: median shortfall (reasoning shortfall = median - grounding)
+== S-base: grounding shortfall 0.0053 (history-use configuration at lhs085); 300 trajectories
+   A: QoE-Max 0.0083 (+0.0030); Fixed Utility 0.0053 (-0.0000); history-use configuration 0.0119 (+0.0066); context-use configuration 0.0119 (+0.0066); reference resolver 0.0119 (+0.0066); shared global state 0.0083 (+0.0030)
+   B: QoE-Max 0.0083 (+0.0030); Fixed Utility 0.0053 (-0.0000); history-use configuration 0.0123 (+0.0071); context-use configuration 0.0117 (+0.0065); reference resolver 0.0119 (+0.0066); shared global state 0.0080 (+0.0027)
+   C: QoE-Max 0.0083 (+0.0030); Fixed Utility 0.0053 (-0.0000); history-use configuration 0.0080 (+0.0028); context-use configuration 0.0122 (+0.0069); reference resolver 0.0122 (+0.0069); shared global state 0.0081 (+0.0028)
+== S-dip: grounding shortfall 0.0055 (shared global state at lhs011); 50 trajectories
+   A: QoE-Max 0.0112 (+0.0058); Fixed Utility 0.0104 (+0.0050); history-use configuration 0.0164 (+0.0110); context-use configuration 0.0569 (+0.0514); reference resolver 0.0569 (+0.0514); shared global state 0.0052 (-0.0003)
+   B: QoE-Max 0.0112 (+0.0058); Fixed Utility 0.0104 (+0.0050); history-use configuration 0.0168 (+0.0114); context-use configuration 0.0220 (+0.0165); reference resolver 0.0220 (+0.0165); shared global state 0.0055 (+0.0000)
+   C: QoE-Max 0.0112 (+0.0058); Fixed Utility 0.0104 (+0.0050); history-use configuration 0.0061 (+0.0007); context-use configuration 0.0181 (+0.0126); reference resolver 0.0181 (+0.0126); shared global state 0.0055 (+0.0000)
+== S-load: grounding shortfall 0.0088 (Fixed Utility at window 3, T_K 5.46); 50 trajectories
+   A: QoE-Max 0.0100 (+0.0012); Fixed Utility 0.0097 (+0.0009); history-use configuration 0.0137 (+0.0049); context-use configuration 0.0144 (+0.0056); reference resolver 0.0144 (+0.0056); shared global state 0.0096 (+0.0008)
+   B: QoE-Max 0.0100 (+0.0012); Fixed Utility 0.0097 (+0.0009); history-use configuration 0.0170 (+0.0083); context-use configuration 0.0144 (+0.0056); reference resolver 0.0141 (+0.0053); shared global state 0.0097 (+0.0009)
+   C: QoE-Max 0.0100 (+0.0012); Fixed Utility 0.0097 (+0.0009); history-use configuration 0.0095 (+0.0008); context-use configuration 0.0144 (+0.0056); reference resolver 0.0141 (+0.0053); shared global state 0.0095 (+0.0008)
+== S-asym: grounding shortfall 0.0081 (shared global state at lhs011); 50 trajectories
+   A: QoE-Max 0.0127 (+0.0046); Fixed Utility 0.0094 (+0.0014); history-use configuration 0.0193 (+0.0113); context-use configuration 0.0193 (+0.0113); reference resolver 0.0193 (+0.0113); shared global state 0.0077 (-0.0003)
+   B: QoE-Max 0.0127 (+0.0046); Fixed Utility 0.0094 (+0.0014); history-use configuration 0.0185 (+0.0105); context-use configuration 0.0193 (+0.0113); reference resolver 0.0193 (+0.0113); shared global state 0.0081 (+0.0000)
+   C: QoE-Max 0.0127 (+0.0046); Fixed Utility 0.0094 (+0.0014); history-use configuration 0.0387 (+0.0306); context-use configuration 0.0195 (+0.0115); reference resolver 0.0192 (+0.0111); shared global state 0.0081 (+0.0000)

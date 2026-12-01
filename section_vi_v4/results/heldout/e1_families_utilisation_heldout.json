@@ -1,0 +1,554 @@
+{
+ "A|S-base": {
+  "trajectories": 300,
+  "boundaries": 60000,
+  "compliant": 60000,
+  "records": 60000,
+  "reconstructed": 60000,
+  "preference_transfers_per_trajectory": 0,
+  "S_cal_episode": [
+   0,
+   2730
+  ],
+  "S_loc_episode": [
+   0,
+   0
+  ],
+  "S_cal_one_step": [
+   0,
+   8364
+  ],
+  "S_loc_one_step": [
+   0,
+   0
+  ],
+  "incumbent_critical_median": 1.0,
+  "median_shortfall_reference": 0.011899496057097392,
+  "history_use": {
+   "trajectories_with_different_authority": 0,
+   "median_shortfall": 0.011899496057097392,
+   "difference_from_reference": 0.0,
+   "interval95": [
+    0.0,
+    0.0
+   ],
+   "separates": false
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 0,
+   "median_shortfall": 0.011899496057097392,
+   "difference_from_reference": 0.0,
+   "interval95": [
+    0.0,
+    0.0
+   ],
+   "separates": false
+  }
+ },
+ "A|S-dip": {
+  "trajectories": 50,
+  "boundaries": 10000,
+  "compliant": 10000,
+  "records": 10000,
+  "reconstructed": 10000,
+  "preference_transfers_per_trajectory": 0.88,
+  "S_cal_episode": [
+   13,
+   252
+  ],
+  "S_loc_episode": [
+   0,
+   0
+  ],
+  "S_cal_one_step": [
+   15,
+   719
+  ],
+  "S_loc_one_step": [
+   0,
+   0
+  ],
+  "incumbent_critical_median": 1.5,
+  "median_shortfall_reference": 0.056894764151565635,
+  "history_use": {
+   "trajectories_with_different_authority": 42,
+   "median_shortfall": 0.016422363295797382,
+   "difference_from_reference": -0.040472400855768254,
+   "interval95": [
+    -0.04423862870035972,
+    -0.01720596979300998
+   ],
+   "separates": true
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 1,
+   "median_shortfall": 0.056894764151565635,
+   "difference_from_reference": 0.0,
+   "interval95": [
+    -0.001710740555145862,
+    0.0
+   ],
+   "separates": false
+  }
+ },
+ "A|S-load": {
+  "trajectories": 50,
+  "boundaries": 10000,
+  "compliant": 10000,
+  "records": 10000,
+  "reconstructed": 10000,
+  "preference_transfers_per_trajectory": 1.34,
+  "S_cal_episode": [
+   13,
+   140
+  ],
+  "S_loc_episode": [
+   29,
+   127
+  ],
+  "S_cal_one_step": [
+   0,
+   1332
+  ],
+  "S_loc_one_step": [
+   73,
+   494
+  ],
+  "incumbent_critical_median": 1.0,
+  "median_shortfall_reference": 0.014399762209899192,
+  "history_use": {
+   "trajectories_with_different_authority": 9,
+   "median_shortfall": 0.013704413800743553,
+   "difference_from_reference": -0.0006953484091556383,
+   "interval95": [
+    -0.0018508044361347231,
+    0.0
+   ],
+   "separates": false
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 0,
+   "median_shortfall": 0.014399762209899192,
+   "difference_from_reference": 0.0,
+   "interval95": [
+    0.0,
+    0.0
+   ],
+   "separates": false
+  }
+ },
+ "A|S-asym": {
+  "trajectories": 50,
+  "boundaries": 10000,
+  "compliant": 10000,
+  "records": 10000,
+  "reconstructed": 10000,
+  "preference_transfers_per_trajectory": 0,
+  "S_cal_episode": [
+   0,
+   315
+  ],
+  "S_loc_episode": [
+   0,
+   0
+  ],
+  "S_cal_one_step": [
+   0,
+   1387
+  ],
+  "S_loc_one_step": [
+   0,
+   0
+  ],
+  "incumbent_critical_median": 1.0,
+  "median_shortfall_reference": 0.019316753562448552,
+  "history_use": {
+   "trajectories_with_different_authority": 0,
+   "median_shortfall": 0.019316753562448552,
+   "difference_from_reference": 0.0,
+   "interval95": [
+    0.0,
+    0.0
+   ],
+   "separates": false
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 0,
+   "median_shortfall": 0.019316753562448552,
+   "difference_from_reference": 0.0,
+   "interval95": [
+    0.0,
+    0.0
+   ],
+   "separates": false
+  }
+ },
+ "B|S-base": {
+  "trajectories": 300,
+  "boundaries": 60000,
+  "compliant": 60000,
+  "records": 60000,
+  "reconstructed": 60000,
+  "preference_transfers_per_trajectory": 0.023333333333333334,
+  "S_cal_episode": [
+   264,
+   2634
+  ],
+  "S_loc_episode": [
+   0,
+   0
+  ],
+  "S_cal_one_step": [
+   422,
+   9228
+  ],
+  "S_loc_one_step": [
+   0,
+   0
+  ],
+  "incumbent_critical_median": 1.0,
+  "median_shortfall_reference": 0.011899496057097392,
+  "history_use": {
+   "trajectories_with_different_authority": 200,
+   "median_shortfall": 0.012343221815335537,
+   "difference_from_reference": 0.00044372575823814486,
+   "interval95": [
+    -0.0001092519903450051,
+    0.0010989673203262718
+   ],
+   "separates": false
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 29,
+   "median_shortfall": 0.011748403506511573,
+   "difference_from_reference": -0.0001510925505858185,
+   "interval95": [
+    -0.0002589513879294181,
+    0.00020745262165006162
+   ],
+   "separates": false
+  }
+ },
+ "B|S-dip": {
+  "trajectories": 50,
+  "boundaries": 10000,
+  "compliant": 10000,
+  "records": 10000,
+  "reconstructed": 10000,
+  "preference_transfers_per_trajectory": 1.04,
+  "S_cal_episode": [
+   46,
+   263
+  ],
+  "S_loc_episode": [
+   0,
+   0
+  ],
+  "S_cal_one_step": [
+   66,
+   717
+  ],
+  "S_loc_one_step": [
+   0,
+   0
+  ],
+  "incumbent_critical_median": 4.5,
+  "median_shortfall_reference": 0.021963422700203683,
+  "history_use": {
+   "trajectories_with_different_authority": 49,
+   "median_shortfall": 0.016832879069104856,
+   "difference_from_reference": -0.005130543631098827,
+   "interval95": [
+    -0.007513533168615916,
+    -0.0025448841636414032
+   ],
+   "separates": true
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 0,
+   "median_shortfall": 0.021963422700203683,
+   "difference_from_reference": 0.0,
+   "interval95": [
+    0.0,
+    0.0
+   ],
+   "separates": false
+  }
+ },
+ "B|S-load": {
+  "trajectories": 50,
+  "boundaries": 10000,
+  "compliant": 10000,
+  "records": 10000,
+  "reconstructed": 10000,
+  "preference_transfers_per_trajectory": 1.72,
+  "S_cal_episode": [
+   32,
+   139
+  ],
+  "S_loc_episode": [
+   34,
+   127
+  ],
+  "S_cal_one_step": [
+   104,
+   1484
+  ],
+  "S_loc_one_step": [
+   88,
+   532
+  ],
+  "incumbent_critical_median": 1.0,
+  "median_shortfall_reference": 0.014111588798501662,
+  "history_use": {
+   "trajectories_with_different_authority": 49,
+   "median_shortfall": 0.017042279856242737,
+   "difference_from_reference": 0.002930691057741075,
+   "interval95": [
+    8.849161800494887e-05,
+    0.0058239514437417594
+   ],
+   "separates": true
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 10,
+   "median_shortfall": 0.014399762209899192,
+   "difference_from_reference": 0.00028817341139752983,
+   "interval95": [
+    -0.00016709796086966655,
+    0.0010534674619393503
+   ],
+   "separates": false
+  }
+ },
+ "B|S-asym": {
+  "trajectories": 50,
+  "boundaries": 10000,
+  "compliant": 10000,
+  "records": 10000,
+  "reconstructed": 10000,
+  "preference_transfers_per_trajectory": 0.08,
+  "S_cal_episode": [
+   76,
+   313
+  ],
+  "S_loc_episode": [
+   0,
+   0
+  ],
+  "S_cal_one_step": [
+   117,
+   1551
+  ],
+  "S_loc_one_step": [
+   0,
+   0
+  ],
+  "incumbent_critical_median": 1.0,
+  "median_shortfall_reference": 0.019316753562448552,
+  "history_use": {
+   "trajectories_with_different_authority": 50,
+   "median_shortfall": 0.018531463262725367,
+   "difference_from_reference": -0.0007852902997231848,
+   "interval95": [
+    -0.0037286022391869733,
+    0.004703066964857394
+   ],
+   "separates": false
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 8,
+   "median_shortfall": 0.019316753562448552,
+   "difference_from_reference": 0.0,
+   "interval95": [
+    -0.0008978984379067745,
+    0.001129802401778679
+   ],
+   "separates": false
+  }
+ },
+ "C|S-base": {
+  "trajectories": 300,
+  "boundaries": 60000,
+  "compliant": 60000,
+  "records": 60000,
+  "reconstructed": 60000,
+  "preference_transfers_per_trajectory": 0.5266666666666666,
+  "S_cal_episode": [
+   1606,
+   2963
+  ],
+  "S_loc_episode": [
+   0,
+   0
+  ],
+  "S_cal_one_step": [
+   3067,
+   7632
+  ],
+  "S_loc_one_step": [
+   0,
+   0
+  ],
+  "incumbent_critical_median": 1.0,
+  "median_shortfall_reference": 0.012161632668122868,
+  "history_use": {
+   "trajectories_with_different_authority": 300,
+   "median_shortfall": 0.008044684317025985,
+   "difference_from_reference": -0.004116948351096883,
+   "interval95": [
+    -0.005556188918532823,
+    -0.002561791767969279
+   ],
+   "separates": true
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 65,
+   "median_shortfall": 0.012230900903744735,
+   "difference_from_reference": 6.926823562186657e-05,
+   "interval95": [
+    -0.00011826584113300287,
+    0.00038745354195746096
+   ],
+   "separates": false
+  }
+ },
+ "C|S-dip": {
+  "trajectories": 50,
+  "boundaries": 10000,
+  "compliant": 10000,
+  "records": 10000,
+  "reconstructed": 10000,
+  "preference_transfers_per_trajectory": 0.76,
+  "S_cal_episode": [
+   204,
+   251
+  ],
+  "S_loc_episode": [
+   0,
+   0
+  ],
+  "S_cal_one_step": [
+   389,
+   695
+  ],
+  "S_loc_one_step": [
+   0,
+   0
+  ],
+  "incumbent_critical_median": 5.0,
+  "median_shortfall_reference": 0.018095722902450984,
+  "history_use": {
+   "trajectories_with_different_authority": 50,
+   "median_shortfall": 0.006146431648802797,
+   "difference_from_reference": -0.011949291253648187,
+   "interval95": [
+    -0.013164446585891998,
+    -0.011006173995237178
+   ],
+   "separates": true
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 0,
+   "median_shortfall": 0.018095722902450984,
+   "difference_from_reference": 0.0,
+   "interval95": [
+    0.0,
+    0.0
+   ],
+   "separates": false
+  }
+ },
+ "C|S-load": {
+  "trajectories": 50,
+  "boundaries": 10000,
+  "compliant": 10000,
+  "records": 10000,
+  "reconstructed": 10000,
+  "preference_transfers_per_trajectory": 2.7,
+  "S_cal_episode": [
+   53,
+   139
+  ],
+  "S_loc_episode": [
+   38,
+   127
+  ],
+  "S_cal_one_step": [
+   476,
+   1157
+  ],
+  "S_loc_one_step": [
+   96,
+   527
+  ],
+  "incumbent_critical_median": 1.0,
+  "median_shortfall_reference": 0.014111588798501662,
+  "history_use": {
+   "trajectories_with_different_authority": 50,
+   "median_shortfall": 0.009524403883237886,
+   "difference_from_reference": -0.004587184915263776,
+   "interval95": [
+    -0.007451092355988731,
+    -0.00207822776304184
+   ],
+   "separates": true
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 19,
+   "median_shortfall": 0.014399762209899192,
+   "difference_from_reference": 0.00028817341139752983,
+   "interval95": [
+    -0.000739974572089408,
+    0.0014768797029264258
+   ],
+   "separates": false
+  }
+ },
+ "C|S-asym": {
+  "trajectories": 50,
+  "boundaries": 10000,
+  "compliant": 10000,
+  "records": 10000,
+  "reconstructed": 10000,
+  "preference_transfers_per_trajectory": 0.66,
+  "S_cal_episode": [
+   171,
+   333
+  ],
+  "S_loc_episode": [
+   0,
+   0
+  ],
+  "S_cal_one_step": [
+   450,
+   1189
+  ],
+  "S_loc_one_step": [
+   0,
+   0
+  ],
+  "incumbent_critical_median": 1.0,
+  "median_shortfall_reference": 0.019160338444839053,
+  "history_use": {
+   "trajectories_with_different_authority": 50,
+   "median_shortfall": 0.03869640684050618,
+   "difference_from_reference": 0.019536068395667128,
+   "interval95": [
+    0.015510037609394622,
+    0.02247791835910823
+   ],
+   "separates": true
+  },
+  "context_use": {
+   "trajectories_with_different_authority": 11,
+   "median_shortfall": 0.019535616705026515,
+   "difference_from_reference": 0.0003752782601874616,
+   "interval95": [
+    -0.000765511557427212,
+    0.0022514800618447794
+   ],
+   "separates": false
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "S-base|QoE-Max": {
+  "compliant": 60000,
+  "boundaries": 60000,
+  "trajectories": 300
+ },
+ "S-base|Fixed Utility": {
+  "compliant": 60000,
+  "boundaries": 60000,
+  "trajectories": 300
+ },
+ "S-base|history-use configuration": {
+  "compliant": 60000,
+  "boundaries": 60000,
+  "trajectories": 300
+ },
+ "S-base|context-use configuration": {
+  "compliant": 60000,
+  "boundaries": 60000,
+  "trajectories": 300
+ },
+ "S-base|reference resolver": {
+  "compliant": 60000,
+  "boundaries": 60000,
+  "trajectories": 300
+ },
+ "S-base|shared global state": {
+  "compliant": 60000,
+  "boundaries": 60000,
+  "trajectories": 300
+ },
+ "S-dip|QoE-Max": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-dip|Fixed Utility": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-dip|history-use configuration": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-dip|context-use configuration": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-dip|reference resolver": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-dip|shared global state": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-load|QoE-Max": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-load|Fixed Utility": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-load|history-use configuration": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-load|context-use configuration": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-load|reference resolver": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-load|shared global state": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-asym|QoE-Max": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-asym|Fixed Utility": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-asym|history-use configuration": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-asym|context-use configuration": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-asym|reference resolver": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ },
+ "S-asym|shared global state": {
+  "compliant": 10000,
+  "boundaries": 10000,
+  "trajectories": 50
+ }
+}

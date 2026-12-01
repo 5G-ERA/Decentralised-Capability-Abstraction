@@ -1,0 +1,5 @@
+20 trajectories with all three arms (exact)
+H1 compliant         mean DCA - raw +0.0072 over 20 (16 +, 3 0, 1 -); one-sided p 2.29e-05 (= 3/131072), Holm 2.29e-05 -> supported
+H1 grounds_verified  mean DCA - raw +0.8684 over 20 (20 +, 0 0, 0 -); one-sided p 9.54e-07 (= 1/1048576), Holm 2.86e-06 -> supported
+H1 reconstructed     mean DCA - raw +0.8802 over 20 (20 +, 0 0, 0 -); one-sided p 9.54e-07 (= 1/1048576), Holm 2.86e-06 -> supported
+H2 Delta2 at adverse AP-decisive: mean +0.0352 over 16 (7 +, 8 0, 1 -; left out 0); one-sided p 0.023438 (= 3/128) -> supported | contrast, non-decisive: mean +0.0324 (16/0/0 +/0/-), two-sided p 0.000031 (= 1/32768)

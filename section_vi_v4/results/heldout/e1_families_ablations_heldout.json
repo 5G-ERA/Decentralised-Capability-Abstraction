@@ -1,0 +1,234 @@
+{
+ "S-base|auth": {
+  "boundaries": 60000,
+  "noncompliant": 310,
+  "grounds_errors": 310,
+  "successor_conflicts": 0,
+  "sets": {
+   "adverse": 1856,
+   "critical": 564,
+   "transient": 2700,
+   "differs_value": 824,
+   "differs_support": 2,
+   "loaded": 0,
+   "lock_span": 824
+  },
+  "label": "-C_auth",
+  "noncompliant_in_adverse": 310,
+  "noncompliant_in_transient": 0,
+  "noncompliant_incumbent_critical": 310,
+  "noncompliant_outside_transient": 310
+ },
+ "S-base|loc": {
+  "boundaries": 60000,
+  "noncompliant": 0,
+  "grounds_errors": 808,
+  "successor_conflicts": 808,
+  "sets": {
+   "adverse": 1868,
+   "critical": 248,
+   "transient": 2700,
+   "differs_value": 808,
+   "differs_support": 4,
+   "loaded": 0,
+   "lock_span": 808
+  },
+  "label": "-C_loc",
+  "succ_in_differs_value": 808,
+  "grounds_or_compliance_in_differs_support": 4,
+  "noncompliant_in_differs_support": 0,
+  "noncompliant_in_loaded": 0,
+  "grounds_in_differs_value": 808
+ },
+ "S-base|successor": {
+  "boundaries": 60000,
+  "noncompliant": 0,
+  "grounds_errors": 0,
+  "successor_conflicts": 412,
+  "sets": {
+   "adverse": 1856,
+   "critical": 254,
+   "transient": 2700,
+   "differs_value": 824,
+   "differs_support": 2,
+   "loaded": 0,
+   "lock_span": 824
+  },
+  "label": "lock not carried",
+  "succ_in_lock_span": 412
+ },
+ "S-dip|auth": {
+  "boundaries": 10000,
+  "noncompliant": 722,
+  "grounds_errors": 722,
+  "successor_conflicts": 0,
+  "sets": {
+   "adverse": 1731,
+   "critical": 897,
+   "transient": 450,
+   "differs_value": 360,
+   "differs_support": 1,
+   "loaded": 0,
+   "lock_span": 360
+  },
+  "label": "-C_auth",
+  "noncompliant_in_adverse": 722,
+  "noncompliant_in_transient": 0,
+  "noncompliant_incumbent_critical": 722,
+  "noncompliant_outside_transient": 722
+ },
+ "S-dip|loc": {
+  "boundaries": 10000,
+  "noncompliant": 0,
+  "grounds_errors": 472,
+  "successor_conflicts": 472,
+  "sets": {
+   "adverse": 1751,
+   "critical": 236,
+   "transient": 450,
+   "differs_value": 472,
+   "differs_support": 0,
+   "loaded": 0,
+   "lock_span": 546
+  },
+  "label": "-C_loc",
+  "succ_in_differs_value": 472,
+  "grounds_or_compliance_in_differs_support": 0,
+  "noncompliant_in_differs_support": 0,
+  "noncompliant_in_loaded": 0,
+  "grounds_in_differs_value": 472
+ },
+ "S-dip|successor": {
+  "boundaries": 10000,
+  "noncompliant": 0,
+  "grounds_errors": 0,
+  "successor_conflicts": 276,
+  "sets": {
+   "adverse": 1725,
+   "critical": 237,
+   "transient": 450,
+   "differs_value": 475,
+   "differs_support": 3,
+   "loaded": 0,
+   "lock_span": 550
+  },
+  "label": "lock not carried",
+  "succ_in_lock_span": 276
+ },
+ "S-load|auth": {
+  "boundaries": 10000,
+  "noncompliant": 391,
+  "grounds_errors": 391,
+  "successor_conflicts": 0,
+  "sets": {
+   "adverse": 641,
+   "critical": 429,
+   "transient": 460,
+   "differs_value": 1010,
+   "differs_support": 368,
+   "loaded": 2343,
+   "lock_span": 236
+  },
+  "label": "-C_auth",
+  "noncompliant_in_adverse": 373,
+  "noncompliant_in_transient": 18,
+  "noncompliant_incumbent_critical": 373,
+  "noncompliant_outside_transient": 373
+ },
+ "S-load|loc": {
+  "boundaries": 10000,
+  "noncompliant": 556,
+  "grounds_errors": 1178,
+  "successor_conflicts": 1178,
+  "sets": {
+   "adverse": 812,
+   "critical": 560,
+   "transient": 474,
+   "differs_value": 1178,
+   "differs_support": 561,
+   "loaded": 2343,
+   "lock_span": 168
+  },
+  "label": "-C_loc",
+  "succ_in_differs_value": 1178,
+  "grounds_or_compliance_in_differs_support": 561,
+  "noncompliant_in_differs_support": 556,
+  "noncompliant_in_loaded": 556,
+  "grounds_in_differs_value": 1178
+ },
+ "S-load|successor": {
+  "boundaries": 10000,
+  "noncompliant": 0,
+  "grounds_errors": 0,
+  "successor_conflicts": 299,
+  "sets": {
+   "adverse": 413,
+   "critical": 145,
+   "transient": 450,
+   "differs_value": 950,
+   "differs_support": 117,
+   "loaded": 2343,
+   "lock_span": 504
+  },
+  "label": "lock not carried",
+  "succ_in_lock_span": 299
+ },
+ "S-asym|auth": {
+  "boundaries": 10000,
+  "noncompliant": 32,
+  "grounds_errors": 32,
+  "successor_conflicts": 0,
+  "sets": {
+   "adverse": 373,
+   "critical": 73,
+   "transient": 450,
+   "differs_value": 148,
+   "differs_support": 0,
+   "loaded": 0,
+   "lock_span": 148
+  },
+  "label": "-C_auth",
+  "noncompliant_in_adverse": 32,
+  "noncompliant_in_transient": 0,
+  "noncompliant_incumbent_critical": 32,
+  "noncompliant_outside_transient": 32
+ },
+ "S-asym|loc": {
+  "boundaries": 10000,
+  "noncompliant": 0,
+  "grounds_errors": 148,
+  "successor_conflicts": 148,
+  "sets": {
+   "adverse": 374,
+   "critical": 41,
+   "transient": 450,
+   "differs_value": 148,
+   "differs_support": 0,
+   "loaded": 0,
+   "lock_span": 148
+  },
+  "label": "-C_loc",
+  "succ_in_differs_value": 148,
+  "grounds_or_compliance_in_differs_support": 0,
+  "noncompliant_in_differs_support": 0,
+  "noncompliant_in_loaded": 0,
+  "grounds_in_differs_value": 148
+ },
+ "S-asym|successor": {
+  "boundaries": 10000,
+  "noncompliant": 0,
+  "grounds_errors": 0,
+  "successor_conflicts": 74,
+  "sets": {
+   "adverse": 373,
+   "critical": 41,
+   "transient": 450,
+   "differs_value": 148,
+   "differs_support": 0,
+   "loaded": 0,
+   "lock_span": 148
+  },
+  "label": "lock not carried",
+  "succ_in_lock_span": 74
+ }
+}

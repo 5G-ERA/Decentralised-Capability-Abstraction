@@ -1,0 +1,78 @@
+{
+ "S-base": {
+  "best": {
+   "resolver": "history-use configuration",
+   "setting_id": "lhs085",
+   "median_shortfall": 0.005288660889457508
+  },
+  "A": {
+   "reference_median_shortfall": 0.011899496057097392,
+   "reasoning_shortfall": 0.0066108351676398835
+  },
+  "B": {
+   "reference_median_shortfall": 0.011899496057097392,
+   "reasoning_shortfall": 0.0066108351676398835
+  },
+  "C": {
+   "reference_median_shortfall": 0.012161632668122868,
+   "reasoning_shortfall": 0.00687297177866536
+  }
+ },
+ "S-dip": {
+  "best": {
+   "resolver": "shared global state",
+   "setting_id": "lhs011",
+   "median_shortfall": 0.005451615613228322
+  },
+  "A": {
+   "reference_median_shortfall": 0.056894764151565635,
+   "reasoning_shortfall": 0.05144314853833731
+  },
+  "B": {
+   "reference_median_shortfall": 0.021963422700203683,
+   "reasoning_shortfall": 0.01651180708697536
+  },
+  "C": {
+   "reference_median_shortfall": 0.018095722902450984,
+   "reasoning_shortfall": 0.012644107289222661
+  }
+ },
+ "S-load": {
+  "best": {
+   "resolver": "Fixed Utility",
+   "setting_id": "window 3, T_K 5.46",
+   "median_shortfall": 0.008763826000264707
+  },
+  "A": {
+   "reference_median_shortfall": 0.014399762209899192,
+   "reasoning_shortfall": 0.0056359362096344845
+  },
+  "B": {
+   "reference_median_shortfall": 0.014111588798501662,
+   "reasoning_shortfall": 0.005347762798236955
+  },
+  "C": {
+   "reference_median_shortfall": 0.014111588798501662,
+   "reasoning_shortfall": 0.005347762798236955
+  }
+ },
+ "S-asym": {
+  "best": {
+   "resolver": "shared global state",
+   "setting_id": "lhs011",
+   "median_shortfall": 0.008056658912919346
+  },
+  "A": {
+   "reference_median_shortfall": 0.019316753562448552,
+   "reasoning_shortfall": 0.011260094649529206
+  },
+  "B": {
+   "reference_median_shortfall": 0.019316753562448552,
+   "reasoning_shortfall": 0.011260094649529206
+  },
+  "C": {
+   "reference_median_shortfall": 0.019160338444839053,
+   "reasoning_shortfall": 0.011103679531919708
+  }
+ }
+}

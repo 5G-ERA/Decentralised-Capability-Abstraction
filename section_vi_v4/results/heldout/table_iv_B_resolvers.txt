@@ -1,0 +1,36 @@
+Table IV, release B, held-out banks: per resolver, compliance; switches and reversals per trajectory (mean); delivered experience (mean)
+== all
+   QoE-Max                      compliant 90000/90000; switches 11.11; reversals 8.52; delivered experience 0.6796
+   Fixed Utility                compliant 90000/90000; switches 5.19; reversals 2.55; delivered experience 0.6840
+   history-use configuration    compliant 90000/90000; switches 3.99; reversals 1.48; delivered experience 0.6770
+   context-use configuration    compliant 90000/90000; switches 1.93; reversals 0.51; delivered experience 0.6776
+   reference resolver           compliant 90000/90000; switches 1.87; reversals 0.50; delivered experience 0.6779
+   shared global state          compliant 90000/90000; switches 11.13; reversals 8.33; delivered experience 0.6802
+== S-base
+   QoE-Max                      compliant 60000/60000; switches 12.69; reversals 10.47; delivered experience 0.6736
+   Fixed Utility                compliant 60000/60000; switches 4.26; reversals 1.96; delivered experience 0.6799
+   history-use configuration    compliant 60000/60000; switches 3.13; reversals 0.98; delivered experience 0.6734
+   context-use configuration    compliant 60000/60000; switches 1.05; reversals 0.01; delivered experience 0.6746
+   reference resolver           compliant 60000/60000; switches 1.00; reversals 0.00; delivered experience 0.6748
+   shared global state          compliant 60000/60000; switches 12.65; reversals 10.24; delivered experience 0.6734
+== S-dip
+   QoE-Max                      compliant 10000/10000; switches 5.44; reversals 1.86; delivered experience 0.7203
+   Fixed Utility                compliant 10000/10000; switches 5.36; reversals 1.88; delivered experience 0.7213
+   history-use configuration    compliant 10000/10000; switches 5.44; reversals 1.86; delivered experience 0.7140
+   context-use configuration    compliant 10000/10000; switches 5.56; reversals 1.76; delivered experience 0.7092
+   reference resolver           compliant 10000/10000; switches 5.56; reversals 1.76; delivered experience 0.7092
+   shared global state          compliant 10000/10000; switches 5.36; reversals 2.14; delivered experience 0.7250
+== S-load
+   QoE-Max                      compliant 10000/10000; switches 11.30; reversals 7.74; delivered experience 0.6334
+   Fixed Utility                compliant 10000/10000; switches 10.86; reversals 7.24; delivered experience 0.6328
+   history-use configuration    compliant 10000/10000; switches 7.48; reversals 4.22; delivered experience 0.6266
+   context-use configuration    compliant 10000/10000; switches 4.34; reversals 2.72; delivered experience 0.6288
+   reference resolver           compliant 10000/10000; switches 4.22; reversals 2.70; delivered experience 0.6291
+   shared global state          compliant 10000/10000; switches 13.12; reversals 8.58; delivered experience 0.6323
+== S-asym
+   QoE-Max                      compliant 10000/10000; switches 7.12; reversals 4.28; delivered experience 0.7210
+   Fixed Utility                compliant 10000/10000; switches 4.96; reversals 2.10; delivered experience 0.7230
+   history-use configuration    compliant 10000/10000; switches 4.24; reversals 1.40; delivered experience 0.7123
+   context-use configuration    compliant 10000/10000; switches 1.20; reversals 0.02; delivered experience 0.7126
+   reference resolver           compliant 10000/10000; switches 1.04; reversals 0.00; delivered experience 0.7134
+   shared global state          compliant 10000/10000; switches 5.80; reversals 2.86; delivered experience 0.7244

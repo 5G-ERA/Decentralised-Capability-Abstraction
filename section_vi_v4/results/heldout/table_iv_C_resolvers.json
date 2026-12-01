@@ -1,0 +1,253 @@
+{
+ "S-base|QoE-Max": {
+  "trajectories": 300,
+  "compliant": 60000,
+  "boundaries": 60000,
+  "switches_mean": 12.686666666666667,
+  "reversals_mean": 10.466666666666667,
+  "experience_mean": 0.6735649767529601
+ },
+ "S-base|Fixed Utility": {
+  "trajectories": 300,
+  "compliant": 60000,
+  "boundaries": 60000,
+  "switches_mean": 4.26,
+  "reversals_mean": 1.96,
+  "experience_mean": 0.6798568110150628
+ },
+ "S-base|history-use configuration": {
+  "trajectories": 300,
+  "compliant": 60000,
+  "boundaries": 60000,
+  "switches_mean": 12.893333333333333,
+  "reversals_mean": 10.706666666666667,
+  "experience_mean": 0.6732314387236591
+ },
+ "S-base|context-use configuration": {
+  "trajectories": 300,
+  "compliant": 60000,
+  "boundaries": 60000,
+  "switches_mean": 1.52,
+  "reversals_mean": 0.07666666666666666,
+  "experience_mean": 0.674121655826641
+ },
+ "S-base|reference resolver": {
+  "trajectories": 300,
+  "compliant": 60000,
+  "boundaries": 60000,
+  "switches_mean": 1.3733333333333333,
+  "reversals_mean": 0.07333333333333333,
+  "experience_mean": 0.6744419111682163
+ },
+ "S-base|shared global state": {
+  "trajectories": 300,
+  "compliant": 60000,
+  "boundaries": 60000,
+  "switches_mean": 12.576666666666666,
+  "reversals_mean": 10.193333333333333,
+  "experience_mean": 0.6734344367821091
+ },
+ "S-dip|QoE-Max": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 5.44,
+  "reversals_mean": 1.86,
+  "experience_mean": 0.7202952989054268
+ },
+ "S-dip|Fixed Utility": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 5.36,
+  "reversals_mean": 1.88,
+  "experience_mean": 0.7212946698175184
+ },
+ "S-dip|history-use configuration": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 5.24,
+  "reversals_mean": 2.14,
+  "experience_mean": 0.7252933203849657
+ },
+ "S-dip|context-use configuration": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 5.48,
+  "reversals_mean": 1.72,
+  "experience_mean": 0.7131993081240369
+ },
+ "S-dip|reference resolver": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 5.48,
+  "reversals_mean": 1.72,
+  "experience_mean": 0.7131993081240369
+ },
+ "S-dip|shared global state": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 5.36,
+  "reversals_mean": 2.14,
+  "experience_mean": 0.7248984024410512
+ },
+ "S-load|QoE-Max": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 11.3,
+  "reversals_mean": 7.74,
+  "experience_mean": 0.6333924376837421
+ },
+ "S-load|Fixed Utility": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 10.86,
+  "reversals_mean": 7.24,
+  "experience_mean": 0.6327982193075822
+ },
+ "S-load|history-use configuration": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 11.12,
+  "reversals_mean": 7.6,
+  "experience_mean": 0.6330018986231944
+ },
+ "S-load|context-use configuration": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 5.44,
+  "reversals_mean": 3.22,
+  "experience_mean": 0.6281625396294017
+ },
+ "S-load|reference resolver": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 5.28,
+  "reversals_mean": 3.16,
+  "experience_mean": 0.6282313473013176
+ },
+ "S-load|shared global state": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 12.98,
+  "reversals_mean": 8.46,
+  "experience_mean": 0.6323039278951571
+ },
+ "S-asym|QoE-Max": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 7.12,
+  "reversals_mean": 4.28,
+  "experience_mean": 0.7209915257293384
+ },
+ "S-asym|Fixed Utility": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 4.96,
+  "reversals_mean": 2.1,
+  "experience_mean": 0.7230493305343424
+ },
+ "S-asym|history-use configuration": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 19.12,
+  "reversals_mean": 17.38,
+  "experience_mean": 0.6956117707292058
+ },
+ "S-asym|context-use configuration": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 1.68,
+  "reversals_mean": 0.14,
+  "experience_mean": 0.7126471827106424
+ },
+ "S-asym|reference resolver": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 1.48,
+  "reversals_mean": 0.12,
+  "experience_mean": 0.7130711135953245
+ },
+ "S-asym|shared global state": {
+  "trajectories": 50,
+  "compliant": 10000,
+  "boundaries": 10000,
+  "switches_mean": 5.64,
+  "reversals_mean": 2.68,
+  "experience_mean": 0.7246134069091039
+ },
+ "all|QoE-Max": {
+  "trajectories": 450,
+  "compliant": 90000,
+  "boundaries": 90000,
+  "switches_mean": 11.108888888888888,
+  "reversals_mean": 8.52,
+  "experience_mean": 0.6795632358706964
+ },
+ "all|Fixed Utility": {
+  "trajectories": 450,
+  "compliant": 90000,
+  "boundaries": 90000,
+  "switches_mean": 5.193333333333333,
+  "reversals_mean": 2.5533333333333332,
+  "experience_mean": 0.6840314539722022
+ },
+ "all|history-use configuration": {
+  "trajectories": 450,
+  "compliant": 90000,
+  "boundaries": 90000,
+  "switches_mean": 12.537777777777778,
+  "reversals_mean": 10.151111111111112,
+  "experience_mean": 0.6770328468977023
+ },
+ "all|context-use configuration": {
+  "trajectories": 450,
+  "compliant": 90000,
+  "boundaries": 90000,
+  "switches_mean": 2.4133333333333336,
+  "reversals_mean": 0.6155555555555555,
+  "experience_mean": 0.6776376628248808
+ },
+ "all|reference resolver": {
+  "trajectories": 450,
+  "compliant": 90000,
+  "boundaries": 90000,
+  "switches_mean": 2.2755555555555556,
+  "reversals_mean": 0.6044444444444445,
+  "experience_mean": 0.6779059151144418
+ },
+ "all|shared global state": {
+  "trajectories": 450,
+  "compliant": 90000,
+  "boundaries": 90000,
+  "switches_mean": 11.04888888888889,
+  "reversals_mean": 8.27111111111111,
+  "experience_mean": 0.6802691508819964
+ },
+ "_meta": {
+  "script_sha256": "1e3ea07052d17c1d38bfd46a66eb4b28b7c9f2ffd65efdb88fddbfc6c78812bc",
+  "gate": "open",
+  "release": {
+   "T_R": 2,
+   "half_life": 6.7,
+   "eps_sw": 0.028,
+   "T_K": 6.9,
+   "p_next": 0.26
+  }
+ }
+}

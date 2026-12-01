@@ -1,0 +1,5 @@
+best in family (chosen on development data), evaluated without reselection
+   S-base  grounding shortfall (best: history-use configuration at lhs085) 0.0053; A: reference 0.0119, reasoning shortfall +0.0066; B: reference 0.0119, reasoning shortfall +0.0066; C: reference 0.0122, reasoning shortfall +0.0069
+   S-dip   grounding shortfall (best: shared global state at lhs011) 0.0055; A: reference 0.0569, reasoning shortfall +0.0514; B: reference 0.0220, reasoning shortfall +0.0165; C: reference 0.0181, reasoning shortfall +0.0126
+   S-load  grounding shortfall (best: Fixed Utility at window 3, T_K 5.46) 0.0088; A: reference 0.0144, reasoning shortfall +0.0056; B: reference 0.0141, reasoning shortfall +0.0053; C: reference 0.0141, reasoning shortfall +0.0053
+   S-asym  grounding shortfall (best: shared global state at lhs011) 0.0081; A: reference 0.0193, reasoning shortfall +0.0113; B: reference 0.0193, reasoning shortfall +0.0113; C: reference 0.0192, reasoning shortfall +0.0111

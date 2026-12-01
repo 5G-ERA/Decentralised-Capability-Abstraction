@@ -1,8 +1,8 @@
 {
- "commit": null,
+ "commit": "dfa1d16d33010b2db74b13aa1737912818ac12d6",
  "tag": "dca-v2.3-freeze",
- "tag_commit": null,
- "gate": "not inside a git work tree",
+ "tag_commit": "dfa1d16d33010b2db74b13aa1737912818ac12d6",
+ "gate": "open",
  "release_C": {
   "setting": {
    "T_R": 2,
@@ -155,5 +155,62 @@
   "S-load": "9350-9374 (20 s), 9375-9399 (40 s)",
   "S-dip": "9400-9424 (20 s), 9425-9449 (40 s)"
  },
- "held_out_selection": "the first eligible seeds of each bank, in order (e2_heldout_selection.py --held-out), computed once the gate is open and before any run; appended to this record"
+ "held_out_selection": "the first eligible seeds of each bank, in order (e2_heldout_selection.py --held-out), computed once the gate is open and before any run; appended to this record",
+ "held_out_selected": {
+  "S-dip": {
+   "selected": [
+    9400,
+    9401,
+    9402,
+    9403,
+    9425,
+    9426,
+    9427,
+    9428
+   ],
+   "replicate": [
+    9400,
+    9425
+   ],
+   "magentic": 9400,
+   "not_eligible": []
+  },
+  "S-load": {
+   "selected": [
+    9350,
+    9351,
+    9352,
+    9353,
+    9375,
+    9376,
+    9377,
+    9378
+   ],
+   "replicate": [
+    9350,
+    9375
+   ],
+   "magentic": 9350,
+   "not_eligible": []
+  },
+  "S-asym": {
+   "selected": [
+    9300,
+    9325
+   ],
+   "replicate": [],
+   "magentic": null,
+   "not_eligible": []
+  },
+  "S-base": {
+   "selected": [
+    9000,
+    9200
+   ],
+   "replicate": [],
+   "magentic": null,
+   "not_eligible": []
+  },
+  "computed": "at the open gate, before any run"
+ }
 }

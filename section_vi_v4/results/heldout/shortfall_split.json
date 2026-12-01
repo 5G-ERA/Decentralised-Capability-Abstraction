@@ -1,0 +1,365 @@
+{
+ "S-base|A|QoE-Max": {
+  "median_shortfall": 0.008329525109169678,
+  "reasoning_shortfall": 0.0030408642197121694,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|A|Fixed Utility": {
+  "median_shortfall": 0.005262197840899152,
+  "reasoning_shortfall": -2.6463048558356128e-05,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|A|history-use configuration": {
+  "median_shortfall": 0.011899496057097392,
+  "reasoning_shortfall": 0.0066108351676398835,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|A|context-use configuration": {
+  "median_shortfall": 0.011899496057097392,
+  "reasoning_shortfall": 0.0066108351676398835,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|A|reference resolver": {
+  "median_shortfall": 0.011899496057097392,
+  "reasoning_shortfall": 0.0066108351676398835,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|A|shared global state": {
+  "median_shortfall": 0.008290100191132632,
+  "reasoning_shortfall": 0.003001439301675124,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|B|QoE-Max": {
+  "median_shortfall": 0.008329525109169678,
+  "reasoning_shortfall": 0.0030408642197121694,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|B|Fixed Utility": {
+  "median_shortfall": 0.005262197840899152,
+  "reasoning_shortfall": -2.6463048558356128e-05,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|B|history-use configuration": {
+  "median_shortfall": 0.012343221815335537,
+  "reasoning_shortfall": 0.007054560925878028,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|B|context-use configuration": {
+  "median_shortfall": 0.011748403506511573,
+  "reasoning_shortfall": 0.006459742617054065,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|B|reference resolver": {
+  "median_shortfall": 0.011899496057097392,
+  "reasoning_shortfall": 0.0066108351676398835,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|B|shared global state": {
+  "median_shortfall": 0.007954261163376386,
+  "reasoning_shortfall": 0.0026656002739188778,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|C|QoE-Max": {
+  "median_shortfall": 0.008329525109169678,
+  "reasoning_shortfall": 0.0030408642197121694,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|C|Fixed Utility": {
+  "median_shortfall": 0.005262197840899152,
+  "reasoning_shortfall": -2.6463048558356128e-05,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|C|history-use configuration": {
+  "median_shortfall": 0.008044684317025985,
+  "reasoning_shortfall": 0.002756023427568477,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|C|context-use configuration": {
+  "median_shortfall": 0.012230900903744735,
+  "reasoning_shortfall": 0.0069422400142872265,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|C|reference resolver": {
+  "median_shortfall": 0.012161632668122868,
+  "reasoning_shortfall": 0.00687297177866536,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-base|C|shared global state": {
+  "median_shortfall": 0.00811127220860619,
+  "reasoning_shortfall": 0.0028226113191486824,
+  "grounding_shortfall": 0.005288660889457508
+ },
+ "S-dip|A|QoE-Max": {
+  "median_shortfall": 0.011232260336452471,
+  "reasoning_shortfall": 0.005780644723224149,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|A|Fixed Utility": {
+  "median_shortfall": 0.0104212122198446,
+  "reasoning_shortfall": 0.004969596606616278,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|A|history-use configuration": {
+  "median_shortfall": 0.016422363295797382,
+  "reasoning_shortfall": 0.01097074768256906,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|A|context-use configuration": {
+  "median_shortfall": 0.056894764151565635,
+  "reasoning_shortfall": 0.05144314853833731,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|A|reference resolver": {
+  "median_shortfall": 0.056894764151565635,
+  "reasoning_shortfall": 0.05144314853833731,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|A|shared global state": {
+  "median_shortfall": 0.005173902336082115,
+  "reasoning_shortfall": -0.00027771327714620764,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|B|QoE-Max": {
+  "median_shortfall": 0.011232260336452471,
+  "reasoning_shortfall": 0.005780644723224149,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|B|Fixed Utility": {
+  "median_shortfall": 0.0104212122198446,
+  "reasoning_shortfall": 0.004969596606616278,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|B|history-use configuration": {
+  "median_shortfall": 0.016832879069104856,
+  "reasoning_shortfall": 0.011381263455876534,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|B|context-use configuration": {
+  "median_shortfall": 0.021963422700203683,
+  "reasoning_shortfall": 0.01651180708697536,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|B|reference resolver": {
+  "median_shortfall": 0.021963422700203683,
+  "reasoning_shortfall": 0.01651180708697536,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|B|shared global state": {
+  "median_shortfall": 0.005451615613228322,
+  "reasoning_shortfall": 0.0,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|C|QoE-Max": {
+  "median_shortfall": 0.011232260336452471,
+  "reasoning_shortfall": 0.005780644723224149,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|C|Fixed Utility": {
+  "median_shortfall": 0.0104212122198446,
+  "reasoning_shortfall": 0.004969596606616278,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|C|history-use configuration": {
+  "median_shortfall": 0.006146431648802797,
+  "reasoning_shortfall": 0.0006948160355744748,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|C|context-use configuration": {
+  "median_shortfall": 0.018095722902450984,
+  "reasoning_shortfall": 0.012644107289222661,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|C|reference resolver": {
+  "median_shortfall": 0.018095722902450984,
+  "reasoning_shortfall": 0.012644107289222661,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-dip|C|shared global state": {
+  "median_shortfall": 0.005480493263061659,
+  "reasoning_shortfall": 2.8877649833336516e-05,
+  "grounding_shortfall": 0.005451615613228322
+ },
+ "S-load|A|QoE-Max": {
+  "median_shortfall": 0.009970438138300952,
+  "reasoning_shortfall": 0.001206612138036245,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|A|Fixed Utility": {
+  "median_shortfall": 0.009662760993572161,
+  "reasoning_shortfall": 0.0008989349933074542,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|A|history-use configuration": {
+  "median_shortfall": 0.013704413800743553,
+  "reasoning_shortfall": 0.004940587800478846,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|A|context-use configuration": {
+  "median_shortfall": 0.014399762209899192,
+  "reasoning_shortfall": 0.0056359362096344845,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|A|reference resolver": {
+  "median_shortfall": 0.014399762209899192,
+  "reasoning_shortfall": 0.0056359362096344845,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|A|shared global state": {
+  "median_shortfall": 0.009570757611570557,
+  "reasoning_shortfall": 0.00080693161130585,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|B|QoE-Max": {
+  "median_shortfall": 0.009970438138300952,
+  "reasoning_shortfall": 0.001206612138036245,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|B|Fixed Utility": {
+  "median_shortfall": 0.009662760993572161,
+  "reasoning_shortfall": 0.0008989349933074542,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|B|history-use configuration": {
+  "median_shortfall": 0.017042279856242737,
+  "reasoning_shortfall": 0.00827845385597803,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|B|context-use configuration": {
+  "median_shortfall": 0.014399762209899192,
+  "reasoning_shortfall": 0.0056359362096344845,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|B|reference resolver": {
+  "median_shortfall": 0.014111588798501662,
+  "reasoning_shortfall": 0.005347762798236955,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|B|shared global state": {
+  "median_shortfall": 0.0096944662161067,
+  "reasoning_shortfall": 0.0009306402158419935,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|C|QoE-Max": {
+  "median_shortfall": 0.009970438138300952,
+  "reasoning_shortfall": 0.001206612138036245,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|C|Fixed Utility": {
+  "median_shortfall": 0.009662760993572161,
+  "reasoning_shortfall": 0.0008989349933074542,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|C|history-use configuration": {
+  "median_shortfall": 0.009524403883237886,
+  "reasoning_shortfall": 0.0007605778829731791,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|C|context-use configuration": {
+  "median_shortfall": 0.014399762209899192,
+  "reasoning_shortfall": 0.0056359362096344845,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|C|reference resolver": {
+  "median_shortfall": 0.014111588798501662,
+  "reasoning_shortfall": 0.005347762798236955,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-load|C|shared global state": {
+  "median_shortfall": 0.009518412395354447,
+  "reasoning_shortfall": 0.0007545863950897402,
+  "grounding_shortfall": 0.008763826000264707
+ },
+ "S-asym|A|QoE-Max": {
+  "median_shortfall": 0.012651798008705473,
+  "reasoning_shortfall": 0.004595139095786127,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|A|Fixed Utility": {
+  "median_shortfall": 0.00940907010220926,
+  "reasoning_shortfall": 0.0013524111892899149,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|A|history-use configuration": {
+  "median_shortfall": 0.019316753562448552,
+  "reasoning_shortfall": 0.011260094649529206,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|A|context-use configuration": {
+  "median_shortfall": 0.019316753562448552,
+  "reasoning_shortfall": 0.011260094649529206,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|A|reference resolver": {
+  "median_shortfall": 0.019316753562448552,
+  "reasoning_shortfall": 0.011260094649529206,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|A|shared global state": {
+  "median_shortfall": 0.007710410214386565,
+  "reasoning_shortfall": -0.0003462486985327806,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|B|QoE-Max": {
+  "median_shortfall": 0.012651798008705473,
+  "reasoning_shortfall": 0.004595139095786127,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|B|Fixed Utility": {
+  "median_shortfall": 0.00940907010220926,
+  "reasoning_shortfall": 0.0013524111892899149,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|B|history-use configuration": {
+  "median_shortfall": 0.018531463262725367,
+  "reasoning_shortfall": 0.010474804349806022,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|B|context-use configuration": {
+  "median_shortfall": 0.019316753562448552,
+  "reasoning_shortfall": 0.011260094649529206,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|B|reference resolver": {
+  "median_shortfall": 0.019316753562448552,
+  "reasoning_shortfall": 0.011260094649529206,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|B|shared global state": {
+  "median_shortfall": 0.008056658912919346,
+  "reasoning_shortfall": 0.0,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|C|QoE-Max": {
+  "median_shortfall": 0.012651798008705473,
+  "reasoning_shortfall": 0.004595139095786127,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|C|Fixed Utility": {
+  "median_shortfall": 0.00940907010220926,
+  "reasoning_shortfall": 0.0013524111892899149,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|C|history-use configuration": {
+  "median_shortfall": 0.03869640684050618,
+  "reasoning_shortfall": 0.030639747927586836,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|C|context-use configuration": {
+  "median_shortfall": 0.019535616705026515,
+  "reasoning_shortfall": 0.01147895779210717,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|C|reference resolver": {
+  "median_shortfall": 0.019160338444839053,
+  "reasoning_shortfall": 0.011103679531919708,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "S-asym|C|shared global state": {
+  "median_shortfall": 0.008056658912919346,
+  "reasoning_shortfall": 0.0,
+  "grounding_shortfall": 0.008056658912919346
+ },
+ "_meta": {
+  "script_sha256": "4482235e8454185c9a8920f4b9981f91891841578c2a08eb557d4143a12c1c23"
+ }
+}

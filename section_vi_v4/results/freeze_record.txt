@@ -1,4 +1,4 @@
-commit: none: not yet committed; tag dca-v2.3-freeze: none; gate: not inside a git work tree
+commit: dfa1d16d33010b2db74b13aa1737912818ac12d6; tag dca-v2.3-freeze: dfa1d16d33010b2db74b13aa1737912818ac12d6; gate: open
 release C: {"T_R": 2, "half_life": 6.7, "eps_sw": 0.028, "T_K": 6.9, "p_next": 0.26}; parameters sha256 f87abcded97e7a05e7dd7c5d0720fa4d94df2a5dd7fd515378502141671b7892
 releases A and B: A {"T_R": 6, "half_life": 4.265024281798726, "eps_sw": 0.1, "T_K": 4.0, "p_next": 0.3}; B {"T_R": 7, "half_life": 5.056511411498674, "eps_sw": 0.06560066519889617, "T_K": 7.292503358205655, "p_next": 0.16188813639578079}
 best in family (development, S1 section 24): S-base history-use configuration at lhs085 (0.0052); S-dip shared global state at lhs011 (0.0050); S-load Fixed Utility at window 3, T_K 5.46 (0.0082); S-asym shared global state at lhs011 (0.0079)
@@ -11,3 +11,4 @@ estimation: h2_estimate.py 1f0f60755f518b70, e2_tests.py 402f9414629b68e0, e2_re
 runners: edca_core.py 979c04c27bdca08c, scenarios.py eb7eded519fd45f0, param_study.py ff732905d76e3141, e1_families.py 5f7ec17221ce7fa7, e2_arms.py b82568a64c951f7b, e2_bedrock.py 1dd1d721f9dcbe76, e2_magentic_run.py 64d4b2b2f19df074, heldout_gate.py e2a3006b2c719914, launch_heldout.py 2350b6a7733eab64
 model: moonshotai.kimi-k2.5; framework: {'agent-framework-core': '1.26.0', 'agent-framework-orchestrations': '1.4.2', 'agent-framework-openai': '1.18.2'}; harness e2-arms-v2.5-2026-12-01
 held-out banks: S-base 9000-9099 (20 s), 9100-9199 (4 s), 9200-9299 (40 s); S-asym 9300-9324 (20 s), 9325-9349 (40 s); S-load 9350-9374 (20 s), 9375-9399 (40 s); S-dip 9400-9424 (20 s), 9425-9449 (40 s)
+held-out selection (at the open gate, before any run): S-dip [9400, 9401, 9402, 9403, 9425, 9426, 9427, 9428] replicate [9400, 9425] Magentic 9400; S-load [9350, 9351, 9352, 9353, 9375, 9376, 9377, 9378] replicate [9350, 9375] Magentic 9350; S-asym [9300, 9325] replicate [] Magentic None; S-base [9000, 9200] replicate [] Magentic None

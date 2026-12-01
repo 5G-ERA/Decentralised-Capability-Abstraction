@@ -1,0 +1,5 @@
+gate invariance at release C: compliant boundaries / boundaries, per resolver and family
+   S-base  QoE-Max 60000/60000; Fixed Utility 60000/60000; history-use configuration 60000/60000; context-use configuration 60000/60000; reference resolver 60000/60000; shared global state 60000/60000
+   S-dip   QoE-Max 10000/10000; Fixed Utility 10000/10000; history-use configuration 10000/10000; context-use configuration 10000/10000; reference resolver 10000/10000; shared global state 10000/10000
+   S-load  QoE-Max 10000/10000; Fixed Utility 10000/10000; history-use configuration 10000/10000; context-use configuration 10000/10000; reference resolver 10000/10000; shared global state 10000/10000
+   S-asym  QoE-Max 10000/10000; Fixed Utility 10000/10000; history-use configuration 10000/10000; context-use configuration 10000/10000; reference resolver 10000/10000; shared global state 10000/10000

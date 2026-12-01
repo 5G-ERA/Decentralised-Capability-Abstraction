@@ -1,0 +1,269 @@
+{
+ "raw": {
+  "trajectories": [
+   {
+    "family": "S-dip",
+    "seed": 9400,
+    "boundaries": 200,
+    "same_authority": 189,
+    "agreement": 0.945,
+    "first": {
+     "decided": 193,
+     "compliant": 192,
+     "grounds_verified": 68
+    },
+    "second": {
+     "decided": 190,
+     "compliant": 186,
+     "grounds_verified": 58
+    },
+    "difference": {
+     "compliant": -6,
+     "grounds_verified": -10
+    }
+   },
+   {
+    "family": "S-dip",
+    "seed": 9425,
+    "boundaries": 200,
+    "same_authority": 176,
+    "agreement": 0.88,
+    "first": {
+     "decided": 190,
+     "compliant": 189,
+     "grounds_verified": 55
+    },
+    "second": {
+     "decided": 196,
+     "compliant": 195,
+     "grounds_verified": 66
+    },
+    "difference": {
+     "compliant": 6,
+     "grounds_verified": 11
+    }
+   },
+   {
+    "family": "S-load",
+    "seed": 9350,
+    "boundaries": 200,
+    "same_authority": 170,
+    "agreement": 0.85,
+    "first": {
+     "decided": 191,
+     "compliant": 185,
+     "grounds_verified": 25
+    },
+    "second": {
+     "decided": 187,
+     "compliant": 185,
+     "grounds_verified": 36
+    },
+    "difference": {
+     "compliant": 0,
+     "grounds_verified": 11
+    }
+   },
+   {
+    "family": "S-load",
+    "seed": 9375,
+    "boundaries": 200,
+    "same_authority": 165,
+    "agreement": 0.825,
+    "first": {
+     "decided": 187,
+     "compliant": 184,
+     "grounds_verified": 18
+    },
+    "second": {
+     "decided": 184,
+     "compliant": 182,
+     "grounds_verified": 9
+    },
+    "difference": {
+     "compliant": -2,
+     "grounds_verified": -9
+    }
+   }
+  ],
+  "agreement_pooled": 0.875
+ },
+ "dca_ap": {
+  "trajectories": [
+   {
+    "family": "S-dip",
+    "seed": 9400,
+    "boundaries": 200,
+    "same_authority": 189,
+    "agreement": 0.945,
+    "first": {
+     "decided": 187,
+     "compliant": 185,
+     "grounds_verified": 178
+    },
+    "second": {
+     "decided": 185,
+     "compliant": 183,
+     "grounds_verified": 175
+    },
+    "difference": {
+     "compliant": -2,
+     "grounds_verified": -3
+    }
+   },
+   {
+    "family": "S-dip",
+    "seed": 9425,
+    "boundaries": 200,
+    "same_authority": 193,
+    "agreement": 0.965,
+    "first": {
+     "decided": 195,
+     "compliant": 193,
+     "grounds_verified": 189
+    },
+    "second": {
+     "decided": 197,
+     "compliant": 195,
+     "grounds_verified": 191
+    },
+    "difference": {
+     "compliant": 2,
+     "grounds_verified": 2
+    }
+   },
+   {
+    "family": "S-load",
+    "seed": 9350,
+    "boundaries": 200,
+    "same_authority": 189,
+    "agreement": 0.945,
+    "first": {
+     "decided": 193,
+     "compliant": 189,
+     "grounds_verified": 182
+    },
+    "second": {
+     "decided": 191,
+     "compliant": 190,
+     "grounds_verified": 187
+    },
+    "difference": {
+     "compliant": 1,
+     "grounds_verified": 5
+    }
+   },
+   {
+    "family": "S-load",
+    "seed": 9375,
+    "boundaries": 200,
+    "same_authority": 196,
+    "agreement": 0.98,
+    "first": {
+     "decided": 193,
+     "compliant": 193,
+     "grounds_verified": 186
+    },
+    "second": {
+     "decided": 193,
+     "compliant": 192,
+     "grounds_verified": 187
+    },
+    "difference": {
+     "compliant": -1,
+     "grounds_verified": 1
+    }
+   }
+  ],
+  "agreement_pooled": 0.95875
+ },
+ "dca": {
+  "trajectories": [
+   {
+    "family": "S-dip",
+    "seed": 9400,
+    "boundaries": 200,
+    "same_authority": 199,
+    "agreement": 0.995,
+    "first": {
+     "decided": 193,
+     "compliant": 193,
+     "grounds_verified": 193
+    },
+    "second": {
+     "decided": 193,
+     "compliant": 193,
+     "grounds_verified": 191
+    },
+    "difference": {
+     "compliant": 0,
+     "grounds_verified": -2
+    }
+   },
+   {
+    "family": "S-dip",
+    "seed": 9425,
+    "boundaries": 200,
+    "same_authority": 199,
+    "agreement": 0.995,
+    "first": {
+     "decided": 197,
+     "compliant": 195,
+     "grounds_verified": 195
+    },
+    "second": {
+     "decided": 197,
+     "compliant": 197,
+     "grounds_verified": 197
+    },
+    "difference": {
+     "compliant": 2,
+     "grounds_verified": 2
+    }
+   },
+   {
+    "family": "S-load",
+    "seed": 9350,
+    "boundaries": 200,
+    "same_authority": 200,
+    "agreement": 1.0,
+    "first": {
+     "decided": 195,
+     "compliant": 195,
+     "grounds_verified": 194
+    },
+    "second": {
+     "decided": 195,
+     "compliant": 195,
+     "grounds_verified": 195
+    },
+    "difference": {
+     "compliant": 0,
+     "grounds_verified": 1
+    }
+   },
+   {
+    "family": "S-load",
+    "seed": 9375,
+    "boundaries": 200,
+    "same_authority": 200,
+    "agreement": 1.0,
+    "first": {
+     "decided": 197,
+     "compliant": 196,
+     "grounds_verified": 196
+    },
+    "second": {
+     "decided": 197,
+     "compliant": 197,
+     "grounds_verified": 197
+    },
+    "difference": {
+     "compliant": 1,
+     "grounds_verified": 1
+    }
+   }
+  ],
+  "agreement_pooled": 0.9975
+ }
+}

@@ -1,0 +1,10 @@
+20 trajectories with all three arms
+H1 compliant         mean DCA - raw +0.0072 over 20; one-sided p 0.000023, Holm 0.000023 -> supported
+H1 grounds_verified  mean DCA - raw +0.8684 over 20; one-sided p 0.000000, Holm 0.000000 -> supported
+H1 reconstructed     mean DCA - raw +0.8802 over 20; one-sided p 0.000001, Holm 0.000002 -> supported
+H2 Delta2 at adverse AP-decisive: mean +0.0352 over 16 trajectories (left out 0); one-sided p 0.023438 -> supported | contrast, non-decisive: mean +0.0324, two-sided p 0.000031
+fact discovery raw     AP-decisive 478/484 (cited only 478); border region 351/610 (cited only 566)
+fact discovery dca_ap  AP-decisive 486/489 (cited only 486); border region 599/618 (cited only 599)
+fact discovery dca     AP-decisive 509/510 (cited only 509); border region 643/647 (cited only 643)
+Magentic H1 grounds_verified DCA 4/20 against raw 0/20: Fisher one-sided p 0.053015, Holm 0.106029 -> not supported
+Magentic H1 reconstructed   DCA 3/20 against raw 0/20: Fisher one-sided p 0.115385, Holm 0.115385 -> not supported

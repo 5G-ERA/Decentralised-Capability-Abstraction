@@ -1,0 +1,81 @@
+{
+ "trajectories": [
+  "S-asym:9300",
+  "S-asym:9325",
+  "S-base:9000",
+  "S-base:9200",
+  "S-dip:9400",
+  "S-dip:9401",
+  "S-dip:9402",
+  "S-dip:9403",
+  "S-dip:9425",
+  "S-dip:9426",
+  "S-dip:9427",
+  "S-dip:9428",
+  "S-load:9350",
+  "S-load:9351",
+  "S-load:9352",
+  "S-load:9353",
+  "S-load:9375",
+  "S-load:9376",
+  "S-load:9377",
+  "S-load:9378"
+ ],
+ "H1": {
+  "compliant": {
+   "mean_difference": 0.0072172822938307325,
+   "p": 2.288818359375e-05,
+   "p_fraction": "3/131072",
+   "n": 20,
+   "positive": 16,
+   "zero": 3,
+   "negative": 1,
+   "p_holm": 2.288818359375e-05,
+   "reject": true
+  },
+  "grounds_verified": {
+   "mean_difference": 0.8683899609689529,
+   "p": 9.5367431640625e-07,
+   "p_fraction": "1/1048576",
+   "n": 20,
+   "positive": 20,
+   "zero": 0,
+   "negative": 0,
+   "p_holm": 2.86102294921875e-06,
+   "reject": true
+  },
+  "reconstructed": {
+   "mean_difference": 0.8802293474230358,
+   "p": 9.5367431640625e-07,
+   "p_fraction": "1/1048576",
+   "n": 20,
+   "positive": 20,
+   "zero": 0,
+   "negative": 0,
+   "p_holm": 2.86102294921875e-06,
+   "reject": true
+  }
+ },
+ "H2": {
+  "mean": 0.03518477493580549,
+  "p_one_sided": 0.0234375,
+  "p_fraction": "3/128",
+  "reject": true,
+  "left_out": [],
+  "signs": [
+   7,
+   8,
+   1
+  ],
+  "contrast_non_decisive": {
+   "mean": 0.03244598560695844,
+   "p_two_sided": 3.0517578125e-05,
+   "p_fraction": "1/32768",
+   "signs": [
+    16,
+    0,
+    0
+   ]
+  }
+ }
+}

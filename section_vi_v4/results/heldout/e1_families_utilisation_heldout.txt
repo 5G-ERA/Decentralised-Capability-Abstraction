@@ -1,0 +1,42 @@
+== release A: window 6 s, half-life 4.27 s, margin 0.1000, T_K 4.00 s, p_next 0.300
+   S-base  compliance 60000/60000; reconstruction 60000/60000; preference transfers per trajectory 0.00; S_cal per episode 0/2730 = 0.000 (one-step 0/8364 = 0.000); S_loc per episode 0/0 (one-step 0/0); incumbent-critical median 1.0; reference median shortfall 0.0119
+           history-use: authority differs in 0/300 trajectories, median shortfall 0.0119 (difference +0.0000, 95 % [+0.0000, +0.0000]) -> does not separate
+           context-use: authority differs in 0/300 trajectories, median shortfall 0.0119 (difference +0.0000, 95 % [+0.0000, +0.0000]) -> does not separate
+   S-dip   compliance 10000/10000; reconstruction 10000/10000; preference transfers per trajectory 0.88; S_cal per episode 13/252 = 0.052 (one-step 15/719 = 0.021); S_loc per episode 0/0 (one-step 0/0); incumbent-critical median 1.5; reference median shortfall 0.0569
+           history-use: authority differs in 42/50 trajectories, median shortfall 0.0164 (difference -0.0405, 95 % [-0.0442, -0.0172]) -> separates
+           context-use: authority differs in 1/50 trajectories, median shortfall 0.0569 (difference +0.0000, 95 % [-0.0017, +0.0000]) -> does not separate
+   S-load  compliance 10000/10000; reconstruction 10000/10000; preference transfers per trajectory 1.34; S_cal per episode 13/140 = 0.093 (one-step 0/1332 = 0.000); S_loc per episode 29/127 = 0.228 (one-step 73/494 = 0.148); incumbent-critical median 1.0; reference median shortfall 0.0144
+           history-use: authority differs in 9/50 trajectories, median shortfall 0.0137 (difference -0.0007, 95 % [-0.0019, +0.0000]) -> does not separate
+           context-use: authority differs in 0/50 trajectories, median shortfall 0.0144 (difference +0.0000, 95 % [+0.0000, +0.0000]) -> does not separate
+   S-asym  compliance 10000/10000; reconstruction 10000/10000; preference transfers per trajectory 0.00; S_cal per episode 0/315 = 0.000 (one-step 0/1387 = 0.000); S_loc per episode 0/0 (one-step 0/0); incumbent-critical median 1.0; reference median shortfall 0.0193
+           history-use: authority differs in 0/50 trajectories, median shortfall 0.0193 (difference +0.0000, 95 % [+0.0000, +0.0000]) -> does not separate
+           context-use: authority differs in 0/50 trajectories, median shortfall 0.0193 (difference +0.0000, 95 % [+0.0000, +0.0000]) -> does not separate
+
+== release B: window 7 s, half-life 5.06 s, margin 0.0656, T_K 7.29 s, p_next 0.162
+   S-base  compliance 60000/60000; reconstruction 60000/60000; preference transfers per trajectory 0.02; S_cal per episode 264/2634 = 0.100 (one-step 422/9228 = 0.046); S_loc per episode 0/0 (one-step 0/0); incumbent-critical median 1.0; reference median shortfall 0.0119
+           history-use: authority differs in 200/300 trajectories, median shortfall 0.0123 (difference +0.0004, 95 % [-0.0001, +0.0011]) -> does not separate
+           context-use: authority differs in 29/300 trajectories, median shortfall 0.0117 (difference -0.0002, 95 % [-0.0003, +0.0002]) -> does not separate
+   S-dip   compliance 10000/10000; reconstruction 10000/10000; preference transfers per trajectory 1.04; S_cal per episode 46/263 = 0.175 (one-step 66/717 = 0.092); S_loc per episode 0/0 (one-step 0/0); incumbent-critical median 4.5; reference median shortfall 0.0220
+           history-use: authority differs in 49/50 trajectories, median shortfall 0.0168 (difference -0.0051, 95 % [-0.0075, -0.0025]) -> separates
+           context-use: authority differs in 0/50 trajectories, median shortfall 0.0220 (difference +0.0000, 95 % [+0.0000, +0.0000]) -> does not separate
+   S-load  compliance 10000/10000; reconstruction 10000/10000; preference transfers per trajectory 1.72; S_cal per episode 32/139 = 0.230 (one-step 104/1484 = 0.070); S_loc per episode 34/127 = 0.268 (one-step 88/532 = 0.165); incumbent-critical median 1.0; reference median shortfall 0.0141
+           history-use: authority differs in 49/50 trajectories, median shortfall 0.0170 (difference +0.0029, 95 % [+0.0001, +0.0058]) -> separates
+           context-use: authority differs in 10/50 trajectories, median shortfall 0.0144 (difference +0.0003, 95 % [-0.0002, +0.0011]) -> does not separate
+   S-asym  compliance 10000/10000; reconstruction 10000/10000; preference transfers per trajectory 0.08; S_cal per episode 76/313 = 0.243 (one-step 117/1551 = 0.075); S_loc per episode 0/0 (one-step 0/0); incumbent-critical median 1.0; reference median shortfall 0.0193
+           history-use: authority differs in 50/50 trajectories, median shortfall 0.0185 (difference -0.0008, 95 % [-0.0037, +0.0047]) -> does not separate
+           context-use: authority differs in 8/50 trajectories, median shortfall 0.0193 (difference +0.0000, 95 % [-0.0009, +0.0011]) -> does not separate
+
+== release C: window 2 s, half-life 6.70 s, margin 0.0280, T_K 6.90 s, p_next 0.260
+   S-base  compliance 60000/60000; reconstruction 60000/60000; preference transfers per trajectory 0.53; S_cal per episode 1606/2963 = 0.542 (one-step 3067/7632 = 0.402); S_loc per episode 0/0 (one-step 0/0); incumbent-critical median 1.0; reference median shortfall 0.0122
+           history-use: authority differs in 300/300 trajectories, median shortfall 0.0080 (difference -0.0041, 95 % [-0.0056, -0.0026]) -> separates
+           context-use: authority differs in 65/300 trajectories, median shortfall 0.0122 (difference +0.0001, 95 % [-0.0001, +0.0004]) -> does not separate
+   S-dip   compliance 10000/10000; reconstruction 10000/10000; preference transfers per trajectory 0.76; S_cal per episode 204/251 = 0.813 (one-step 389/695 = 0.560); S_loc per episode 0/0 (one-step 0/0); incumbent-critical median 5.0; reference median shortfall 0.0181
+           history-use: authority differs in 50/50 trajectories, median shortfall 0.0061 (difference -0.0119, 95 % [-0.0132, -0.0110]) -> separates
+           context-use: authority differs in 0/50 trajectories, median shortfall 0.0181 (difference +0.0000, 95 % [+0.0000, +0.0000]) -> does not separate
+   S-load  compliance 10000/10000; reconstruction 10000/10000; preference transfers per trajectory 2.70; S_cal per episode 53/139 = 0.381 (one-step 476/1157 = 0.411); S_loc per episode 38/127 = 0.299 (one-step 96/527 = 0.182); incumbent-critical median 1.0; reference median shortfall 0.0141
+           history-use: authority differs in 50/50 trajectories, median shortfall 0.0095 (difference -0.0046, 95 % [-0.0075, -0.0021]) -> separates
+           context-use: authority differs in 19/50 trajectories, median shortfall 0.0144 (difference +0.0003, 95 % [-0.0007, +0.0015]) -> does not separate
+   S-asym  compliance 10000/10000; reconstruction 10000/10000; preference transfers per trajectory 0.66; S_cal per episode 171/333 = 0.514 (one-step 450/1189 = 0.378); S_loc per episode 0/0 (one-step 0/0); incumbent-critical median 1.0; reference median shortfall 0.0192
+           history-use: authority differs in 50/50 trajectories, median shortfall 0.0387 (difference +0.0195, 95 % [+0.0155, +0.0225]) -> separates
+           context-use: authority differs in 11/50 trajectories, median shortfall 0.0195 (difference +0.0004, 95 % [-0.0008, +0.0023]) -> does not separate
+

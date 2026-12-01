@@ -1,0 +1,29 @@
+guards: with no ablation the loop reproduces scenarios.run in 1350/1350 runs (releases A, B, C; four families) with no failure
+== S-base, release C: 300 development trajectories, 60000 boundaries
+   -C_auth      compliance violations outside the initial transient 310; inside adverse AP-decisive (transient excluded) 310/310 = 100.0 %, of which incumbent-critical 310; grounds errors 310; successor conflicts 0
+                reported apart: 0 compliance violations inside the initial transient (total 310)
+   -C_loc  (i)  successor conflicts 808 of 60000 boundaries; inside 'incumbent's executed differs from predicted in value' 808/808 = 100.0 % (that set has 808 boundaries)
+   -C_loc  (ii) grounds errors 808, inside 'differs in value' 808/808 = 100.0 %; compliance violations 0, inside 'differs in support' 0/0, inside a load episode 0/0 ('differs in support' has 4 boundaries); compliance is the informative figure: grounds error and location are the same comparison
+   lock not carried  successor conflicts 412 of 60000 boundaries; inside a declared lock span 412/412 = 100.0 %; compliance violations 0; grounds errors 0
+
+== S-dip, release C: 50 development trajectories, 10000 boundaries
+   -C_auth      compliance violations outside the initial transient 722; inside adverse AP-decisive (transient excluded) 722/722 = 100.0 %, of which incumbent-critical 722; grounds errors 722; successor conflicts 0
+                reported apart: 0 compliance violations inside the initial transient (total 722)
+   -C_loc  (i)  successor conflicts 472 of 10000 boundaries; inside 'incumbent's executed differs from predicted in value' 472/472 = 100.0 % (that set has 472 boundaries)
+   -C_loc  (ii) grounds errors 472, inside 'differs in value' 472/472 = 100.0 %; compliance violations 0, inside 'differs in support' 0/0, inside a load episode 0/0 ('differs in support' has 0 boundaries); compliance is the informative figure: grounds error and location are the same comparison
+   lock not carried  successor conflicts 276 of 10000 boundaries; inside a declared lock span 276/276 = 100.0 %; compliance violations 0; grounds errors 0
+
+== S-load, release C: 50 development trajectories, 10000 boundaries
+   -C_auth      compliance violations outside the initial transient 373; inside adverse AP-decisive (transient excluded) 373/373 = 100.0 %, of which incumbent-critical 373; grounds errors 391; successor conflicts 0
+                reported apart: 18 compliance violations inside the initial transient (total 391)
+   -C_loc  (i)  successor conflicts 1178 of 10000 boundaries; inside 'incumbent's executed differs from predicted in value' 1178/1178 = 100.0 % (that set has 1178 boundaries)
+   -C_loc  (ii) grounds errors 1178, inside 'differs in value' 1178/1178 = 100.0 %; compliance violations 556, inside 'differs in support' 556/556 = 100.0 %, inside a load episode 556/556 = 100.0 % ('differs in support' has 561 boundaries); compliance is the informative figure: grounds error and location are the same comparison
+   lock not carried  successor conflicts 299 of 10000 boundaries; inside a declared lock span 299/299 = 100.0 %; compliance violations 0; grounds errors 0
+
+== S-asym, release C: 50 development trajectories, 10000 boundaries
+   -C_auth      compliance violations outside the initial transient 32; inside adverse AP-decisive (transient excluded) 32/32 = 100.0 %, of which incumbent-critical 32; grounds errors 32; successor conflicts 0
+                reported apart: 0 compliance violations inside the initial transient (total 32)
+   -C_loc  (i)  successor conflicts 148 of 10000 boundaries; inside 'incumbent's executed differs from predicted in value' 148/148 = 100.0 % (that set has 148 boundaries)
+   -C_loc  (ii) grounds errors 148, inside 'differs in value' 148/148 = 100.0 %; compliance violations 0, inside 'differs in support' 0/0, inside a load episode 0/0 ('differs in support' has 0 boundaries); compliance is the informative figure: grounds error and location are the same comparison
+   lock not carried  successor conflicts 74 of 10000 boundaries; inside a declared lock span 74/74 = 100.0 %; compliance violations 0; grounds errors 0
+
