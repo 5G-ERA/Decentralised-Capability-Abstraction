@@ -343,7 +343,9 @@ def family(args):
             "truncated_report": "recalled" if E2.RECALL_TRUNCATED else "stands",
             "reservation": ({"kind": "guarded", "usd": reserve_usd} if reserve_usd is not None
                             else {"kind": "exact", "calls": args.max_calls}),
-            "resumed_from_call": len(replay) if args.resume else None}
+            "resumed_from_call": len(replay) if args.resume else None,
+            "earlier_stops": (sum(f"liquidación de {tag}:" in json.loads(l)["motivo"]
+                                  for l in (BOOK / "gasto.jsonl").open() if l.strip()) if not args.dry else 0)}
     try:
         r = E2.run_arm(args.arm, None, p, backend, series=tr, release=release)
         if not args.dry:

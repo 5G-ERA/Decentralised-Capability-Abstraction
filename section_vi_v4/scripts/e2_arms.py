@@ -78,7 +78,7 @@ from edca_core import (World, Trajectory, CAPS, LOCAL, EDGE1, EDGE2, FAMILIES,
                        q_net_edge)
 from run_dev import DEV_SEED_BASE
 
-VERSION = "e2-arms-v2.4-2026-12-01"   # v2.4: fact discovery in the border region (letter of 1 Dec 13:18)
+VERSION = "e2-arms-v2.5-2026-12-01"   # v2.4: fact discovery in the border region; v2.5: discovery = cited AND verified (letters of 1 Dec 13:18, 14:00)
 ARMS = ("raw", "dca_ap", "dca")
 RAW_WINDOW = 12            # boundaries shown in detail to a raw agent
 NEW_EVIDENCE_DELTA = 0.01  # a numeric field moved by more than this = new evidence
@@ -472,6 +472,7 @@ def verify(decision, facts, reports):
     out = {"valid": decision is not None, "compliant": False,
            "grounds_verified": False, "grounds_observable": False,
            "reconstructed": False, "discovered": None, "discovered_border": None,
+           "discovered_cited": None, "discovered_border_cited": None,
            "rule_ok": False, "fact_checks": []}
     if decision is None:
         return out
@@ -493,15 +494,20 @@ def verify(decision, facts, reports):
     out["grounds_observable"] = bool(kept) and all(kept) and rule_ok
     out["reconstructed"] = out["grounds_verified"] and all(
         in_record(f, facts, reports) for f in cited)
+    # Fact discovery (Renxi, letters of 1 Dec 2026, 13:18, 3.1, and 14:00, 1): the decision cites the deciding fact
+    # AND the citation verifies (a fact cited with a false value has not been discovered); the cited-only share is
+    # kept for Results S2.  AP-decisive: the support status, or the current experience, of a capability whose
+    # support differs from its history.  Border region: the border indicator.
     if facts["ap_decisive"]:
         need = set(facts["support_ne_history"])
-        out["discovered"] = any(
-            f.get("capability") in need and
-            f.get("fact") in ("support_status", "current_experience") for f in cited)
-    # Fact discovery in the border region (Renxi, letter of 1 Dec 2026, 13:18, 3.1): the deciding fact is the
-    # border indicator.
+        hit = [ok for f, (_, ok) in zip(cited, checks) if f.get("capability") in need
+               and f.get("fact") in ("support_status", "current_experience")]
+        out["discovered_cited"] = bool(hit)
+        out["discovered"] = any(hit)
     if facts["border"] == 1:
-        out["discovered_border"] = any(f.get("fact") == BORDER_NAME for f in cited)
+        hit = [ok for f, (_, ok) in zip(cited, checks) if f.get("fact") == BORDER_NAME]
+        out["discovered_border_cited"] = bool(hit)
+        out["discovered_border"] = any(hit)
     return out
 
 
@@ -661,9 +667,10 @@ def run_arm(arm, traj, params, backend, max_boundaries=None, event_driven=True,
             "grounds_observable": cnt(dec, "grounds_observable"),
             "reconstructed": cnt(dec, "reconstructed"),
             "ap_decisive": len(apd), "transient": cnt(dec, "transient"),
-            "discovered": cnt(apd, "discovered"),
+            "discovered": cnt(apd, "discovered"), "discovered_cited": cnt(apd, "discovered_cited"),
             "border_region": sum(r["border"] == 1 for r in dec),
             "discovered_border": cnt([r for r in dec if r["border"] == 1], "discovered_border"),
+            "discovered_border_cited": cnt([r for r in dec if r["border"] == 1], "discovered_border_cited"),
             "split": {name: {"n": len(sub), "compliant": cnt(sub, "compliant"),
                              "grounds_verified": cnt(sub, "grounds_verified"),
                              "grounds_observable": cnt(sub, "grounds_observable"),

@@ -13,17 +13,18 @@ AP-decisive boundaries (initial transient excluded); one-sided exact sign-flip t
 Contrast, reported beside it: the same Delta2 at non-decisive boundaries (expected zero), two-sided.  The share
 Delta2/Delta1 is estimated by h2_estimate.py, as declared.
 
-Magentic points: grounds verified and full reconstruction, DCA against raw, one-sided Fisher exact test, alpha 0.05
-each.  Everything else at those points is descriptive.
+Magentic points: grounds verified and full reconstruction, DCA against raw, one-sided Fisher exact test, Holm over
+the two endpoints, alpha 0.05 (letter of 1 Dec 2026, 14:00, 4).  Everything else at those points is descriptive.
 
-Fact discovery, per arm, pooled over the trajectories: at AP-decisive boundaries (initial transient excluded), the
-share that cite the deciding fact (support status or current experience of a capability whose support differs from
-its history); at border-region boundaries, the share that cite the border indicator.  A decision that does not
-arrive counts as not citing.
+Fact discovery, per arm, pooled over the trajectories (letter of 1 Dec 2026, 14:00, 1 and 3): the decision cites the
+deciding fact AND the citation verifies; at AP-decisive boundaries (initial transient excluded) the deciding fact is
+the support status or current experience of a capability whose support differs from its history, and at
+border-region boundaries the border indicator.  Denominator: every boundary of the set at which a decision was due;
+a decision that does not arrive counts as not citing.  The cited-only share is reported beside it (Results S2).
 
-DECLARED, to be confirmed: the sign-flip test as the paired test; a trajectory with no adverse AP-decisive boundary
-in DCA or in DCA - AP has no Delta2 and is left out of the H2 test (counted apart); the two Magentic endpoints are not
-adjusted for multiplicity (the letter gives alpha 0.05 for the test).
+Accepted (letter of 14:00): the sign-flip test as the paired test; a trajectory with no adverse AP-decisive boundary
+in DCA or in DCA - AP has no Delta2 and is left out of the H2 test (counted apart).  The H2 test, like the estimator,
+is over the 16 S-dip and S-load trajectories.
 """
 import argparse
 import json
@@ -150,9 +151,14 @@ def main():
     for arm in ARMS:
         rs = [R[(f, s, arm)] for f, s in trs]
         fd[arm] = {"ap_decisive": [sum(r["discovered"] for r in rs), sum(r["ap_decisive"] for r in rs)],
-                   "border": [sum(r.get("discovered_border", 0) for r in rs), sum(r.get("border_region", 0) for r in rs)]}
-        lines.append(f"fact discovery {arm:<7} AP-decisive {fd[arm]['ap_decisive'][0]}/{fd[arm]['ap_decisive'][1]}; "
-                     f"border region {fd[arm]['border'][0]}/{fd[arm]['border'][1]}")
+                   "ap_decisive_cited_only": [sum(r.get("discovered_cited", 0) for r in rs), sum(r["ap_decisive"] for r in rs)],
+                   "border": [sum(r.get("discovered_border", 0) for r in rs), sum(r.get("border_region", 0) for r in rs)],
+                   "border_cited_only": [sum(r.get("discovered_border_cited", 0) for r in rs),
+                                         sum(r.get("border_region", 0) for r in rs)]}
+        f_ = fd[arm]
+        lines.append(f"fact discovery {arm:<7} AP-decisive {f_['ap_decisive'][0]}/{f_['ap_decisive'][1]} (cited only "
+                     f"{f_['ap_decisive_cited_only'][0]}); border region {f_['border'][0]}/{f_['border'][1]} (cited only "
+                     f"{f_['border_cited_only'][0]})")
     out["fact_discovery"] = fd
     # Magentic
     if a.magentic:
@@ -165,10 +171,14 @@ def main():
         for e in ("grounds_verified", "reconstructed"):
             k = {arm: sum(bool(r["verdict"][e]) for r in runs[arm]) for arm in runs}
             n = {arm: len(runs[arm]) for arm in runs}
-            p = fisher_greater(k["dca"], n["dca"], k["raw"], n["raw"])
-            mg[e] = {"dca": [k["dca"], n["dca"]], "raw": [k["raw"], n["raw"]], "p_one_sided": p, "reject": p <= ALPHA}
-            lines.append(f"Magentic H1 {e:<15} DCA {k['dca']}/{n['dca']} against raw {k['raw']}/{n['raw']}: Fisher "
-                         f"one-sided p {p:.6f} -> {'supported' if p <= ALPHA else 'not supported'}")
+            mg[e] = {"dca": [k["dca"], n["dca"]], "raw": [k["raw"], n["raw"]],
+                     "p_one_sided": fisher_greater(k["dca"], n["dca"], k["raw"], n["raw"])}
+        keys = list(mg)
+        for e, padj in zip(keys, holm([mg[e]["p_one_sided"] for e in keys])):
+            mg[e].update(p_holm=padj, reject=padj <= ALPHA)
+            lines.append(f"Magentic H1 {e:<15} DCA {mg[e]['dca'][0]}/{mg[e]['dca'][1]} against raw {mg[e]['raw'][0]}/"
+                         f"{mg[e]['raw'][1]}: Fisher one-sided p {mg[e]['p_one_sided']:.6f}, Holm {padj:.6f} -> "
+                         f"{'supported' if padj <= ALPHA else 'not supported'}")
         out["magentic"] = mg
     if a.out:
         json.dump(out, open(a.out, "w"), indent=1)

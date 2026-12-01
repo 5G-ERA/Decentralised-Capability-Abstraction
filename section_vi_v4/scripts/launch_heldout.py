@@ -26,7 +26,10 @@ Rules, as declared in S1:
     (E2: --resume replays its recorded calls; Magentic: --resume keeps its points done) with a new reservation; if
     the resumed launch ends badly too, the launcher stops; failed attempts are reported per arm;
   * a completed run is never relaunched or discarded: a launch whose result and settlement are recorded is skipped,
-    so the launcher can continue after a stop of the machine without running anything twice.
+    so the launcher can continue after a stop of the machine without running anything twice;
+  * an arm that stops again after its resume is resumed, never relaunched, by running the launcher again once the
+    service is available, and the stop is reported (letter of 1 Dec 2026, 14:00, 4): the ledger keeps one
+    settlement per launch, and the E2 record counts them (earlier_stops) as the Magentic record lists them.
 """
 import argparse
 import hashlib

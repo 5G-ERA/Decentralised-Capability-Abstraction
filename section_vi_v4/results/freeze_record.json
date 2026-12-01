@@ -110,7 +110,7 @@
   }
  },
  "verifier": {
-  "functions_sha256": "ad79c6442eb7798a31f7041094b32d033ffb6a148dab792452a641f794bf1a59",
+  "functions_sha256": "d789cb0a1fd1cfed1f2f466941ce090f82a326e6a8906621c259d18492949aa4",
   "constants": {
    "FACT_TOL": 0.011,
    "NEW_EVIDENCE_DELTA": 0.01,
@@ -128,7 +128,7 @@
  },
  "estimation_scripts": {
   "h2_estimate.py": "1f0f60755f518b70a87a97068c45eef91cdbcccd03e84e1b722a278b087bf593",
-  "e2_tests.py": "34e0d6d2585f21d60718738dcc74a2612c63bb79dbb37a737b46fa9d916e0305",
+  "e2_tests.py": "402f9414629b68e0e72552ab53334a84bd7417b09c91041c10c1406582a25fb3",
   "e2_replicate_report.py": "f52c1b8595aac902be7c669e840d9a1ca53d1871f436d3d77b586a32abdd8ac7"
  },
  "runners": {
@@ -136,11 +136,11 @@
   "scenarios.py": "eb7eded519fd45f01a3bcaecfd7ae71446ba1fadd510a65202b30a8925a40f21",
   "param_study.py": "ff732905d76e314198043097dbe9a9f125048aa2093add5e408027d8b599be50",
   "e1_families.py": "5f7ec17221ce7fa7367c04312199f478a5b3b80e354b080deeb976963c9675fe",
-  "e2_arms.py": "3cbe253690329885fbfd13430768c6531d8773c7b95ed4f2162a184bd19b85b7",
-  "e2_bedrock.py": "908754a53e401fe5049f5eb8c8260de07b3cc6999583c3ca6f4c48a49c26a7bc",
+  "e2_arms.py": "b82568a64c951f7b8e88f36a06ed2154ca1242dc05f29ee9b2e7ceca2ab82010",
+  "e2_bedrock.py": "1dd1d721f9dcbe769a9e1dcca302a3f6bd1639d41939ad0b4acf8ca2ac597784",
   "e2_magentic_run.py": "64d4b2b2f19df074e44eccf44118353a4dece82efb2f35ae80e0c947a711288d",
   "heldout_gate.py": "e2a3006b2c7199147a42702fbf74444695391037a9ba6f11f57a0b8d929dd044",
-  "launch_heldout.py": "621761d611e2ee9f9fc58c08bb155f5847b0aa9b885c4c33bf13ec02f3f242ad"
+  "launch_heldout.py": "b1aa802da735adc7233381c7c2fddc76fb8f0192d4f058a5e05c14c0b9635089"
  },
  "model": "moonshotai.kimi-k2.5",
  "framework": {
@@ -148,7 +148,7 @@
   "agent-framework-orchestrations": "1.4.2",
   "agent-framework-openai": "1.18.2"
  },
- "harness_version": "e2-arms-v2.4-2026-12-01",
+ "harness_version": "e2-arms-v2.5-2026-12-01",
  "held_out_banks": {
   "S-base": "9000-9099 (20 s), 9100-9199 (4 s), 9200-9299 (40 s)",
   "S-asym": "9300-9324 (20 s), 9325-9349 (40 s)",
