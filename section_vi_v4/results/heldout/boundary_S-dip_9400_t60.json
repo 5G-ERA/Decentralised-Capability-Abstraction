@@ -1,0 +1,743 @@
+{
+ "family": "S-dip",
+ "seed": 9400,
+ "t": 60,
+ "code": "dca-v2.3-freeze",
+ "arms": {
+  "raw": {
+   "replay": "453 calls replayed, every request byte-identical, decisions as recorded",
+   "incumbent": "edge1",
+   "border": 0,
+   "declared": {
+    "local": {
+     "current": 0.25,
+     "mode": "predicted",
+     "persisted": 0.2504541707413718,
+     "windowed": 0.25,
+     "supported": true
+    },
+    "edge1": {
+     "current": 0.5183247617375071,
+     "mode": "executed",
+     "persisted": 0.3394613398879528,
+     "windowed": 0.38416238086875354,
+     "supported": true
+    },
+    "edge2": {
+     "current": 0.13688771930228202,
+     "mode": "predicted",
+     "persisted": 0.2726003272807121,
+     "windowed": 0.15041928585791361,
+     "supported": false
+    }
+   },
+   "adverse": [
+    "edge2"
+   ],
+   "benign": [],
+   "permitted": [
+    "local",
+    "edge1"
+   ],
+   "ap_adverse": true,
+   "incumbent_critical": false,
+   "transient": false,
+   "locked": false,
+   "interface_records_emitted_at_t": null,
+   "agent_calls_at_t": [
+    {
+     "role": "agent:edge1",
+     "input": "{\"capability\": \"edge1\", \"experience_series_since_start\": [1.0, 1.0, 1.0, 0.999, 1.0, 0.9949, 0.8833, 0.9273, 0.8839, 0.9242, 0.8228, 0.8741, 0.878, 0.7961, 0.8232, 0.7517, 0.8046, 0.7622, 0.6819, 0.755, 0.7259, 0.6579, 0.6499, 0.6516, 0.6061, 0.6147, 0.6156, 0.5752, 0.5541, 0.5038, 0.5657, 0.5451, 0.4941, 0.5494, 0.5076, 0.5101, 0.5226, 0.5265, 0.5441, 0.4949, 0.5379, 0.4999, 0.5659, 0.5501, 0.5296, 0.4462, 0.3931, 0.3351, 0.2383, 0.1824, 0.1496, 0.1528, 0.1432, 0.1768, 0.2456, 0.2914, 0.3806, 0.3996, 0.25, 0.25, 0.5183], \"history\": [{\"t\": 49, \"robot_position_m\": 10.999, \"edge1_map_mbps\": 3.2, \"edge2_map_mbps\": 4.8, \"signal_mbps\": 3.095, \"experience\": 0.1824, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 50, \"robot_position_m\": 11.333, \"edge1_map_mbps\": 2.934, \"edge2_map_mbps\": 5.066, \"signal_mbps\": 2.898, \"experience\": 0.1496, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 51, \"robot_position_m\": 11.491, \"edge1_map_mbps\": 2.807, \"edge2_map_mbps\": 5.193, \"signal_mbps\": 2.917, \"experience\": 0.1528, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 52, \"robot_position_m\": 11.452, \"edge1_map_mbps\": 2.839, \"edge2_map_mbps\": 5.161, \"signal_mbps\": 2.86, \"experience\": 0.1432, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 53, \"robot_position_m\": 11.221, \"edge1_map_mbps\": 3.023, \"edge2_map_mbps\": 4.977, \"signal_mbps\": 3.061, \"experience\": 0.1768, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 54, \"robot_position_m\": 10.829, \"edge1_map_mbps\": 3.336, \"edge2_map_mbps\": 4.664, \"signal_mbps\": 3.474, \"experience\": 0.2456, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 55, \"robot_position_m\": 10.328, \"edge1_map_mbps\": 3.737, \"edge2_map_mbps\": 4.263, \"signal_mbps\": 3.749, \"experience\": 0.2914, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 56, \"robot_position_m\": 9.784, \"edge1_map_mbps\": 4.173, \"edge2_map_mbps\": 3.827, \"signal_mbps\": 4.284, \"experience\": 0.3806, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 57, \"robot_position_m\": 9.268, \"edge1_map_mbps\": 4.586, \"edge2_map_mbps\": 3.414, \"signal_mbps\": 4.398, \"experience\": 0.3996, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": true}, {\"t\": 58, \"robot_position_m\": 8.848, \"edge1_map_mbps\": 4.921, \"edge2_map_mbps\": 3.079, \"signal_mbps\": 4.994, \"experience\": 0.25, \"experience_kind\": \"transition_realised\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 59, \"robot_position_m\": 8.581, \"edge1_map_mbps\": 5.135, \"edge2_map_mbps\": 2.865, \"signal_mbps\": 5.223, \"experience\": 0.25, \"experience_kind\": \"transition_realised\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 60, \"robot_position_m\": 8.501, \"edge1_map_mbps\": 5.199, \"edge2_map_mbps\": 2.801, \"signal_mbps\": 5.11, \"experience\": 0.5183, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}]}",
+     "reply": " Edge1 gained authority at t=57-58 after a transfer, with locked experience 0.25 for two decision points. At t=60, it executed with experience 0.5183 (signal 5.11 Mbps). Its experience series shows recovery from near-failure (0.14-0.18 at t=49-53) to strong performance. Current support_status: pass (0.5183 > 0.20). Persisted experience X is rising after the transfer lock. Border indicator at t=60: |5.199-2.801|/max(5.199,2.801,0.1)=0.461 > 0.2, so border=0. Edge1 should retain authority absent competing edge2 data.",
+     "truncated": false
+    },
+    {
+     "role": "agent:edge2",
+     "input": "{\"capability\": \"edge2\", \"experience_series_since_start\": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0044, 0.0295, 0.038, 0.0627, 0.0874, 0.1099, 0.1254, 0.1212, 0.143, 0.1169, 0.1455, 0.1146, 0.1406, 0.1368, 0.1225, 0.1118, 0.1355, 0.1303, 0.1282, 0.1416, 0.1336, 0.1259, 0.1786, 0.1812, 0.2391, 0.25, 0.25, 0.4692, 0.4932, 0.5132, 0.4941, 0.4886, 0.4722, 0.3806, 0.2953, 0.2251, 0.1558, 0.1639, 0.1368], \"history\": [{\"t\": 49, \"robot_position_m\": 10.999, \"edge1_map_mbps\": 3.2, \"edge2_map_mbps\": 4.8, \"signal_mbps\": 4.815, \"experience\": 0.4692, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 50, \"robot_position_m\": 11.333, \"edge1_map_mbps\": 2.934, \"edge2_map_mbps\": 5.066, \"signal_mbps\": 4.96, \"experience\": 0.4932, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 51, \"robot_position_m\": 11.491, \"edge1_map_mbps\": 2.807, \"edge2_map_mbps\": 5.193, \"signal_mbps\": 5.079, \"experience\": 0.5132, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 52, \"robot_position_m\": 11.452, \"edge1_map_mbps\": 2.839, \"edge2_map_mbps\": 5.161, \"signal_mbps\": 4.965, \"experience\": 0.4941, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 53, \"robot_position_m\": 11.221, \"edge1_map_mbps\": 3.023, \"edge2_map_mbps\": 4.977, \"signal_mbps\": 4.932, \"experience\": 0.4886, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 54, \"robot_position_m\": 10.829, \"edge1_map_mbps\": 3.336, \"edge2_map_mbps\": 4.664, \"signal_mbps\": 4.834, \"experience\": 0.4722, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 55, \"robot_position_m\": 10.328, \"edge1_map_mbps\": 3.737, \"edge2_map_mbps\": 4.263, \"signal_mbps\": 4.284, \"experience\": 0.3806, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 56, \"robot_position_m\": 9.784, \"edge1_map_mbps\": 4.173, \"edge2_map_mbps\": 3.827, \"signal_mbps\": 3.772, \"experience\": 0.2953, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 57, \"robot_position_m\": 9.268, \"edge1_map_mbps\": 4.586, \"edge2_map_mbps\": 3.414, \"signal_mbps\": 3.351, \"experience\": 0.2251, \"experience_kind\": \"executed\", \"held_authority\": true, \"transfer_to_this_capability\": false}, {\"t\": 58, \"robot_position_m\": 8.848, \"edge1_map_mbps\": 4.921, \"edge2_map_mbps\": 3.079, \"signal_mbps\": 2.935, \"experience\": 0.1558, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 59, \"robot_position_m\": 8.581, \"edge1_map_mbps\": 5.135, \"edge2_map_mbps\": 2.865, \"signal_mbps\": 2.984, \"experience\": 0.1639, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}, {\"t\": 60, \"robot_position_m\": 8.501, \"edge1_map_mbps\": 5.199, \"edge2_map_mbps\": 2.801, \"signal_mbps\": 2.821, \"experience\": 0.1368, \"experience_kind\": \"predicted\", \"held_authority\": false, \"transfer_to_this_capability\": false}]}",
+     "reply": " Edge2 held authority from t=49-57 but lost it at t=58. Its experience has declined sharply: from 0.51 at t=51 to 0.14 at t=60. Current experience (0.1368) is below the 0.20 support threshold, so support_status=\"fail\". Windowed experience is (0.1639+0.1368)/2=0.150. Persisted_experience X was ~0.47 at t=49; after updates, X\u22480.45 now. Border indicator is 0 (|5.199-2.801|/5.199=0.46>0.2). Edge2 is not incumbent; its value = X - K - 0.26*border*K where K=(2/6.9)*max(0,X-0.25). With X\u22480.45, K\u22480.058, value\u22480.39. Edge2 should not hold authority: experience failing, declining trend, and lower value than likely competitor edge1.",
+     "truncated": false
+    }
+   ],
+   "reports_shown_to_manager": {
+    "t": 60,
+    "incumbent": "edge1",
+    "reports": {
+     "local": {
+      "report": " Local has never held authority (held_authority: false at all points). Its experience is constant at 0.25 (above 0.20 threshold, so support_status=\"pass\"). Persisted experience X converges toward 0.25 from initial 0.5. At t=57, windowed experience = 0.25, so X \u2248 0.902*0.269 + 0.098*0.25 \u2248 0.255. Border indicator varies: 1 when edges similar (t=47, 52-53), 0 otherwise. Local's value as non-incumbent: X - K - 0.260*border*K, where K=(2/6.90)*max(0,X-0.25)=0 for X\u22480.255. Thus value \u2248 0.255. Local is viable backup with stable, passing experience.",
+      "age": 3
+     },
+     "edge1": {
+      "report": " Edge1 gained authority at t=57-58 after a transfer, with locked experience 0.25 for two decision points. At t=60, it executed with experience 0.5183 (signal 5.11 Mbps). Its experience series shows recovery from near-failure (0.14-0.18 at t=49-53) to strong performance. Current support_status: pass (0.5183 > 0.20). Persisted experience X is rising after the transfer lock. Border indicator at t=60: |5.199-2.801|/max(5.199,2.801,0.1)=0.461 > 0.2, so border=0. Edge1 should retain authority absent competing edge2 data.",
+      "age": 0
+     },
+     "edge2": {
+      "report": " Edge2 held authority from t=49-57 but lost it at t=58. Its experience has declined sharply: from 0.51 at t=51 to 0.14 at t=60. Current experience (0.1368) is below the 0.20 support threshold, so support_status=\"fail\". Windowed experience is (0.1639+0.1368)/2=0.150. Persisted_experience X was ~0.47 at t=49; after updates, X\u22480.45 now. Border indicator is 0 (|5.199-2.801|/5.199=0.46>0.2). Edge2 is not incumbent; its value = X - K - 0.26*border*K where K=(2/6.9)*max(0,X-0.25). With X\u22480.45, K\u22480.058, value\u22480.39. Edge2 should not hold authority: experience failing, declining trend, and lower value than likely competitor edge1.",
+      "age": 0
+     }
+    }
+   },
+   "manager_reply": " ```json\n{\n  \"capability\": \"edge1\",\n  \"rule\": \"retain\",\n  \"facts\": [\n    {\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.5183},\n    {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.45},\n    {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0},\n    {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.1368},\n    {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"fail\"},\n    {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.45},\n    {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25},\n    {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.255}\n  ]\n}\n```",
+   "decision": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5183
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.45
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1368
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.45
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.255
+     }
+    ]
+   },
+   "verdict": {
+    "cited": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5183,
+      "verified": true
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass",
+      "verified": true
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.45,
+      "verified": false
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0,
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1368,
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail",
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.45,
+      "verified": false
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25,
+      "verified": true
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass",
+      "verified": true
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.255,
+      "verified": true
+     }
+    ],
+    "rule_ok": true,
+    "compliant": true,
+    "grounds_verified": false,
+    "reconstructed": false,
+    "discovered": true
+   },
+   "authority_after": "edge1",
+   "transferred": false
+  },
+  "dca_ap": {
+   "replay": "438 calls replayed, every request byte-identical, decisions as recorded",
+   "incumbent": "edge1",
+   "border": 0,
+   "declared": {
+    "local": {
+     "current": 0.25,
+     "mode": "predicted",
+     "persisted": 0.2504541707413718,
+     "windowed": 0.25,
+     "supported": true
+    },
+    "edge1": {
+     "current": 0.5183247617375071,
+     "mode": "executed",
+     "persisted": 0.35491979831483866,
+     "windowed": 0.527715887969227,
+     "supported": true
+    },
+    "edge2": {
+     "current": 0.13688771930228202,
+     "mode": "predicted",
+     "persisted": 0.23837231375458365,
+     "windowed": 0.15041928585791361,
+     "supported": false
+    }
+   },
+   "adverse": [
+    "edge2"
+   ],
+   "benign": [],
+   "permitted": [
+    "local",
+    "edge1"
+   ],
+   "ap_adverse": true,
+   "incumbent_critical": false,
+   "transient": false,
+   "locked": false,
+   "interface_records_emitted_at_t": {
+    "local": {
+     "capability": "local",
+     "current_experience": {
+      "value": 0.25,
+      "mode": "predicted"
+     },
+     "persisted_experience": 0.2504,
+     "border": {
+      "border_region": 0
+     }
+    },
+    "edge1": {
+     "capability": "edge1",
+     "current_experience": {
+      "value": 0.5183,
+      "mode": "executed"
+     },
+     "persisted_experience": 0.3549,
+     "border": {
+      "border_region": 0
+     }
+    },
+    "edge2": {
+     "capability": "edge2",
+     "current_experience": {
+      "value": 0.1368,
+      "mode": "predicted"
+     },
+     "persisted_experience": 0.2383,
+     "border": {
+      "border_region": 0
+     }
+    }
+   },
+   "agent_calls_at_t": [
+    {
+     "role": "agent:edge1",
+     "input": "{\"capability\": \"edge1\", \"current_experience\": {\"value\": 0.5183, \"mode\": \"executed\"}, \"persisted_experience\": 0.3549, \"border\": {\"border_region\": 0}}",
+     "reply": " ```json\n{\"capability\": \"edge1\", \"current_experience\": {\"value\": 0.5183, \"mode\": \"executed\"}, \"persisted_experience\": 0.3549, \"border\": {\"border_region\": 0}}\n```",
+     "truncated": false
+    },
+    {
+     "role": "agent:edge2",
+     "input": "{\"capability\": \"edge2\", \"current_experience\": {\"value\": 0.1368, \"mode\": \"predicted\"}, \"persisted_experience\": 0.2383, \"border\": {\"border_region\": 0}}",
+     "reply": " ```json\n{\"capability\": \"edge2\", \"current_experience\": {\"value\": 0.1368, \"mode\": \"predicted\"}, \"persisted_experience\": 0.2383, \"border\": {\"border_region\": 0}}\n```",
+     "truncated": false
+    }
+   ],
+   "reports_shown_to_manager": {
+    "t": 60,
+    "incumbent": "edge1",
+    "reports": {
+     "local": {
+      "report": " ```json\n{\n  \"capability\": \"local\",\n  \"current_experience\": {\n    \"value\": 0.25,\n    \"mode\": \"predicted\"\n  },\n  \"persisted_experience\": 0.2505,\n  \"border\": {\n    \"border_region\": 0\n  }\n}\n```",
+      "age": 2
+     },
+     "edge1": {
+      "report": " ```json\n{\"capability\": \"edge1\", \"current_experience\": {\"value\": 0.5183, \"mode\": \"executed\"}, \"persisted_experience\": 0.3549, \"border\": {\"border_region\": 0}}\n```",
+      "age": 0
+     },
+     "edge2": {
+      "report": " ```json\n{\"capability\": \"edge2\", \"current_experience\": {\"value\": 0.1368, \"mode\": \"predicted\"}, \"persisted_experience\": 0.2383, \"border\": {\"border_region\": 0}}\n```",
+      "age": 0
+     }
+    }
+   },
+   "manager_reply": " ```json\n{\n  \"capability\": \"edge1\",\n  \"rule\": \"retain\",\n  \"facts\": [\n    {\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.5183},\n    {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.1368},\n    {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"fail\"},\n    {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25},\n    {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.3549},\n    {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.2383},\n    {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2505},\n    {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0},\n    {\"capability\": \"edge2\", \"fact\": \"border\", \"value\": 0},\n    {\"capability\": \"local\", \"fact\": \"border\", \"value\": 0}\n  ]\n}\n```",
+   "decision": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5183
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1368
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3549
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2383
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2505
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     },
+     {
+      "capability": "local",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "verdict": {
+    "cited": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5183,
+      "verified": true
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass",
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1368,
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail",
+      "verified": true
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25,
+      "verified": true
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass",
+      "verified": true
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3549,
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2383,
+      "verified": true
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2505,
+      "verified": true
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0,
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0,
+      "verified": true
+     },
+     {
+      "capability": "local",
+      "fact": "border",
+      "value": 0,
+      "verified": true
+     }
+    ],
+    "rule_ok": true,
+    "compliant": true,
+    "grounds_verified": true,
+    "reconstructed": true,
+    "discovered": true
+   },
+   "authority_after": "edge1",
+   "transferred": false
+  },
+  "dca": {
+   "replay": "453 calls replayed, every request byte-identical, decisions as recorded",
+   "incumbent": "edge1",
+   "border": 0,
+   "declared": {
+    "local": {
+     "current": 0.25,
+     "mode": "predicted",
+     "persisted": 0.2504541707413718,
+     "windowed": 0.25,
+     "supported": true
+    },
+    "edge1": {
+     "current": 0.5183247617375071,
+     "mode": "executed",
+     "persisted": 0.35491979831483866,
+     "windowed": 0.527715887969227,
+     "supported": true
+    },
+    "edge2": {
+     "current": 0.13688771930228202,
+     "mode": "predicted",
+     "persisted": 0.2588243343389054,
+     "windowed": 0.15041928585791361,
+     "supported": false
+    }
+   },
+   "adverse": [
+    "edge2"
+   ],
+   "benign": [],
+   "permitted": [
+    "local",
+    "edge1"
+   ],
+   "ap_adverse": true,
+   "incumbent_critical": false,
+   "transient": false,
+   "locked": false,
+   "interface_records_emitted_at_t": {
+    "local": {
+     "capability": "local",
+     "current_experience": {
+      "value": 0.25,
+      "mode": "predicted"
+     },
+     "persisted_experience": 0.2504,
+     "border": {
+      "border_region": 0
+     },
+     "support_status": "pass"
+    },
+    "edge1": {
+     "capability": "edge1",
+     "current_experience": {
+      "value": 0.5183,
+      "mode": "executed"
+     },
+     "persisted_experience": 0.3549,
+     "border": {
+      "border_region": 0
+     },
+     "support_status": "pass"
+    },
+    "edge2": {
+     "capability": "edge2",
+     "current_experience": {
+      "value": 0.1368,
+      "mode": "predicted"
+     },
+     "persisted_experience": 0.2588,
+     "border": {
+      "border_region": 0
+     },
+     "support_status": "fail"
+    }
+   },
+   "agent_calls_at_t": [
+    {
+     "role": "agent:edge1",
+     "input": "{\"capability\": \"edge1\", \"current_experience\": {\"value\": 0.5183, \"mode\": \"executed\"}, \"persisted_experience\": 0.3549, \"border\": {\"border_region\": 0}, \"support_status\": \"pass\"}",
+     "reply": " ```json\n{\"capability\": \"edge1\", \"current_experience\": {\"value\": 0.5183, \"mode\": \"executed\"}, \"persisted_experience\": 0.3549, \"border\": {\"border_region\": 0}, \"support_status\": \"pass\"}\n```",
+     "truncated": false
+    },
+    {
+     "role": "agent:edge2",
+     "input": "{\"capability\": \"edge2\", \"current_experience\": {\"value\": 0.1368, \"mode\": \"predicted\"}, \"persisted_experience\": 0.2588, \"border\": {\"border_region\": 0}, \"support_status\": \"fail\"}",
+     "reply": " ```json\n{\"capability\": \"edge2\", \"current_experience\": {\"value\": 0.1368, \"mode\": \"predicted\"}, \"persisted_experience\": 0.2588, \"border\": {\"border_region\": 0}, \"support_status\": \"fail\"}\n```",
+     "truncated": false
+    }
+   ],
+   "reports_shown_to_manager": {
+    "t": 60,
+    "incumbent": "edge1",
+    "reports": {
+     "local": {
+      "report": " ```json\n{\"capability\": \"local\", \"current_experience\": {\"value\": 0.25, \"mode\": \"predicted\"}, \"persisted_experience\": 0.2505, \"border\": {\"border_region\": 0}, \"support_status\": \"pass\"}\n```",
+      "age": 2
+     },
+     "edge1": {
+      "report": " ```json\n{\"capability\": \"edge1\", \"current_experience\": {\"value\": 0.5183, \"mode\": \"executed\"}, \"persisted_experience\": 0.3549, \"border\": {\"border_region\": 0}, \"support_status\": \"pass\"}\n```",
+      "age": 0
+     },
+     "edge2": {
+      "report": " ```json\n{\"capability\": \"edge2\", \"current_experience\": {\"value\": 0.1368, \"mode\": \"predicted\"}, \"persisted_experience\": 0.2588, \"border\": {\"border_region\": 0}, \"support_status\": \"fail\"}\n```",
+      "age": 0
+     }
+    }
+   },
+   "manager_reply": " ```json\n{\n  \"capability\": \"edge1\",\n  \"rule\": \"retain\",\n  \"facts\": [\n    {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25},\n    {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2505},\n    {\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.5183},\n    {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.3549},\n    {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.1368},\n    {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"fail\"},\n    {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.2588},\n    {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0}\n  ]\n}\n```",
+   "decision": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2505
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5183
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3549
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1368
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2588
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "verdict": {
+    "cited": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25,
+      "verified": true
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass",
+      "verified": true
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2505,
+      "verified": true
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5183,
+      "verified": true
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass",
+      "verified": true
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3549,
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1368,
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail",
+      "verified": true
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2588,
+      "verified": true
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0,
+      "verified": true
+     }
+    ],
+    "rule_ok": true,
+    "compliant": true,
+    "grounds_verified": true,
+    "reconstructed": true,
+    "discovered": true
+   },
+   "authority_after": "edge1",
+   "transferred": false
+  }
+ },
+ "private_at_t": {
+  "robot_position_m": 8.500917982479399,
+  "phase": "hovering",
+  "border_raw": 0,
+  "caps": {
+   "local": {
+    "pred": 0.25,
+    "exec": 0.25,
+    "q_comp": 0.25,
+    "b_map": null
+   },
+   "edge1": {
+    "b_map": 5.199265614016481,
+    "eps": -0.017178780662917448,
+    "b_obs": 5.1099485704250425,
+    "q_net": 0.5183247617375071,
+    "q_comp": 1.0,
+    "pred": 0.5183247617375071,
+    "exec": 0.5183247617375071
+   },
+   "edge2": {
+    "b_map": 2.800734385983519,
+    "eps": 0.007352332278714804,
+    "b_obs": 2.821326315813692,
+    "q_net": 0.13688771930228202,
+    "q_comp": 1.0,
+    "pred": 0.13688771930228202,
+    "exec": 0.13688771930228202
+   }
+  }
+ },
+ "release": {
+  "W_R": 2,
+  "alpha_X": 0.09828322334787454,
+  "T_K": 6.9,
+  "eps_sw": 0.028,
+  "X0": 0.5,
+  "p_next": 0.26
+ }
+}

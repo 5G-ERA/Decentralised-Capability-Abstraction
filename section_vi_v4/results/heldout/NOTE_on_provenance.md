@@ -26,5 +26,10 @@ point. For grounds verified, the rounding error made it miss the observed patter
 smallest possible value is $1/2^{20}$. The exact recomputation gives that value and changes no verdict. `e2_tests.py`
 is left as frozen.
 
-**The E2 records** (238 MB) are not in this repository. `e2_records_manifest.json` gives the SHA-256 of each of
-them.
+**The E2 records.** Together they take 238 MB.
+
+- Only those of trajectory S-dip 9400 are in this repository, in `e2_records_S-dip_9400/`.
+- `e2_records_manifest.json` gives the SHA-256 of every record.
+
+**`boundary_S-dip_9400_t60.json`** is the interface example: one held-out boundary, in the three arms, replayed from
+the released code by `post_freeze/boundary_record.py`. The commands are in `post_freeze/README.md`.
