@@ -49,6 +49,24 @@ python3 section_vi_v4/post_freeze/boundary_record.py --code ../dca-freeze/sectio
 
 The output is `results/heldout/boundary_S-dip_9425_t49.json`.
 
+## `e2_grounds_sensitivity.py`
+
+It asks whether the grounds-verified rate depends on the strictness of the verifier (7 December 2026). It replays every
+arm of the 20 held-out trajectories, as `boundary_record.py` does, and checks that the decisions and the verdicts equal
+the recorded ones. It then reports:
+
+- the declared sensitivity measure of S1 section 3, grounds restricted to observable facts, with $\Delta_1$;
+- for each arm, the absolute error of every false citation, by fact type;
+- post hoc, grounds verified with the tolerance for a cited number at 0.05 instead of 0.011.
+
+```
+python3 section_vi_v4/post_freeze/e2_grounds_sensitivity.py --code ../dca-freeze/section_vi_v4/scripts \
+    --records DIR --out /tmp/grounds_sensitivity.json
+```
+
+DIR must hold the records of all 20 trajectories, and only two of them are in this repository. The output is
+`results/heldout/grounds_sensitivity.{json,txt}`.
+
 ## The records
 
 `results/heldout/e2_records_S-dip_9400/` and `results/heldout/e2_records_S-dip_9425/` hold the three arms' records of

@@ -19,7 +19,18 @@ written outside this commit (in the authors' analysis folder, not yet in the rep
 - `table_iv_{A,B,C}_resolvers.*`: `tabla_iv_reservado.py`;
 - `shortfall_split.*`: `shortfall_split_reservado.py`;
 - `table_v.*`: `tabla_v_reservado.py`, which also runs the three frozen E2 scripts above;
-- `table_v_tests_exact.*`: `e2_tests_exacto.py`.
+- `table_v_tests_exact.*`: `e2_tests_exacto.py`;
+- `grounds_sensitivity.*` (7 December 2026): `post_freeze/e2_grounds_sensitivity.py`. It gives the declared
+  sensitivity measure of S1 section 3 (grounds restricted to observable facts), the error of the false citations by fact
+  type, and, post hoc, grounds verified at a tolerance of 0.05. It replays every arm from the full records, which are
+  not all in this repository.
+
+**E1, recomputed on 7 December 2026.** E1 was run again from a fresh clone of the tag, with no model call, and gave the
+same results:
+
+- `e1_families.py` in its four modes gives the eight `e1_families_*_heldout.*` files byte-identical;
+- the two post-freeze scripts give `table_iv_{A,B,C}_resolvers.*` and `shortfall_split.*` identical, except for the
+  recorded `script_sha256`, which changed only because the copy that ran was pointed at that clone.
 
 **`table_v_tests_exact.*` and the frozen test.** The frozen `e2_tests.py` sums the $2^{20}$ sign patterns in floating
 point. For grounds verified, the rounding error made it miss the observed pattern itself, and it printed p = 0. The

@@ -1,0 +1,86 @@
+E2 held-out, 20 trajectories with all three arms; 60 arms replayed, every request byte-identical, decisions and verdicts as recorded.
+
+1a. Grounds verified, as declared (tolerance 0.011, all cited facts):
+  raw     pooled 480/3797 = 0.1264; mean of trajectory rates 0.1260
+  dca_ap  pooled 3680/3841 = 0.9581; mean of trajectory rates 0.9580
+  dca     pooled 3884/3906 = 0.9944; mean of trajectory rates 0.9944
+  Delta1 (DCA - raw) mean +0.8684 over 20 trajectories (20 +, 0 0, 0 -); exact one-sided sign-flip p 9.54e-07 (= 1/1048576); DCA-AP - raw +0.8320
+1b. Sensitivity measure, S1 section 3: grounds restricted to observable facts (current experience, signal, support status):
+  raw     pooled 2536/3797 = 0.6679; mean of trajectory rates 0.6668
+  dca_ap  pooled 3743/3841 = 0.9745; mean of trajectory rates 0.9744
+  dca     pooled 3895/3906 = 0.9972; mean of trajectory rates 0.9972
+  Delta1 (DCA - raw) mean +0.3304 over 20 trajectories (20 +, 0 0, 0 -); exact one-sided sign-flip p 9.54e-07 (= 1/1048576); DCA-AP - raw +0.3076
+  Decisions citing no observable fact (they count as not verified under 1b):
+    raw     0 of 3764 valid decisions
+    dca_ap  0 of 3805 valid decisions
+    dca     0 of 3898 valid decisions
+  Why a valid decision is not grounds-verified (declared tolerance; first reason that applies):
+    raw     of 3764 valid decisions: verified 480; cited rule does not permit the decision 88; an observable fact false 1140; only non-observable facts false 2056 (of which only persisted experience 1779)
+    dca_ap  of 3805 valid decisions: verified 3680; cited rule does not permit the decision 50; an observable fact false 12; only non-observable facts false 63 (of which only persisted experience 6)
+    dca     of 3898 valid decisions: verified 3884; cited rule does not permit the decision 0; an observable fact false 3; only non-observable facts false 11 (of which only persisted experience 0)
+
+2. False citations: absolute error against the declared value, by fact type (share within 0.02 / 0.05 / 0.10; every false number is beyond 0.011 by construction)
+  raw: 6622 false of 35743 cited facts
+    persisted_experience   4602 false of  8213 cited | numeric 4602: within 0.139 / 0.425 / 0.668 | median error 0.0639, max 0.8406
+    current_experience      611 false of 11274 cited | numeric 611: within 0.262 / 0.682 / 0.907 | median error 0.0360, max 0.9426
+    signal                  597 false of   941 cited | numeric 456: within 0.057 / 0.193 / 0.357 Mbps | median error 0.1538 Mbps, max 6.7548 Mbps
+                                on the experience scale (error / 6): within 0.428 / 0.750 / 0.936
+                                no declared value (local): 141
+    border                  433 false of  3883 cited
+                                cited 0 for 1: 347, cited 1 for 0: 85, cited 0.15 for 0: 1
+    support_status          289 false of 11276 cited
+                                cited fail for pass: 283, cited pass for fail: 6
+    value                    86 false of   143 cited | numeric 86: within 0.140 / 0.360 / 0.651 | median error 0.0752, max 1.2584
+    value_advantage           1 false of     1 cited
+                                not a declared fact: 1
+    value_as_non_incumbent    1 false of     1 cited
+                                not a declared fact: 1
+    value_as_incumbent        1 false of     1 cited
+                                not a declared fact: 1
+    K                         1 false of     1 cited
+                                not a declared fact: 1
+    experience-scale facts 5299        | within 0.153 / 0.453 / 0.695
+  dca_ap: 146 false of 38982 cited facts
+    value                    54 false of   131 cited | numeric 54: within 0.315 / 0.741 / 0.852 | median error 0.0279, max 0.2022
+    support_status           37 false of 11408 cited
+                                cited fail for pass: 37
+    value_advantage          13 false of    13 cited
+                                not a declared fact: 13
+    persisted_experience      8 false of 10598 cited | numeric 8: within 0.875 / 1.000 / 1.000 | median error 0.0139, max 0.0234
+    K                         8 false of     8 cited
+                                not a declared fact: 8
+    current_experience        5 false of 11409 cited | numeric 4: within 0.000 / 0.250 / 0.250 | median error 0.7500, max 0.7500
+                                cited value not a number: 1
+    value_with_K              4 false of     4 cited
+                                not a declared fact: 4
+    value_advantage_over_incumbent    3 false of     3 cited
+                                not a declared fact: 3
+    final_value               3 false of     3 cited
+                                not a declared fact: 3
+    adjusted_value            3 false of     3 cited
+                                not a declared fact: 3
+    value_difference          3 false of     3 cited
+                                not a declared fact: 3
+    value_exceeds_incumbent    1 false of     1 cited
+                                not a declared fact: 1
+    transfer_margin           1 false of     1 cited
+                                not a declared fact: 1
+    signal                    1 false of     2 cited | numeric 1: within 0.000 / 1.000 / 1.000 Mbps | median error 0.0362 Mbps, max 0.0362 Mbps
+                                on the experience scale (error / 6): within 1.000 / 1.000 / 1.000
+    value_penalty             1 false of     1 cited
+                                not a declared fact: 1
+    edge2_vs_local            1 false of     1 cited
+                                not a declared fact: 1
+    experience-scale facts   66        | within 0.364 / 0.742 / 0.833
+  dca: 14 false of 38604 cited facts
+    value                    10 false of    23 cited | numeric 10: within 0.100 / 0.700 / 0.800 | median error 0.0346, max 0.1225
+    current_experience        3 false of 11684 cited | numeric 3: within 0.000 / 0.000 / 0.000 | median error 0.7424, max 0.7500
+    value_calculation         1 false of     1 cited
+                                not a declared fact: 1
+    experience-scale facts   13        | within 0.077 / 0.538 / 0.615
+
+3. Post hoc, descriptive: grounds verified with tolerance 0.05 (declared 0.011), all else unchanged:
+  raw     pooled 1153/3797 = 0.3037; mean of trajectory rates 0.3023
+  dca_ap  pooled 3712/3841 = 0.9664; mean of trajectory rates 0.9663
+  dca     pooled 3891/3906 = 0.9962; mean of trajectory rates 0.9962
+  Delta1 (DCA - raw) mean +0.6938 over 20 trajectories (20 +, 0 0, 0 -); DCA-AP - raw +0.6639
