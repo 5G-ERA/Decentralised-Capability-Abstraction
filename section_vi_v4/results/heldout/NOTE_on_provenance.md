@@ -28,8 +28,10 @@ is left as frozen.
 
 **The E2 records.** Together they take 238 MB.
 
-- Only those of trajectory S-dip 9400 are in this repository, in `e2_records_S-dip_9400/`.
+- Only those of trajectories S-dip 9400 and S-dip 9425 are in this repository, in `e2_records_S-dip_9400/` and
+  `e2_records_S-dip_9425/`.
 - `e2_records_manifest.json` gives the SHA-256 of every record.
 
 **`boundary_S-dip_9400_t60.json`** is the interface example: one held-out boundary, in the three arms, replayed from
-the released code by `post_freeze/boundary_record.py`. The commands are in `post_freeze/README.md`.
+the released code by `post_freeze/boundary_record.py`. **`boundary_S-dip_9425_t49.json`** is the alternative given in
+Results S2, where the adverse capability is the incumbent. The commands are in `post_freeze/README.md`.

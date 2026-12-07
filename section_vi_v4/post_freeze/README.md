@@ -37,8 +37,23 @@ python3 section_vi_v4/post_freeze/boundary_record.py --code ../dca-freeze/sectio
 The private fields come from the scenario series that the run read (`scenarios.build`). The output is
 `results/heldout/boundary_S-dip_9400_t60.json`.
 
+**The alternative in Results S2**, where the adverse capability is the incumbent: S-dip 9425, t = 49. The same two
+commands, with that trajectory's records:
+
+```
+R=$PWD/section_vi_v4/results/heldout/e2_records_S-dip_9425
+(cd ../dca-freeze/section_vi_v4/scripts && python3 e2_reverify_family.py "$R" --step reservado)
+python3 section_vi_v4/post_freeze/boundary_record.py --code ../dca-freeze/section_vi_v4/scripts \
+    --records "$R" --family S-dip --seed 9425 --t 49 --out /tmp/boundary_S-dip_9425_t49.json
+```
+
+The output is `results/heldout/boundary_S-dip_9425_t49.json`.
+
 ## The records
 
-`results/heldout/e2_records_S-dip_9400/` holds the three arms' records of held-out trajectory S-dip 9400, as the run
-wrote them. Their SHA-256 values are those in `results/heldout/e2_records_manifest.json`. The other trajectories'
-records are not in the repository.
+`results/heldout/e2_records_S-dip_9400/` and `results/heldout/e2_records_S-dip_9425/` hold the three arms' records of
+held-out trajectories S-dip 9400 and S-dip 9425, as the run wrote them. Their SHA-256 values are those in
+`results/heldout/e2_records_manifest.json`. The other trajectories' records are not in the repository.
+
+The re-verifier writes `reverificado_reservado.{json,txt}` beside the records. Those two files are not part of the
+repository.
