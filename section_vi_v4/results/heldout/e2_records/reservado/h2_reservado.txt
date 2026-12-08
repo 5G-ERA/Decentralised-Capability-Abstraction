@@ -1,0 +1,5 @@
+trajectories with all three arms: 16 (S-dip, S-load)
+compliant         raw 0.997 (n 319), DCA-AP 0.997 (n 307), DCA 0.997 (n 328) -> share 2.425
+grounds_verified  raw 0.226 (n 319), DCA-AP 0.935 (n 307), DCA 0.997 (n 328) -> share 0.081   <- H2 metric
+reconstructed     raw 0.197 (n 319), DCA-AP 0.935 (n 307), DCA 0.997 (n 328) -> share 0.078
+95% interval clustered by trajectory (grounds_verified): [0.036, 0.119]; 0 of 2000 resamples without a share

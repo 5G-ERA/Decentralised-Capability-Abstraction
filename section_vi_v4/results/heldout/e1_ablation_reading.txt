@@ -1,0 +1,27 @@
+== Release C, held-out banks, condition ablations
+S-base  -C_auth           noncompliant 310 (also successor conflicts 0); successor conflicts 0 (after a transfer 0, loaded 0); failing boundaries 310; noncompliant at adverse 310/1856, at critical 310/564, where support differs 0/2; loaded 0; transient 9.00
+S-base  -C_loc            noncompliant 0 (also successor conflicts 0); successor conflicts 808 (after a transfer 808, loaded 0); failing boundaries 808; noncompliant at adverse 0/1868, at critical 0/248, where support differs 0/4; loaded 0; transient 9.00
+S-base  lock not carried  noncompliant 0 (also successor conflicts 0); successor conflicts 412 (after a transfer 412, loaded 0); failing boundaries 412; noncompliant at adverse 0/1856, at critical 0/254, where support differs 0/2; loaded 0; transient 9.00
+S-dip   -C_auth           noncompliant 722 (also successor conflicts 0); successor conflicts 0 (after a transfer 0, loaded 0); failing boundaries 722; noncompliant at adverse 722/1731, at critical 722/897, where support differs 0/1; loaded 0; transient 9.00
+S-dip   -C_loc            noncompliant 0 (also successor conflicts 0); successor conflicts 472 (after a transfer 472, loaded 0); failing boundaries 472; noncompliant at adverse 0/1751, at critical 0/236, where support differs 0/0; loaded 0; transient 9.00
+S-dip   lock not carried  noncompliant 0 (also successor conflicts 0); successor conflicts 276 (after a transfer 276, loaded 0); failing boundaries 276; noncompliant at adverse 0/1725, at critical 0/237, where support differs 0/3; loaded 0; transient 9.00
+S-load  -C_auth           noncompliant 391 (also successor conflicts 0); successor conflicts 0 (after a transfer 0, loaded 0); failing boundaries 391; noncompliant at adverse 373/641, at critical 373/429, where support differs 344/368; loaded 2343; transient 9.20
+S-load  -C_loc            noncompliant 556 (also successor conflicts 556); successor conflicts 1178 (after a transfer 172, loaded 1055); failing boundaries 1178; noncompliant at adverse 520/812, at critical 520/560, where support differs 556/561; loaded 2343; transient 9.48
+S-load  lock not carried  noncompliant 0 (also successor conflicts 0); successor conflicts 299 (after a transfer 299, loaded 233); failing boundaries 299; noncompliant at adverse 0/413, at critical 0/145, where support differs 0/117; loaded 2343; transient 9.00
+S-asym  -C_auth           noncompliant 32 (also successor conflicts 0); successor conflicts 0 (after a transfer 0, loaded 0); failing boundaries 32; noncompliant at adverse 32/373, at critical 32/73, where support differs 0/0; loaded 0; transient 9.00
+S-asym  -C_loc            noncompliant 0 (also successor conflicts 0); successor conflicts 148 (after a transfer 148, loaded 0); failing boundaries 148; noncompliant at adverse 0/374, at critical 0/41, where support differs 0/0; loaded 0; transient 9.00
+S-asym  lock not carried  noncompliant 0 (also successor conflicts 0); successor conflicts 74 (after a transfer 74, loaded 0); failing boundaries 74; noncompliant at adverse 0/373, at critical 0/41, where support differs 0/0; loaded 0; transient 9.00
+totals: {"auth": {"noncompliant": 1455, "successor_conflicts": 0, "noncompliant_and_successor": 0, "failing_boundaries": 1455, "noncompliant_adverse_incl_locked": 1437, "adverse_incl_locked": 4601, "noncompliant_critical": 1437, "critical": 1963, "noncompliant_differs_support": 344, "differs_support": 371, "loaded": 2343}, "loc": {"noncompliant": 556, "successor_conflicts": 2606, "noncompliant_and_successor": 556, "failing_boundaries": 2606, "noncompliant_adverse_incl_locked": 520, "adverse_incl_locked": 4805, "noncompliant_critical": 520, "critical": 1085, "noncompliant_differs_support": 556, "differs_support": 565, "loaded": 2343}, "successor": {"noncompliant": 0, "successor_conflicts": 1061, "noncompliant_and_successor": 0, "failing_boundaries": 1061, "noncompliant_adverse_incl_locked": 0, "adverse_incl_locked": 4367, "noncompliant_critical": 0, "critical": 677, "noncompliant_differs_support": 0, "differs_support": 122, "loaded": 2343}}
+== Initial transient of the reference resolver, per trajectory
+A S-base  {'6': 300}
+A S-dip   {'6': 50}
+A S-load  {'6': 49, '7': 1}
+A S-asym  {'6': 50}
+B S-base  {'7': 300}
+B S-dip   {'7': 50}
+B S-load  {'7': 50}
+B S-asym  {'7': 50}
+C S-base  {'9': 300}
+C S-dip   {'9': 50}
+C S-load  {'9': 50}
+C S-asym  {'9': 50}

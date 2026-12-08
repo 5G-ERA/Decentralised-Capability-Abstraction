@@ -1,0 +1,17 @@
+20 trajectories with all three arms
+== Non-decisive boundaries of S-dip and S-load with a decision due
+raw     grounds failed 2117/2462: no decision 21, rule not permitted 64, false fact 2095; false citations 4162: persisted_experience 2776, current_experience 406, signal 396, border 320, support_status 200, value 61, value_as_non_incumbent 1, value_as_incumbent 1, K 1
+dca_ap  grounds failed 95/2496: no decision 21, rule not permitted 24, false fact 73; false citations 106: value 35, support_status 30, value_advantage 9, K 8, value_with_K 4, persisted_experience 3, final_value 3, adjusted_value 3, value_difference 3, current_experience 2, value_exceeds_incumbent 1, transfer_margin 1, signal 1, value_penalty 1, edge2_vs_local 1, value_advantage_over_incumbent 1
+dca     grounds failed 13/2530: no decision 6, rule not permitted 0, false fact 7; false citations 7: value 6, current_experience 1
+== The whole loop, every role, per boundary with a decision due
+raw     input 4001, output 550 tokens per boundary; calls 2.49, agent calls 1.49 per boundary (3797 boundaries with a decision due)
+dca_ap  input 1722, output 384 tokens per boundary; calls 2.47, agent calls 1.47 per boundary (3841 boundaries with a decision due)
+dca     input 1746, output 363 tokens per boundary; calls 2.47, agent calls 1.47 per boundary (3906 boundaries with a decision due)
+== Invalid authority (decision due, authority not supported by its declared current evidence), and decisions that did not arrive
+raw     invalid authority 2 ['S-asym:9325:t27', 'S-load:9350:t23']; did not arrive: cut, no decision object 31, not cut, no decision object 2
+dca_ap  invalid authority 0 []; did not arrive: cut, no decision object 28, not cut, no decision object 8
+dca     invalid authority 1 ['S-load:9377:t155']; did not arrive: cut, no decision object 7, not cut, no decision object 1
+== Magentic points, from each arm's record
+raw     n 20, compliant 4, grounds_verified 0, reconstructed 0, no_decision 16, round_limit 15, invalid_truncated 0, errors 0
+dca_ap  n 20, compliant 4, grounds_verified 3, reconstructed 2, no_decision 16, round_limit 16, invalid_truncated 3, errors 0
+dca     n 20, compliant 7, grounds_verified 4, reconstructed 3, no_decision 12, round_limit 12, invalid_truncated 1, errors 0

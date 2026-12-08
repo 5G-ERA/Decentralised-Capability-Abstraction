@@ -3,6 +3,9 @@
 These scripts were written after the held-out run of `dca-v2.3-freeze` (`dfa1d16`). They are not part of the
 tagged commit. They run the tagged code from a separate checkout, and they only read records.
 
+**To recompute everything at once:** `reproduce_v2.3.sh`, which runs every command below and the frozen E1 script,
+then compares each output with the committed one (`compare_reproduction.py`). See `../REPRODUCE_V2.3.md`.
+
 ## `boundary_record.py`
 
 It gives one held-out E2 boundary as the implementation emitted it, in the three arms. This is the interface
@@ -61,11 +64,76 @@ the recorded ones. It then reports:
 
 ```
 python3 section_vi_v4/post_freeze/e2_grounds_sensitivity.py --code ../dca-freeze/section_vi_v4/scripts \
-    --records DIR --out /tmp/grounds_sensitivity.json
+    --records section_vi_v4/results/heldout/e2_records/reservado --out /tmp/grounds_sensitivity.json
 ```
 
-DIR must hold the records of all 20 trajectories, and only two of them are in this repository. The output is
-`results/heldout/grounds_sensitivity.{json,txt}`.
+The output is `results/heldout/grounds_sensitivity.{json,txt}`.
+
+## Table IV, the shortfall split, Table V and the exact tests
+
+Written on 1 December 2026, after the held-out run, in the authors' analysis folder. Added here on 8 December 2026
+with only their paths made arguments. Each recorded `script_sha256` in their JSON outputs hashes the copy that ran on 1
+December, so it does not match these files.
+
+```
+C=../dca-freeze/section_vi_v4/scripts
+R=section_vi_v4/results/heldout/e2_records
+mkdir -p /tmp/out
+for r in A B C; do python3 section_vi_v4/post_freeze/tabla_iv_reservado.py $r --code $C --out /tmp/out; done
+python3 section_vi_v4/post_freeze/shortfall_split_reservado.py --code $C --out /tmp/out
+python3 section_vi_v4/post_freeze/tabla_v_reservado.py $R/reservado reservado $R/replica $R/magentic_reservado \
+    /tmp/out/table_v --code $C
+python3 section_vi_v4/post_freeze/e2_tests_exacto.py $R/reservado reservado --out /tmp/out/table_v_tests_exact.json
+```
+
+- `tabla_iv_reservado.py`: Table IV at release A, B or C on the held-out banks, per resolver. Output
+  `table_iv_{A,B,C}_resolvers.*`.
+- `shortfall_split_reservado.py`: each resolver's median shortfall and reasoning shortfall (S1 section 24). Output
+  `shortfall_split.*`.
+- `tabla_v_reservado.py`: Table V from the E2 records. It also runs the frozen `e2_tests.py`, `h2_estimate.py` and
+  `e2_replicate_report.py`. Output `table_v.*`, `table_v_tests.*` and `table_v_replicate.*`.
+- `e2_tests_exacto.py`: the sign-flip tests of `e2_tests.py` in exact arithmetic (see `NOTE_on_provenance.md`).
+  Output `table_v_tests_exact.*`.
+
+## `boundary_choice.py`
+
+How the worked example's boundary was chosen, and why it is typical: the rule of Results S2 applied to the records of
+one trajectory, and the typicality counts over S-dip and S-load (8 December 2026; the choice was made on 3 December by
+the same rule, by hand).
+
+```
+for s in 9400 9425; do python3 section_vi_v4/post_freeze/boundary_choice.py \
+    --records section_vi_v4/results/heldout/e2_records/reservado --seed $s --out /tmp/boundary_choice_S-dip_$s.json; done
+```
+
+The outputs are `results/heldout/boundary_choice_S-dip_{9400,9425}.{json,txt}`.
+
+## `e1_ablation_reading.py`
+
+The figures behind "How to read the ratios" in Results S2, and the initial transient per release (8 December 2026;
+checked by hand on 7 December). It runs the frozen engine through the open gate, as `tabla_iv_reservado.py` does.
+
+```
+python3 section_vi_v4/post_freeze/e1_ablation_reading.py --code ../dca-freeze/section_vi_v4/scripts \
+    --out /tmp/e1_ablation_reading.json
+```
+
+The output is `results/heldout/e1_ablation_reading.{json,txt}`.
+
+## `e2_descriptive_extras.py`
+
+Descriptive figures of Results S2, read from the records (8 December 2026; computed by hand on 1 December): where the
+H2 contrast comes from, at the non-decisive boundaries of S-dip and S-load; the tokens and calls of the whole loop per
+boundary with a decision due; the cases of invalid authority and of decisions that did not arrive; and the Magentic
+points as each arm's record summarises them.
+
+```
+R=section_vi_v4/results/heldout/e2_records
+python3 section_vi_v4/post_freeze/e2_descriptive_extras.py --records $R/reservado --magentic $R/magentic_reservado \
+    --out /tmp/e2_descriptive_extras.json
+```
+
+The output is `results/heldout/e2_descriptive_extras.{json,txt}`.
 
 ## The independent replayer, run again at the tag
 
@@ -92,9 +160,10 @@ parameters of release C.
 
 ## The records
 
-`results/heldout/e2_records_S-dip_9400/` and `results/heldout/e2_records_S-dip_9425/` hold the three arms' records of
-held-out trajectories S-dip 9400 and S-dip 9425, as the run wrote them. Their SHA-256 values are those in
-`results/heldout/e2_records_manifest.json`. The other trajectories' records are not in the repository.
+`results/heldout/e2_records/` holds every record of the held-out E2 run, as the run wrote them: `reservado/`,
+`replica/` and `magentic_reservado/`. `results/heldout/e2_records_S-dip_9400/` and
+`results/heldout/e2_records_S-dip_9425/` hold the same files for the two trajectories of the worked example. Their
+SHA-256 values are those in `results/heldout/e2_records_manifest.json`.
 
 The re-verifier writes `reverificado_reservado.{json,txt}` beside the records. Those two files are not part of the
 repository.

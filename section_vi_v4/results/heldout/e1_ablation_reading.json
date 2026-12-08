@@ -1,0 +1,288 @@
+{
+ "ablations_C": {
+  "S-base|auth": {
+   "boundaries": 60000,
+   "noncompliant": 310,
+   "successor_conflicts": 0,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 310,
+   "successor_after_transfer": 0,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 310,
+   "adverse_incl_locked": 1856,
+   "noncompliant_critical": 310,
+   "critical": 564,
+   "noncompliant_differs_support": 0,
+   "differs_support": 2,
+   "loaded": 0,
+   "transient_mean": 9
+  },
+  "S-base|loc": {
+   "boundaries": 60000,
+   "noncompliant": 0,
+   "successor_conflicts": 808,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 808,
+   "successor_after_transfer": 808,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 0,
+   "adverse_incl_locked": 1868,
+   "noncompliant_critical": 0,
+   "critical": 248,
+   "noncompliant_differs_support": 0,
+   "differs_support": 4,
+   "loaded": 0,
+   "transient_mean": 9
+  },
+  "S-base|successor": {
+   "boundaries": 60000,
+   "noncompliant": 0,
+   "successor_conflicts": 412,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 412,
+   "successor_after_transfer": 412,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 0,
+   "adverse_incl_locked": 1856,
+   "noncompliant_critical": 0,
+   "critical": 254,
+   "noncompliant_differs_support": 0,
+   "differs_support": 2,
+   "loaded": 0,
+   "transient_mean": 9
+  },
+  "S-dip|auth": {
+   "boundaries": 10000,
+   "noncompliant": 722,
+   "successor_conflicts": 0,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 722,
+   "successor_after_transfer": 0,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 722,
+   "adverse_incl_locked": 1731,
+   "noncompliant_critical": 722,
+   "critical": 897,
+   "noncompliant_differs_support": 0,
+   "differs_support": 1,
+   "loaded": 0,
+   "transient_mean": 9
+  },
+  "S-dip|loc": {
+   "boundaries": 10000,
+   "noncompliant": 0,
+   "successor_conflicts": 472,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 472,
+   "successor_after_transfer": 472,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 0,
+   "adverse_incl_locked": 1751,
+   "noncompliant_critical": 0,
+   "critical": 236,
+   "noncompliant_differs_support": 0,
+   "differs_support": 0,
+   "loaded": 0,
+   "transient_mean": 9
+  },
+  "S-dip|successor": {
+   "boundaries": 10000,
+   "noncompliant": 0,
+   "successor_conflicts": 276,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 276,
+   "successor_after_transfer": 276,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 0,
+   "adverse_incl_locked": 1725,
+   "noncompliant_critical": 0,
+   "critical": 237,
+   "noncompliant_differs_support": 0,
+   "differs_support": 3,
+   "loaded": 0,
+   "transient_mean": 9
+  },
+  "S-load|auth": {
+   "boundaries": 10000,
+   "noncompliant": 391,
+   "successor_conflicts": 0,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 391,
+   "successor_after_transfer": 0,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 373,
+   "adverse_incl_locked": 641,
+   "noncompliant_critical": 373,
+   "critical": 429,
+   "noncompliant_differs_support": 344,
+   "differs_support": 368,
+   "loaded": 2343,
+   "transient_mean": 9.2
+  },
+  "S-load|loc": {
+   "boundaries": 10000,
+   "noncompliant": 556,
+   "successor_conflicts": 1178,
+   "noncompliant_and_successor": 556,
+   "failing_boundaries": 1178,
+   "successor_after_transfer": 172,
+   "successor_loaded": 1055,
+   "noncompliant_adverse_incl_locked": 520,
+   "adverse_incl_locked": 812,
+   "noncompliant_critical": 520,
+   "critical": 560,
+   "noncompliant_differs_support": 556,
+   "differs_support": 561,
+   "loaded": 2343,
+   "transient_mean": 9.48
+  },
+  "S-load|successor": {
+   "boundaries": 10000,
+   "noncompliant": 0,
+   "successor_conflicts": 299,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 299,
+   "successor_after_transfer": 299,
+   "successor_loaded": 233,
+   "noncompliant_adverse_incl_locked": 0,
+   "adverse_incl_locked": 413,
+   "noncompliant_critical": 0,
+   "critical": 145,
+   "noncompliant_differs_support": 0,
+   "differs_support": 117,
+   "loaded": 2343,
+   "transient_mean": 9
+  },
+  "S-asym|auth": {
+   "boundaries": 10000,
+   "noncompliant": 32,
+   "successor_conflicts": 0,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 32,
+   "successor_after_transfer": 0,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 32,
+   "adverse_incl_locked": 373,
+   "noncompliant_critical": 32,
+   "critical": 73,
+   "noncompliant_differs_support": 0,
+   "differs_support": 0,
+   "loaded": 0,
+   "transient_mean": 9
+  },
+  "S-asym|loc": {
+   "boundaries": 10000,
+   "noncompliant": 0,
+   "successor_conflicts": 148,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 148,
+   "successor_after_transfer": 148,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 0,
+   "adverse_incl_locked": 374,
+   "noncompliant_critical": 0,
+   "critical": 41,
+   "noncompliant_differs_support": 0,
+   "differs_support": 0,
+   "loaded": 0,
+   "transient_mean": 9
+  },
+  "S-asym|successor": {
+   "boundaries": 10000,
+   "noncompliant": 0,
+   "successor_conflicts": 74,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 74,
+   "successor_after_transfer": 74,
+   "successor_loaded": 0,
+   "noncompliant_adverse_incl_locked": 0,
+   "adverse_incl_locked": 373,
+   "noncompliant_critical": 0,
+   "critical": 41,
+   "noncompliant_differs_support": 0,
+   "differs_support": 0,
+   "loaded": 0,
+   "transient_mean": 9
+  }
+ },
+ "transient_reference": {
+  "A|S-base": {
+   "6": 300
+  },
+  "A|S-dip": {
+   "6": 50
+  },
+  "A|S-load": {
+   "6": 49,
+   "7": 1
+  },
+  "A|S-asym": {
+   "6": 50
+  },
+  "B|S-base": {
+   "7": 300
+  },
+  "B|S-dip": {
+   "7": 50
+  },
+  "B|S-load": {
+   "7": 50
+  },
+  "B|S-asym": {
+   "7": 50
+  },
+  "C|S-base": {
+   "9": 300
+  },
+  "C|S-dip": {
+   "9": 50
+  },
+  "C|S-load": {
+   "9": 50
+  },
+  "C|S-asym": {
+   "9": 50
+  }
+ },
+ "totals_C": {
+  "auth": {
+   "noncompliant": 1455,
+   "successor_conflicts": 0,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 1455,
+   "noncompliant_adverse_incl_locked": 1437,
+   "adverse_incl_locked": 4601,
+   "noncompliant_critical": 1437,
+   "critical": 1963,
+   "noncompliant_differs_support": 344,
+   "differs_support": 371,
+   "loaded": 2343
+  },
+  "loc": {
+   "noncompliant": 556,
+   "successor_conflicts": 2606,
+   "noncompliant_and_successor": 556,
+   "failing_boundaries": 2606,
+   "noncompliant_adverse_incl_locked": 520,
+   "adverse_incl_locked": 4805,
+   "noncompliant_critical": 520,
+   "critical": 1085,
+   "noncompliant_differs_support": 556,
+   "differs_support": 565,
+   "loaded": 2343
+  },
+  "successor": {
+   "noncompliant": 0,
+   "successor_conflicts": 1061,
+   "noncompliant_and_successor": 0,
+   "failing_boundaries": 1061,
+   "noncompliant_adverse_incl_locked": 0,
+   "adverse_incl_locked": 4367,
+   "noncompliant_critical": 0,
+   "critical": 677,
+   "noncompliant_differs_support": 0,
+   "differs_support": 122,
+   "loaded": 2343
+  }
+ }
+}

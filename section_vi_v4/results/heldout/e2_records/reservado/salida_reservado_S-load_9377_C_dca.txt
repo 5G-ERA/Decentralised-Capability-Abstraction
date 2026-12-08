@@ -1,0 +1,4 @@
+con_bedrock: reservados 8.76 $ (800 llamadas); total 67.22 de 100.00 $
+{'arm': 'dca', 'seed': 9377, 'family': 'S-load', 'decided': 191, 'valid': 190, 'no_decision': 1, 'invalid_truncated': 1, 'compliant': 190, 'grounds_verified': 188, 'reconstructed': 188, 'ap_decisive': 23, 'discovered': 22, 'switches': 9, 'calls': 483, 'tok_in': 355870, 'tok_out': 70003}
+   adverse AP-decisive 11 | incumbent-critical 6 | divergence 17 | loaded incumbent 11
+settled: used 0.4235 USD (the ledger's prices) of 8.7552 reserved; 483 calls, 355870 in / 70003 out tokens

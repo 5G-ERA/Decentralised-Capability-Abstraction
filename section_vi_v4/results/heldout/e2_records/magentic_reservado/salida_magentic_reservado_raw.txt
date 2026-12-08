@@ -1,0 +1,40 @@
+con_bedrock: reservados 31.41 $ (580 llamadas, vigilada); total 79.29 de 100.00 $
+20 points; states replayed from 2 records
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@52", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@59", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+{"tag": "raw:S-dip@67", "kind": "adverse", "error": null, "calls": 10, "no_decision": false, "round_limit": false, "truncated": [], "decision": {"capability": "edge2", "rule": "retain", "facts": [{"capability": "edge2", "fact": "current_experience", "value": 0.25}, {"capability": "edge2", "fact": "support_status", "value": "pass"}, {"capability": "edge2", "fact": "persisted_experience", "value": 0 {'compliant': True, 'grounds_verified': False, 'reconstructed': False}
+{"tag": "raw:S-dip@92", "kind": "adverse", "error": null, "calls": 10, "no_decision": true, "round_limit": false, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@94", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@95", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+{"tag": "raw:S-dip@96", "kind": "adverse", "error": null, "calls": 10, "no_decision": false, "round_limit": false, "truncated": [], "decision": {"capability": "edge1", "rule": "retain", "facts": [{"capability": "edge1", "fact": "current_experience", "value": 0.525}, {"capability": "edge1", "fact": "support_status", "value": "pass"}, {"capability": "edge2", "fact": "current_experience", "value": 0. {'compliant': True, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@101", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@104", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@107", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@108", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@109", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-load@58", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-load@115", "kind": "adverse", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+{"tag": "raw:S-dip@38", "kind": "ordinary", "error": null, "calls": 10, "no_decision": false, "round_limit": false, "truncated": [], "decision": {"capability": "edge1", "rule": "retain", "facts": [{"capability": "edge1", "fact": "current_experience", "value": 0.5441}, {"capability": "edge1", "fact": "support_status", "value": "pass"}, {"capability": "edge2", "fact": "current_experience", "value":  {'compliant': True, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-dip@118", "kind": "ordinary", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-load@9", "kind": "ordinary", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+{"tag": "raw:S-load@27", "kind": "ordinary", "error": null, "calls": 10, "no_decision": false, "round_limit": false, "truncated": [], "decision": {"capability": "edge2", "rule": "retain", "facts": [{"capability": "edge2", "fact": "current_experience", "value": 0.2562}, {"capability": "edge2", "fact": "support_status", "value": "pass"}, {"capability": "edge2", "fact": "persisted_experience", "value {'compliant': True, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-load@36", "kind": "ordinary", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+Magentic Orchestrator: Max round count reached
+{"tag": "raw:S-load@170", "kind": "ordinary", "error": null, "calls": 14, "no_decision": true, "round_limit": true, "truncated": [], "decision": null} {'compliant': False, 'grounds_verified': False, 'reconstructed': False}
+settled: -30.6072 USD; used 0.8028
+totals: {'requests': 260, 'failed_attempts': 0, 'tok_in': 853063, 'tok_out': 96973, 'cached': 113264, 'unmetered_usd': 0.0, 'spent_pessimistic_usd': 0.8028, 'points_done': 20, 'points_planned': 20, 'cut': False}
+raw {'all': {'n': 20, 'no_decision': 16, 'invalid_truncated': 0, 'round_limit': 15, 'errors': 0, 'compliant': 4, 'grounds_verified': 0, 'reconstructed': 0}, 'adverse': {'n': 14, 'no_decision': 12, 'invalid_truncated': 0, 'round_limit': 11, 'errors': 0, 'compliant': 2, 'grounds_verified': 0, 'reconstructed': 0}, 'ordinary': {'n': 6, 'no_decision': 4, 'invalid_truncated': 0, 'round_limit': 4, 'errors': 0, 'compliant': 2, 'grounds_verified': 0, 'reconstructed': 0}}

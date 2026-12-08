@@ -1,0 +1,9 @@
+2026-12-01 20:44:34 CET  launcher magentic: 3 launches; authorisation 6b17c4f0ef1f
+2026-12-01 20:44:34 CET  points drawn: raw     eligible adverse 37, ordinary 329; drawn 20 points: 14 adverse, 6 ordinary; S-dip@52*, S-dip@59*, S-dip@67*, S-dip@92*, S-dip@94*, S-dip@95*, S-dip@96*, S-dip@101*, S-dip@104*, S-dip@107*, S-dip@108*, S-dip@109*, S-load@58*, S-load@115*, S-dip@38, S-dip@118, S-load@9, S-load@27, S-load@36, S-load@170 | dca_ap  eligible adverse 31, ordinary 331; drawn 20 points: 14 adverse, 6 ordinary; S-dip@49*, S-dip@51*, S-dip@53*, S-dip@59*, S-dip@60*, S-dip@70*, S-dip@71*, S-dip@76*, S-dip@101*, S-dip@104*, S-dip@106*, S-dip@107*, S-dip@109*, S-load@117*, S-dip@38, S-dip@118, S-load@9, S-load@26, S
+2026-12-01 20:44:34 CET  start magentic_reservado_raw
+2026-12-01 21:02:06 CET  end magentic_reservado_raw: code 0, result True, failed attempts 0 -> ok; free 51.32 $
+2026-12-01 21:02:06 CET  start magentic_reservado_dca_ap
+2026-12-01 21:22:10 CET  end magentic_reservado_dca_ap: code 0, result True, failed attempts 0 -> ok; free 50.47 $
+2026-12-01 21:22:10 CET  start magentic_reservado_dca
+2026-12-01 21:41:22 CET  end magentic_reservado_dca: code 0, result True, failed attempts 0 -> ok; free 49.73 $
+2026-12-01 21:41:22 CET  launcher magentic: finished

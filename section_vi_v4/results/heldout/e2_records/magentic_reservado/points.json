@@ -1,0 +1,332 @@
+{
+ "raw": {
+  "seeds": {
+   "S-dip": 9400,
+   "S-load": 9350
+  },
+  "eligible_adverse": 37,
+  "eligible_ordinary": 329,
+  "points": [
+   {
+    "family": "S-dip",
+    "t": 52,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 59,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 67,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 92,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 94,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 95,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 96,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 101,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 104,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 107,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 108,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 109,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-load",
+    "t": 58,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-load",
+    "t": 115,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 38,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-dip",
+    "t": 118,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 9,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 27,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 36,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 170,
+    "kind": "ordinary"
+   }
+  ]
+ },
+ "dca_ap": {
+  "seeds": {
+   "S-dip": 9400,
+   "S-load": 9350
+  },
+  "eligible_adverse": 31,
+  "eligible_ordinary": 331,
+  "points": [
+   {
+    "family": "S-dip",
+    "t": 49,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 51,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 53,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 59,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 60,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 70,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 71,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 76,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 101,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 104,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 106,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 107,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 109,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-load",
+    "t": 117,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 38,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-dip",
+    "t": 118,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 9,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 26,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 34,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 168,
+    "kind": "ordinary"
+   }
+  ]
+ },
+ "dca": {
+  "seeds": {
+   "S-dip": 9400,
+   "S-load": 9350
+  },
+  "eligible_adverse": 36,
+  "eligible_ordinary": 334,
+  "points": [
+   {
+    "family": "S-dip",
+    "t": 52,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 53,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 59,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 67,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 94,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 95,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 96,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 101,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 103,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 106,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 107,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 109,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-load",
+    "t": 58,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-load",
+    "t": 115,
+    "kind": "adverse"
+   },
+   {
+    "family": "S-dip",
+    "t": 38,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-dip",
+    "t": 116,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-dip",
+    "t": 198,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 24,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 32,
+    "kind": "ordinary"
+   },
+   {
+    "family": "S-load",
+    "t": 165,
+    "kind": "ordinary"
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+2026-12-01 14:38:50 CET  launcher e2 shard 1/4: 15 launches; authorisation 9bcfed84b5f6
+2026-12-01 14:38:50 CET  start reservado_S-dip_9400_C_raw
+2026-12-01 14:38:55 CET  launcher e2 shard 2/4: 15 launches; authorisation 9bcfed84b5f6
+2026-12-01 14:38:55 CET  start reservado_S-dip_9400_C_dca_ap
+2026-12-01 14:39:00 CET  launcher e2 shard 3/4: 15 launches; authorisation 9bcfed84b5f6
+2026-12-01 14:39:00 CET  start reservado_S-dip_9400_C_dca
+2026-12-01 14:39:05 CET  launcher e2 shard 4/4: 15 launches; authorisation 9bcfed84b5f6
+2026-12-01 14:39:05 CET  start reservado_S-dip_9401_C_raw
+2026-12-01 14:55:59 CET  end reservado_S-dip_9400_C_dca: code 0, 453 attempts logged, 0 failed (retried), settled True, result True -> ok; free 63.72 $
+2026-12-01 14:55:59 CET  start reservado_S-dip_9402_C_raw
+2026-12-01 14:57:00 CET  end reservado_S-dip_9400_C_dca_ap: code 0, 438 attempts logged, 0 failed (retried), settled True, result True -> ok; free 63.32 $
+2026-12-01 14:57:00 CET  start reservado_S-dip_9401_C_dca
+2026-12-01 15:00:15 CET  end reservado_S-dip_9400_C_raw: code 0, 453 attempts logged, 0 failed (retried), settled True, result True -> ok; free 62.63 $
+2026-12-01 15:00:15 CET  start reservado_S-dip_9401_C_dca_ap
+2026-12-01 15:06:40 CET  end reservado_S-dip_9401_C_raw: code 0, 468 attempts logged, 0 failed (retried), settled True, result True -> ok; free 61.82 $
+2026-12-01 15:06:40 CET  start reservado_S-dip_9402_C_dca_ap
+2026-12-01 15:15:52 CET  end reservado_S-dip_9401_C_dca: code 0, 476 attempts logged, 0 failed (retried), settled True, result True -> ok; free 61.42 $
+2026-12-01 15:15:52 CET  start reservado_S-dip_9403_C_raw
+2026-12-01 15:20:25 CET  end reservado_S-dip_9401_C_dca_ap: code 0, 474 attempts logged, 0 failed (retried), settled True, result True -> ok; free 61.00 $
+2026-12-01 15:20:25 CET  start reservado_S-dip_9402_C_dca
+2026-12-01 15:23:01 CET  end reservado_S-dip_9402_C_raw: code 0, 518 attempts logged, 0 failed (retried), settled True, result True -> ok; free 60.17 $
+2026-12-01 15:23:01 CET  start reservado_S-dip_9403_C_dca_ap
+2026-12-01 15:27:25 CET  end reservado_S-dip_9402_C_dca_ap: code 0, 510 attempts logged, 0 failed (retried), settled True, result True -> ok; free 59.73 $
+2026-12-01 15:27:25 CET  start reservado_S-dip_9403_C_dca
+2026-12-01 15:39:03 CET  end reservado_S-dip_9402_C_dca: code 0, 521 attempts logged, 0 failed (retried), settled True, result True -> ok; free 59.30 $
+2026-12-01 15:39:03 CET  start reservado_S-dip_9425_C_raw
+2026-12-01 15:40:03 CET  end reservado_S-dip_9403_C_raw: code 0, 518 attempts logged, 0 failed (retried), settled True, result True -> ok; free 58.50 $
+2026-12-01 15:40:03 CET  start reservado_S-dip_9425_C_dca_ap
+2026-12-01 15:41:54 CET  end reservado_S-dip_9403_C_dca_ap: code 0, 499 attempts logged, 0 failed (retried), settled True, result True -> ok; free 58.08 $
+2026-12-01 15:41:54 CET  start reservado_S-dip_9425_C_dca
+2026-12-01 15:46:04 CET  end reservado_S-dip_9403_C_dca: code 0, 518 attempts logged, 0 failed (retried), settled True, result True -> ok; free 57.65 $
+2026-12-01 15:46:04 CET  start reservado_S-dip_9426_C_raw
+2026-12-01 15:58:52 CET  end reservado_S-dip_9425_C_dca_ap: code 0, 444 attempts logged, 0 failed (retried), settled True, result True -> ok; free 57.24 $
+2026-12-01 15:58:52 CET  start reservado_S-dip_9426_C_dca
+2026-12-01 15:59:36 CET  end reservado_S-dip_9425_C_dca: code 0, 445 attempts logged, 0 failed (retried), settled True, result True -> ok; free 56.84 $
+2026-12-01 15:59:36 CET  start reservado_S-dip_9427_C_raw
+2026-12-01 16:03:39 CET  end reservado_S-dip_9425_C_raw: code 0, 437 attempts logged, 0 failed (retried), settled True, result True -> ok; free 56.12 $
+2026-12-01 16:03:39 CET  start reservado_S-dip_9426_C_dca_ap
+2026-12-01 16:11:47 CET  end reservado_S-dip_9426_C_raw: code 0, 479 attempts logged, 0 failed (retried), settled True, result True -> ok; free 55.32 $
+2026-12-01 16:11:47 CET  start reservado_S-dip_9427_C_dca_ap
+2026-12-01 16:16:55 CET  end reservado_S-dip_9426_C_dca: code 0, 481 attempts logged, 0 failed (retried), settled True, result True -> ok; free 54.90 $
+2026-12-01 16:16:55 CET  start reservado_S-dip_9428_C_raw
+2026-12-01 16:21:27 CET  end reservado_S-dip_9426_C_dca_ap: code 0, 476 attempts logged, 0 failed (retried), settled True, result True -> ok; free 54.48 $
+2026-12-01 16:21:27 CET  start reservado_S-dip_9427_C_dca
+2026-12-01 16:24:20 CET  end reservado_S-dip_9427_C_raw: code 0, 514 attempts logged, 0 failed (retried), settled True, result True -> ok; free 53.64 $
+2026-12-01 16:24:20 CET  start reservado_S-dip_9428_C_dca_ap
+2026-12-01 16:31:44 CET  end reservado_S-dip_9427_C_dca_ap: code 0, 517 attempts logged, 0 failed (retried), settled True, result True -> ok; free 53.21 $
+2026-12-01 16:31:44 CET  start reservado_S-dip_9428_C_dca
+2026-12-01 16:40:45 CET  end reservado_S-dip_9427_C_dca: code 0, 518 attempts logged, 0 failed (retried), settled True, result True -> ok; free 52.78 $
+2026-12-01 16:40:45 CET  start reservado_S-load_9350_C_raw
+2026-12-01 16:42:56 CET  end reservado_S-dip_9428_C_raw: code 0, 441 attempts logged, 0 failed (retried), settled True, result True -> ok; free 52.04 $
+2026-12-01 16:42:56 CET  start reservado_S-load_9350_C_dca_ap
+2026-12-01 16:43:53 CET  end reservado_S-dip_9428_C_dca_ap: code 0, 434 attempts logged, 0 failed (retried), settled True, result True -> ok; free 51.64 $
+2026-12-01 16:43:53 CET  start reservado_S-load_9350_C_dca
+2026-12-01 16:52:09 CET  end reservado_S-dip_9428_C_dca: code 0, 445 attempts logged, 0 failed (retried), settled True, result True -> ok; free 51.24 $
+2026-12-01 16:52:09 CET  start reservado_S-load_9351_C_raw
+2026-12-01 17:03:33 CET  end reservado_S-load_9350_C_dca: code 0, 465 attempts logged, 0 failed (retried), settled True, result True -> ok; free 50.82 $
+2026-12-01 17:03:33 CET  start reservado_S-load_9352_C_raw
+2026-12-01 17:03:52 CET  end reservado_S-load_9350_C_dca_ap: code 0, 460 attempts logged, 0 failed (retried), settled True, result True -> ok; free 50.40 $
+2026-12-01 17:03:52 CET  start reservado_S-load_9351_C_dca
+2026-12-01 17:07:30 CET  end reservado_S-load_9350_C_raw: code 0, 455 attempts logged, 0 failed (retried), settled True, result True -> ok; free 49.65 $
+2026-12-01 17:07:30 CET  start reservado_S-load_9351_C_dca_ap
+2026-12-01 17:18:16 CET  end reservado_S-load_9351_C_raw: code 0, 510 attempts logged, 0 failed (retried), settled True, result True -> ok; free 48.83 $
+2026-12-01 17:18:16 CET  start reservado_S-load_9352_C_dca_ap
+2026-12-01 17:24:42 CET  end reservado_S-load_9351_C_dca: code 0, 525 attempts logged, 0 failed (retried), settled True, result True -> ok; free 48.39 $
+2026-12-01 17:24:42 CET  start reservado_S-load_9353_C_raw
+2026-12-01 17:28:10 CET  end reservado_S-load_9351_C_dca_ap: code 0, 513 attempts logged, 0 failed (retried), settled True, result True -> ok; free 47.96 $
+2026-12-01 17:28:10 CET  start reservado_S-load_9352_C_dca
+2026-12-01 17:29:11 CET  end reservado_S-load_9352_C_raw: code 0, 465 attempts logged, 0 failed (retried), settled True, result True -> ok; free 47.22 $
+2026-12-01 17:29:11 CET  start reservado_S-load_9353_C_dca_ap
+2026-12-01 17:37:36 CET  end reservado_S-load_9352_C_dca_ap: code 0, 474 attempts logged, 0 failed (retried), settled True, result True -> ok; free 46.80 $
+2026-12-01 17:37:36 CET  start reservado_S-load_9353_C_dca
+2026-12-01 17:46:45 CET  end reservado_S-load_9352_C_dca: code 0, 488 attempts logged, 0 failed (retried), settled True, result True -> ok; free 46.38 $
+2026-12-01 17:46:45 CET  start reservado_S-load_9375_C_raw
+2026-12-01 17:46:45 CET  end reservado_S-load_9353_C_dca_ap: code 0, 472 attempts logged, 0 failed (retried), settled True, result True -> ok; free 45.97 $
+2026-12-01 17:46:45 CET  start reservado_S-load_9375_C_dca
+2026-12-01 17:50:43 CET  end reservado_S-load_9353_C_raw: code 0, 480 attempts logged, 0 failed (retried), settled True, result True -> ok; free 45.17 $
+2026-12-01 17:50:43 CET  start reservado_S-load_9375_C_dca_ap
+2026-12-01 17:55:33 CET  end reservado_S-load_9353_C_dca: code 0, 483 attempts logged, 0 failed (retried), settled True, result True -> ok; free 44.75 $
+2026-12-01 17:55:33 CET  start reservado_S-load_9376_C_raw
+2026-12-01 18:05:14 CET  end reservado_S-load_9375_C_dca: code 0, 472 attempts logged, 0 failed (retried), settled True, result True -> ok; free 44.33 $
+2026-12-01 18:05:14 CET  start reservado_S-load_9377_C_raw
+2026-12-01 18:08:44 CET  end reservado_S-load_9375_C_dca_ap: code 0, 471 attempts logged, 0 failed (retried), settled True, result True -> ok; free 43.91 $
+2026-12-01 18:08:44 CET  start reservado_S-load_9376_C_dca
+2026-12-01 18:09:56 CET  end reservado_S-load_9375_C_raw: code 0, 462 attempts logged, 0 failed (retried), settled True, result True -> ok; free 43.17 $
+2026-12-01 18:09:56 CET  start reservado_S-load_9376_C_dca_ap
+2026-12-01 18:17:56 CET  end reservado_S-load_9376_C_raw: code 0, 484 attempts logged, 0 failed (retried), settled True, result True -> ok; free 42.40 $
+2026-12-01 18:17:56 CET  start reservado_S-load_9377_C_dca_ap
+2026-12-01 18:27:15 CET  end reservado_S-load_9376_C_dca: code 0, 503 attempts logged, 0 failed (retried), settled True, result True -> ok; free 41.96 $
+2026-12-01 18:27:15 CET  start reservado_S-load_9378_C_raw
+2026-12-01 18:28:08 CET  end reservado_S-load_9376_C_dca_ap: code 0, 492 attempts logged, 0 failed (retried), settled True, result True -> ok; free 41.53 $
+2026-12-01 18:28:08 CET  start reservado_S-load_9377_C_dca
+2026-12-01 18:29:01 CET  end reservado_S-load_9377_C_raw: code 0, 470 attempts logged, 1 failed (retried), settled True, result True -> ok; free 40.77 $
+2026-12-01 18:29:01 CET  start reservado_S-load_9378_C_dca_ap
+2026-12-01 18:35:29 CET  end reservado_S-load_9377_C_dca_ap: code 0, 479 attempts logged, 0 failed (retried), settled True, result True -> ok; free 40.36 $
+2026-12-01 18:35:29 CET  start reservado_S-load_9378_C_dca
+2026-12-01 18:46:01 CET  end reservado_S-load_9377_C_dca: code 0, 483 attempts logged, 0 failed (retried), settled True, result True -> ok; free 39.93 $
+2026-12-01 18:46:01 CET  start reservado_S-asym_9300_C_raw
+2026-12-01 18:46:30 CET  end reservado_S-load_9378_C_dca_ap: code 0, 440 attempts logged, 0 failed (retried), settled True, result True -> ok; free 39.52 $
+2026-12-01 18:46:30 CET  start reservado_S-asym_9300_C_dca
+2026-12-01 18:48:17 CET  end reservado_S-load_9378_C_raw: code 0, 431 attempts logged, 0 failed (retried), settled True, result True -> ok; free 38.85 $
+2026-12-01 18:48:17 CET  start reservado_S-asym_9300_C_dca_ap
+2026-12-01 18:52:56 CET  end reservado_S-load_9378_C_dca: code 0, 445 attempts logged, 0 failed (retried), settled True, result True -> ok; free 38.44 $
+2026-12-01 18:52:56 CET  start reservado_S-asym_9325_C_raw
+2026-12-01 19:05:10 CET  end reservado_S-asym_9300_C_dca: code 0, 523 attempts logged, 0 failed (retried), settled True, result True -> ok; free 38.00 $
+2026-12-01 19:05:10 CET  start reservado_S-base_9000_C_raw
+2026-12-01 19:08:34 CET  end reservado_S-asym_9300_C_dca_ap: code 0, 521 attempts logged, 0 failed (retried), settled True, result True -> ok; free 37.55 $
+2026-12-01 19:08:34 CET  start reservado_S-asym_9325_C_dca
+2026-12-01 19:11:41 CET  end reservado_S-asym_9300_C_raw: code 0, 514 attempts logged, 0 failed (retried), settled True, result True -> ok; free 36.72 $
+2026-12-01 19:11:41 CET  start reservado_S-asym_9325_C_dca_ap
+2026-12-01 19:13:47 CET  end reservado_S-asym_9325_C_raw: code 0, 434 attempts logged, 0 failed (retried), settled True, result True -> ok; free 36.04 $
+2026-12-01 19:13:47 CET  start reservado_S-base_9000_C_dca_ap
+2026-12-01 19:26:29 CET  end reservado_S-asym_9325_C_dca: code 0, 446 attempts logged, 0 failed (retried), settled True, result True -> ok; free 35.64 $
+2026-12-01 19:26:29 CET  start reservado_S-base_9200_C_raw
+2026-12-01 19:29:23 CET  end reservado_S-asym_9325_C_dca_ap: code 0, 443 attempts logged, 0 failed (retried), settled True, result True -> ok; free 35.22 $
+2026-12-01 19:29:23 CET  start reservado_S-base_9000_C_dca
+2026-12-01 19:29:35 CET  end reservado_S-base_9000_C_raw: code 0, 484 attempts logged, 0 failed (retried), settled True, result True -> ok; free 34.43 $
+2026-12-01 19:29:35 CET  start reservado_S-base_9200_C_dca_ap
+2026-12-01 19:32:15 CET  end reservado_S-base_9000_C_dca_ap: code 0, 480 attempts logged, 0 failed (retried), settled True, result True -> ok; free 34.00 $
+2026-12-01 19:32:15 CET  start reservado_S-base_9200_C_dca
+2026-12-01 19:46:06 CET  end reservado_S-base_9000_C_dca: code 0, 491 attempts logged, 0 failed (retried), settled True, result True -> ok; free 33.58 $
+2026-12-01 19:46:06 CET  launcher e2: finished
+2026-12-01 19:46:17 CET  end reservado_S-base_9200_C_dca_ap: code 0, 444 attempts logged, 0 failed (retried), settled True, result True -> ok; free 41.92 $
+2026-12-01 19:46:17 CET  launcher e2: finished
+2026-12-01 19:48:46 CET  end reservado_S-base_9200_C_dca: code 0, 455 attempts logged, 0 failed (retried), settled True, result True -> ok; free 50.26 $
+2026-12-01 19:48:46 CET  launcher e2: finished
+2026-12-01 19:49:43 CET  end reservado_S-base_9200_C_raw: code 0, 446 attempts logged, 0 failed (retried), settled True, result True -> ok; free 58.26 $
+2026-12-01 19:49:43 CET  launcher e2: finished

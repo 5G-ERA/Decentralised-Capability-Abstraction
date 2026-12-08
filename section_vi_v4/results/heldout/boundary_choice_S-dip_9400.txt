@@ -1,0 +1,2 @@
+S-dip 9400: candidates 21; same incumbent 16; the three behaviours 12 [59, 60, 61, 69, 70, 71, 77, 78, 104, 106, 108, 109]; with a common state [60, 61, 70, 71, 78, 104, 106, 108, 109]; chosen t = 60
+typical: the adverse capability is not the incumbent at 278 of the DCA arm's 328 adverse AP-decisive boundaries in S-dip and S-load; raw's false citations at its own adverse AP-decisive boundaries: 387, persisted_experience 344, signal 15, current_experience 15, border 5, support_status 5, value 3

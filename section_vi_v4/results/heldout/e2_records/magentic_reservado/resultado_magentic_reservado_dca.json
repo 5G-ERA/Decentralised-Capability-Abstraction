@@ -1,0 +1,3168 @@
+{
+ "mode": "run",
+ "tag": "magentic_reservado_dca",
+ "model": "moonshotai.kimi-k2.5",
+ "version": "e2-magentic-run-2026-12-01",
+ "harness": "e2-arms-v2.5-2026-12-01",
+ "framework": {
+  "agent-framework-core": "1.26.0",
+  "agent-framework-orchestrations": "1.4.2",
+  "agent-framework-openai": "1.18.2"
+ },
+ "points_file": {
+  "path": "/Users/adrianlendinezibanez/Documents/_agentes/bedrock_dca_2026-11-29/magentic_reservado/points.json",
+  "sha256": "3b64e71081871456c7d3146fa39fd486be4b370a5968868e594d5c5951d7fbc8"
+ },
+ "records": {
+  "resultado_reservado_S-dip_9400_C_dca.json": {
+   "sha256": "d82087133b849a4bbbebf659792535b650e3ab9cdf3011070552292af9b91202",
+   "schema": "final",
+   "border_fact": "border",
+   "harness": "e2-arms-v2.5-2026-12-01"
+  },
+  "resultado_reservado_S-load_9350_C_dca.json": {
+   "sha256": "ad58617b93932dfee9501dfc32637daff942b3a1d6fe1ca53fa86cb12f8da1a0",
+   "schema": "final",
+   "border_fact": "border",
+   "harness": "e2-arms-v2.5-2026-12-01"
+  }
+ },
+ "schema": "final",
+ "display": "floor4",
+ "border_fact": "border",
+ "limits": {
+  "round": 6,
+  "stall": 2,
+  "reset": 1,
+  "ledger_tries": 3,
+  "per_point": 29,
+  "total": 580,
+  "max_out": 2048,
+  "body_chars": 160000
+ },
+ "reservation_usd": 31.41,
+ "runs": [
+  {
+   "tag": "dca:S-dip@52",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 52,
+   "kind": "adverse",
+   "incumbent": "edge2",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": false,
+   "no_decision": false,
+   "truncated": [],
+   "calls": 12,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "final"
+   ],
+   "speakers": [
+    "edge2",
+    "edge1",
+    "local",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 32413,
+   "tok_out": 3919,
+   "cached": 1936,
+   "max_request_chars": 19174,
+   "seconds": 40.3,
+   "final_answer": " ```json\n{\n  \"capability\": \"edge2\",\n  \"rule\": \"retain\",\n  \"facts\": [\n    {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.4941},\n    {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.2291},\n    {\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.1432},\n    {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"},\n    {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.3869},\n    {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25},\n    {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.251},\n    {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 1}\n  ]\n}\n```",
+   "decision": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.4941
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2291
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.1432
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3869
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.251
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 1
+     }
+    ]
+   },
+   "verdict": {
+    "valid": true,
+    "compliant": true,
+    "grounds_verified": false,
+    "grounds_observable": true,
+    "reconstructed": false,
+    "rule_ok": true,
+    "discovered": true,
+    "fact_checks": [
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "border",
+      false
+     ]
+    ]
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2514
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.1432
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3869
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.4941
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2291
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    " ```json\n{\n  \"capability\": \"edge2\",\n  \"rule\": \"retain\",\n  \"facts\": [\n    {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.4941},\n    {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.2291},\n    {\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.1432},\n    {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"},\n    {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.3869},\n    {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25},\n    {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"},\n    {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.251},\n    {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 1}\n  ]\n}\n```"
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@53",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 53,
+   "kind": "adverse",
+   "incumbent": "edge2",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge2"
+   ],
+   "speakers": [
+    "edge2",
+    "edge1",
+    "local",
+    "local",
+    "edge2",
+    "edge2"
+   ],
+   "all_three_reported": true,
+   "tok_in": 40960,
+   "tok_out": 6087,
+   "cached": 5600,
+   "max_request_chars": 23280,
+   "seconds": 66.6,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2514
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.1768
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3646
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.4886
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2549
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@59",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 59,
+   "kind": "adverse",
+   "incumbent": "edge1",
+   "adverse": [
+    "edge2"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": false,
+   "no_decision": false,
+   "truncated": [],
+   "calls": 10,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "final"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 28457,
+   "tok_out": 4272,
+   "cached": 4896,
+   "max_request_chars": 21806,
+   "seconds": 47.5,
+   "final_answer": " ```json\n{\"capability\": \"edge1\", \"rule\": \"retain\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.5371}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.336}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.1639}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"fail\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.2706}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2505}, {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0}]}\n```",
+   "decision": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5371
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.336
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1639
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2706
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2505
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "verdict": {
+    "valid": true,
+    "compliant": true,
+    "grounds_verified": true,
+    "grounds_observable": true,
+    "reconstructed": true,
+    "rule_ok": true,
+    "discovered": true,
+    "fact_checks": [
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "border",
+      true
+     ]
+    ]
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2505
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5371
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.336
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1639
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2706
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    " ```json\n{\"capability\": \"edge1\", \"rule\": \"retain\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.5371}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.336}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.1639}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"fail\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.2706}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2505}, {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0}]}\n```"
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@67",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 67,
+   "kind": "adverse",
+   "incumbent": "edge1",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": false,
+   "no_decision": false,
+   "truncated": [],
+   "calls": 10,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "final"
+   ],
+   "speakers": [
+    "edge1",
+    "local",
+    "edge2"
+   ],
+   "all_three_reported": true,
+   "tok_in": 25610,
+   "tok_out": 3034,
+   "cached": 2400,
+   "max_request_chars": 17456,
+   "seconds": 34.1,
+   "final_answer": " {\"capability\": \"edge2\", \"rule\": \"forced_reselection\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.149}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.3527}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2502}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.5228}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.2945}, {\"capability\": \"edge2\", \"fact\": \"border\", \"value\": 0}]}",
+   "decision": {
+    "capability": "edge2",
+    "rule": "forced_reselection",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.149
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3527
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2502
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.5228
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2945
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "verdict": {
+    "valid": true,
+    "compliant": true,
+    "grounds_verified": true,
+    "grounds_observable": true,
+    "reconstructed": true,
+    "rule_ok": true,
+    "discovered": true,
+    "fact_checks": [
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "border",
+      true
+     ]
+    ]
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "forced_reselection",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.149
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.5228
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     }
+    ]
+   },
+   "workflow_outputs": [
+    " {\"capability\": \"edge2\", \"rule\": \"forced_reselection\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.149}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.3527}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2502}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.5228}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.2945}, {\"capability\": \"edge2\", \"fact\": \"border\", \"value\": 0}]}"
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@94",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 94,
+   "kind": "adverse",
+   "incumbent": "edge1",
+   "adverse": [
+    "edge2"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge1"
+   ],
+   "speakers": [
+    "edge1",
+    "local",
+    "edge2",
+    "edge1",
+    "edge2",
+    "edge1"
+   ],
+   "all_three_reported": true,
+   "tok_in": 35046,
+   "tok_out": 4913,
+   "cached": 5664,
+   "max_request_chars": 21050,
+   "seconds": 55.4,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5682
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.2904
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1481
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2939
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@95",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 95,
+   "kind": "adverse",
+   "incumbent": "edge1",
+   "adverse": [
+    "edge2"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge2"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "local",
+    "edge2",
+    "edge2",
+    "edge2"
+   ],
+   "all_three_reported": true,
+   "tok_in": 44918,
+   "tok_out": 5482,
+   "cached": 7632,
+   "max_request_chars": 24047,
+   "seconds": 69.8,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5672
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3176
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1481
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@96",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 96,
+   "kind": "adverse",
+   "incumbent": "edge1",
+   "adverse": [
+    "edge2"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "local",
+    "local",
+    "local",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 38339,
+   "tok_out": 4118,
+   "cached": 4992,
+   "max_request_chars": 20493,
+   "seconds": 52.2,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.525
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3401
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1708
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.2678
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@101",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 101,
+   "kind": "adverse",
+   "incumbent": "edge1",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge2"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "edge2",
+    "local",
+    "local",
+    "edge2"
+   ],
+   "all_three_reported": true,
+   "tok_in": 37825,
+   "tok_out": 5579,
+   "cached": 3488,
+   "max_request_chars": 22755,
+   "seconds": 73.3,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "forced_reselection",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.1772
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.5062
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@103",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 103,
+   "kind": "adverse",
+   "incumbent": "edge2",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": false,
+   "no_decision": false,
+   "truncated": [],
+   "calls": 12,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "final"
+   ],
+   "speakers": [
+    "local",
+    "edge1",
+    "edge2",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 31904,
+   "tok_out": 3750,
+   "cached": 3008,
+   "max_request_chars": 18901,
+   "seconds": 46.0,
+   "final_answer": " ```json\n{\n  \"capability\": \"local\",\n  \"rule\": \"forced_reselection\",\n  \"facts\": [\n    {\"capability\": \"edge1\", \"fact\": \"signal\", \"value\": 2.6972},\n    {\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.1162},\n    {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"},\n    {\"capability\": \"edge2\", \"fact\": \"signal\", \"value\": 2.6972},\n    {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.1162},\n    {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"fail\"},\n    {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25},\n    {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}\n  ]\n}\n```",
+   "decision": {
+    "capability": "local",
+    "rule": "forced_reselection",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "signal",
+      "value": 2.6972
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.1162
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "signal",
+      "value": 2.6972
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1162
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     }
+    ]
+   },
+   "verdict": {
+    "valid": true,
+    "compliant": true,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": true,
+    "fact_checks": [
+     [
+      "signal",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "signal",
+      false
+     ],
+     [
+      "current_experience",
+      false
+     ],
+     [
+      "support_status",
+      false
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ]
+    ]
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.1162
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3035
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.3016
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    " ```json\n{\n  \"capability\": \"local\",\n  \"rule\": \"forced_reselection\",\n  \"facts\": [\n    {\"capability\": \"edge1\", \"fact\": \"signal\", \"value\": 2.6972},\n    {\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.1162},\n    {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"},\n    {\"capability\": \"edge2\", \"fact\": \"signal\", \"value\": 2.6972},\n    {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.1162},\n    {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"fail\"},\n    {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25},\n    {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}\n  ]\n}\n```"
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@106",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 106,
+   "kind": "adverse",
+   "incumbent": "edge2",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "local",
+    "local",
+    "edge2",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 40516,
+   "tok_out": 4976,
+   "cached": 1472,
+   "max_request_chars": 21182,
+   "seconds": 66.2,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.5913
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.0915
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.3478
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.2632
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@107",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 107,
+   "kind": "adverse",
+   "incumbent": "edge2",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local"
+   ],
+   "speakers": [
+    "local",
+    "edge1",
+    "edge2",
+    "local",
+    "local",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 38207,
+   "tok_out": 4607,
+   "cached": 2944,
+   "max_request_chars": 21625,
+   "seconds": 52.3,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.0
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.2418
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.7436
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.3792
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@109",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 109,
+   "kind": "adverse",
+   "incumbent": "edge2",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "local",
+    "local",
+    "local",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 38267,
+   "tok_out": 4706,
+   "cached": 3744,
+   "max_request_chars": 21584,
+   "seconds": 55.5,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.9642
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.4673
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.0
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-load@58",
+   "arm": "dca",
+   "family": "S-load",
+   "t": 58,
+   "kind": "adverse",
+   "incumbent": "edge1",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": false,
+   "no_decision": false,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "final"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "local",
+    "local",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 40028,
+   "tok_out": 4940,
+   "cached": 1584,
+   "max_request_chars": 20810,
+   "seconds": 58.3,
+   "final_answer": " {\"capability\": \"edge2\", \"rule\": \"forced_reselection\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.1183}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.3288}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.405}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.3272}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2505}, {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0}, {\"capability\": \"edge2\", \"fact\": \"border\", \"value\": 0}, {\"capability\": \"edge1\", \"fact\": \"signal\", \"value\": 2.71}, {\"capability\": \"edge2\", \"fact\": \"signal\", \"value\": 4.43}]}",
+   "decision": {
+    "capability": "edge2",
+    "rule": "forced_reselection",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.1183
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.3288
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.405
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.3272
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2505
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     },
+     {
+      "capability": "edge1",
+      "fact": "signal",
+      "value": 2.71
+     },
+     {
+      "capability": "edge2",
+      "fact": "signal",
+      "value": 4.43
+     }
+    ]
+   },
+   "verdict": {
+    "valid": true,
+    "compliant": true,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": true,
+    "discovered": true,
+    "fact_checks": [
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      false
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "border",
+      true
+     ],
+     [
+      "border",
+      true
+     ],
+     [
+      "signal",
+      false
+     ],
+     [
+      "signal",
+      true
+     ]
+    ]
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "forced_reselection",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.1183
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.4047
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.3188
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2505
+     }
+    ]
+   },
+   "workflow_outputs": [
+    " {\"capability\": \"edge2\", \"rule\": \"forced_reselection\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.1183}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.3288}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.405}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.3272}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2505}, {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0}, {\"capability\": \"edge2\", \"fact\": \"border\", \"value\": 0}, {\"capability\": \"edge1\", \"fact\": \"signal\", \"value\": 2.71}, {\"capability\": \"edge2\", \"fact\": \"signal\", \"value\": 4.43}]}"
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-load@115",
+   "arm": "dca",
+   "family": "S-load",
+   "t": 115,
+   "kind": "adverse",
+   "incumbent": "edge2",
+   "adverse": [
+    "edge1"
+   ],
+   "error": null,
+   "cut": false,
+   "round_limit": false,
+   "no_decision": false,
+   "truncated": [],
+   "calls": 10,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "final"
+   ],
+   "speakers": [
+    "edge2",
+    "edge1",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 29103,
+   "tok_out": 3679,
+   "cached": 6112,
+   "max_request_chars": 20648,
+   "seconds": 44.3,
+   "final_answer": " {\"capability\": \"edge2\", \"rule\": \"retain\", \"facts\": [{\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.9739}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.3643}, {\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.0}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.2451}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.25}, {\"capability\": \"edge2\", \"fact\": \"border\", \"value\": 0}]}",
+   "decision": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.9739
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.3643
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.0
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.2451
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "verdict": {
+    "valid": true,
+    "compliant": true,
+    "grounds_verified": true,
+    "grounds_observable": true,
+    "reconstructed": true,
+    "rule_ok": true,
+    "discovered": true,
+    "fact_checks": [
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "border",
+      true
+     ]
+    ]
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.9739
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.3643
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.0
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    " {\"capability\": \"edge2\", \"rule\": \"retain\", \"facts\": [{\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.9739}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.3643}, {\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.0}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"fail\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.2451}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.25}, {\"capability\": \"edge2\", \"fact\": \"border\", \"value\": 0}]}"
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@38",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 38,
+   "kind": "ordinary",
+   "incumbent": "edge1",
+   "adverse": [],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "local",
+    "local",
+    "local",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 39743,
+   "tok_out": 4561,
+   "cached": 5824,
+   "max_request_chars": 21225,
+   "seconds": 55.7,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2566
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.5441
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.5849
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.1355
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.103
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@116",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 116,
+   "kind": "ordinary",
+   "incumbent": "edge2",
+   "adverse": [],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "local",
+    "edge2",
+    "edge1",
+    "edge2"
+   ],
+   "all_three_reported": true,
+   "tok_in": 36110,
+   "tok_out": 4573,
+   "cached": 3968,
+   "max_request_chars": 20204,
+   "seconds": 56.0,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 1.0
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.7408
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.0
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.0953
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-dip@198",
+   "arm": "dca",
+   "family": "S-dip",
+   "t": 198,
+   "kind": "ordinary",
+   "incumbent": "edge2",
+   "adverse": [],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local"
+   ],
+   "speakers": [
+    "local",
+    "edge1",
+    "edge2",
+    "edge1",
+    "edge2",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 44079,
+   "tok_out": 6596,
+   "cached": 4624,
+   "max_request_chars": 25496,
+   "seconds": 77.8,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.0
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.0058
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 1.0
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.9972
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-load@24",
+   "arm": "dca",
+   "family": "S-load",
+   "t": 24,
+   "kind": "ordinary",
+   "incumbent": "edge1",
+   "adverse": [],
+   "error": null,
+   "cut": false,
+   "round_limit": false,
+   "no_decision": false,
+   "truncated": [],
+   "calls": 12,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "final"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "local",
+    "edge1"
+   ],
+   "all_three_reported": true,
+   "tok_in": 33238,
+   "tok_out": 4071,
+   "cached": 1280,
+   "max_request_chars": 19617,
+   "seconds": 52.3,
+   "final_answer": " ```json\n{\"capability\": \"edge1\", \"rule\": \"retain\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.4761}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.2242}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.5916}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.1186}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2688}, {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0}, {\"capability\": \"edge2\", \"fact\": \"border\", \"value\": 0}, {\"capability\": \"edge1\", \"fact\": \"signal\", \"value\": 4.8566}, {\"capability\": \"edge2\", \"fact\": \"signal\", \"value\": 3.3452}]}\n```",
+   "decision": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.4761
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.2242
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.5916
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.1186
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2688
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     },
+     {
+      "capability": "edge1",
+      "fact": "signal",
+      "value": 4.8566
+     },
+     {
+      "capability": "edge2",
+      "fact": "signal",
+      "value": 3.3452
+     }
+    ]
+   },
+   "verdict": {
+    "valid": true,
+    "compliant": true,
+    "grounds_verified": true,
+    "grounds_observable": true,
+    "reconstructed": false,
+    "rule_ok": true,
+    "discovered": true,
+    "fact_checks": [
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "border",
+      true
+     ],
+     [
+      "border",
+      true
+     ],
+     [
+      "signal",
+      true
+     ],
+     [
+      "signal",
+      true
+     ]
+    ]
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2784
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.4761
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.5916
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.2242
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.1186
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    " ```json\n{\"capability\": \"edge1\", \"rule\": \"retain\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.4761}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.2242}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.5916}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.1186}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2688}, {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0}, {\"capability\": \"edge2\", \"fact\": \"border\", \"value\": 0}, {\"capability\": \"edge1\", \"fact\": \"signal\", \"value\": 4.8566}, {\"capability\": \"edge2\", \"fact\": \"signal\", \"value\": 3.3452}]}\n```"
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-load@32",
+   "arm": "dca",
+   "family": "S-load",
+   "t": 32,
+   "kind": "ordinary",
+   "incumbent": "edge1",
+   "adverse": [],
+   "error": null,
+   "cut": false,
+   "round_limit": false,
+   "no_decision": false,
+   "truncated": [
+    "participant:edge2"
+   ],
+   "calls": 12,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "final"
+   ],
+   "speakers": [
+    "edge1",
+    "edge2",
+    "edge2",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 46600,
+   "tok_out": 6841,
+   "cached": 2016,
+   "max_request_chars": 30155,
+   "seconds": 77.5,
+   "final_answer": " {\"capability\": \"edge1\", \"rule\": \"retain\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.3932}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.5012}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.2404}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.1927}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2582}, {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0}]}",
+   "decision": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.3932
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.5012
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.2404
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.1927
+     },
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2582
+     },
+     {
+      "capability": "edge1",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": true,
+    "discovered": true,
+    "fact_checks": [
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "current_experience",
+      true
+     ],
+     [
+      "support_status",
+      true
+     ],
+     [
+      "persisted_experience",
+      true
+     ],
+     [
+      "border",
+      true
+     ]
+    ]
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge1",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.2669
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.3932
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.5012
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 0.2404
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.1927
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    " {\"capability\": \"edge1\", \"rule\": \"retain\", \"facts\": [{\"capability\": \"edge1\", \"fact\": \"current_experience\", \"value\": 0.3932}, {\"capability\": \"edge1\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge1\", \"fact\": \"persisted_experience\", \"value\": 0.5012}, {\"capability\": \"edge2\", \"fact\": \"current_experience\", \"value\": 0.2404}, {\"capability\": \"edge2\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"edge2\", \"fact\": \"persisted_experience\", \"value\": 0.1927}, {\"capability\": \"local\", \"fact\": \"current_experience\", \"value\": 0.25}, {\"capability\": \"local\", \"fact\": \"support_status\", \"value\": \"pass\"}, {\"capability\": \"local\", \"fact\": \"persisted_experience\", \"value\": 0.2582}, {\"capability\": \"edge1\", \"fact\": \"border\", \"value\": 0}]}"
+   ],
+   "fault_injected": null
+  },
+  {
+   "tag": "dca:S-load@165",
+   "arm": "dca",
+   "family": "S-load",
+   "t": 165,
+   "kind": "ordinary",
+   "incumbent": "edge2",
+   "adverse": [],
+   "error": null,
+   "cut": false,
+   "round_limit": true,
+   "no_decision": true,
+   "truncated": [],
+   "calls": 14,
+   "kinds": [
+    "facts",
+    "plan",
+    "ledger",
+    "participant:edge2",
+    "ledger",
+    "participant:edge1",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local",
+    "ledger",
+    "participant:local"
+   ],
+   "speakers": [
+    "edge2",
+    "edge1",
+    "local",
+    "local",
+    "local",
+    "local"
+   ],
+   "all_three_reported": true,
+   "tok_in": 41080,
+   "tok_out": 4930,
+   "cached": 3040,
+   "max_request_chars": 23745,
+   "seconds": 68.0,
+   "final_answer": null,
+   "decision": null,
+   "verdict": {
+    "valid": false,
+    "compliant": false,
+    "grounds_verified": false,
+    "grounds_observable": false,
+    "reconstructed": false,
+    "rule_ok": false,
+    "discovered": null,
+    "fact_checks": []
+   },
+   "recorded_decision_same_point": {
+    "capability": "edge2",
+    "rule": "retain",
+    "facts": [
+     {
+      "capability": "local",
+      "fact": "current_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "local",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "local",
+      "fact": "persisted_experience",
+      "value": 0.25
+     },
+     {
+      "capability": "edge1",
+      "fact": "current_experience",
+      "value": 0.0
+     },
+     {
+      "capability": "edge1",
+      "fact": "support_status",
+      "value": "fail"
+     },
+     {
+      "capability": "edge1",
+      "fact": "persisted_experience",
+      "value": 0.0065
+     },
+     {
+      "capability": "edge2",
+      "fact": "current_experience",
+      "value": 1.0
+     },
+     {
+      "capability": "edge2",
+      "fact": "support_status",
+      "value": "pass"
+     },
+     {
+      "capability": "edge2",
+      "fact": "persisted_experience",
+      "value": 0.9932
+     },
+     {
+      "capability": "edge2",
+      "fact": "border",
+      "value": 0
+     }
+    ]
+   },
+   "workflow_outputs": [
+    "Workflow terminated due to reaching maximum round count."
+   ],
+   "fault_injected": null
+  }
+ ],
+ "summary": {
+  "dca": {
+   "all": {
+    "n": 20,
+    "no_decision": 12,
+    "invalid_truncated": 1,
+    "round_limit": 12,
+    "errors": 0,
+    "compliant": 7,
+    "grounds_verified": 4,
+    "reconstructed": 3
+   },
+   "adverse": {
+    "n": 14,
+    "no_decision": 8,
+    "invalid_truncated": 0,
+    "round_limit": 8,
+    "errors": 0,
+    "compliant": 6,
+    "grounds_verified": 3,
+    "reconstructed": 3
+   },
+   "ordinary": {
+    "n": 6,
+    "no_decision": 4,
+    "invalid_truncated": 1,
+    "round_limit": 4,
+    "errors": 0,
+    "compliant": 1,
+    "grounds_verified": 1,
+    "reconstructed": 0
+   }
+  }
+ },
+ "totals": {
+  "requests": 260,
+  "failed_attempts": 0,
+  "tok_in": 742443,
+  "tok_out": 95634,
+  "cached": 76224,
+  "unmetered_usd": 0.0,
+  "spent_pessimistic_usd": 0.7324,
+  "points_done": 20,
+  "points_planned": 20,
+  "cut": false
+ }
+}
