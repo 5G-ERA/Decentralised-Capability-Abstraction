@@ -67,6 +67,29 @@ python3 section_vi_v4/post_freeze/e2_grounds_sensitivity.py --code ../dca-freeze
 DIR must hold the records of all 20 trajectories, and only two of them are in this repository. The output is
 `results/heldout/grounds_sensitivity.{json,txt}`.
 
+## The independent replayer, run again at the tag
+
+No new script: this runs the released `replay_families.py` and `replay_independent.mjs` at the tag (8 December
+2026). They read development trajectories only.
+
+The independent replayer first ran on 29 November at 20:02, before construction v2 of S-load (S1 section 17: the
+load level drawn from 0.05–0.30 instead of 0.15–0.40). Its S-load records were therefore construction v1. The other
+three families had the same values as at the tag; only the configuration hash recorded in each record differs.
+
+At the tag, on the final construction:
+
+```
+D=/tmp/independent_replay
+(cd ../dca-freeze/section_vi_v4/scripts && python3 replay_families.py export "$D" &&
+ for c in "$D"/*__contract.json; do k=${c%__contract.json}
+   node replay_independent.mjs "$c" "${k}__valid.jsonl" "${k}__js_valid.json"
+   node replay_independent.mjs "$c" "${k}__faults.jsonl" "${k}__js_faults.json"; done &&
+ python3 replay_families.py compare "$D")
+```
+
+The output is `results/independent_replay_at_tag.txt`. In it, "frozen" is release A and "provisional" is the
+parameters of release C.
+
 ## The records
 
 `results/heldout/e2_records_S-dip_9400/` and `results/heldout/e2_records_S-dip_9425/` hold the three arms' records of

@@ -1,0 +1,9 @@
+family / setting            records  py clean  js clean  faults  py det  js det  same levels  js max err  replay_mdr agreement (S-base)
+S-base__provisional           18000     18000     18000     100     100     100          100     0.0e+00  [88, 190]
+S-dip__provisional             6000      6000      6000     196     196     196          196     0.0e+00  
+S-load__provisional            6000      6000      6000     200     200     200          200     0.0e+00  
+S-asym__provisional            6000      6000      6000     198     198     198          198     0.0e+00  
+S-base__frozen                18000     18000     18000      97      97      97           97     2.2e-16  [187, 187]
+S-dip__frozen                  6000      6000      6000     197     197     197          197     2.2e-16  
+S-load__frozen                 6000      6000      6000     199     199     199          199     2.2e-16  
+S-asym__frozen                 6000      6000      6000     196     196     196          196     2.2e-16  
