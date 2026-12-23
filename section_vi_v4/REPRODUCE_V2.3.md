@@ -4,15 +4,18 @@ This is the version cited by the paper "Decentralised Capability Abstraction: Es
 Independently Owned Capabilities" (V2.3). Every result it reports can be recomputed from this repository with no model
 call, no network and no credentials.
 
-## The two tags
+## The tags
 
 - **`dca-v2.3-freeze`** (`dfa1d16`, 1 December 2026, 14:27 CET) is the code, configuration and prompts frozen before
   the held-out run, as signed in Protocol S1 (section 37). The held-out run was launched from this commit. Its gate
   (`scripts/heldout_gate.py`) refuses the held-out seeds anywhere else, so the held-out E1 can only be recomputed in a
   clean checkout of this tag.
-- **`dca-v2.3-reproducible`** is the freeze plus what came after it: the results of the held-out run, every E2
-  record, and the scripts written after the freeze. `scripts/` and `config/` are unchanged from the freeze; only
+- **`dca-publication-reproducible`** (23 December 2026) is the version the paper cites: the freeze plus what came after
+  it, that is, the results of the held-out run, every E2 record, the records of the development runs behind Results
+  S2.10, and the scripts written after the freeze. `scripts/` and `config/` are unchanged from the freeze; only
   `results/`, `post_freeze/` and the documentation differ.
+- **`dca-v2.3-reproducible`** (`8f702eb`, 8 December 2026) is the earlier tag of the same thing, without the S2.10
+  records and their step in `reproduce_v2.3.sh`. It is kept so that existing references still resolve.
 
 ## What is here
 
@@ -28,6 +31,8 @@ call, no network and no credentials.
 - `post_freeze/`: the scripts written after the freeze, and `README.md` with the command for each.
 - `results/independent_replay_at_tag.txt`: the independent JavaScript replayer, run at the freeze tag on the
   development trajectories.
+- `results/dev_e2_records_S-dip_1500/`: the records of the three development runs behind Results S2.10 (S-dip 1500,
+  three arms each), and `results/s2_10_listing.{json,txt}`, the figures of S2.10 recomputed from them.
 
 ## Requirements
 
@@ -40,7 +45,7 @@ call, no network and no credentials.
 ```
 git clone https://github.com/5G-ERA/Decentralised-Capability-Abstraction.git dca
 cd dca
-git checkout dca-v2.3-reproducible
+git checkout dca-publication-reproducible
 bash section_vi_v4/post_freeze/reproduce_v2.3.sh /tmp/dca_v2.3_reproduction
 ```
 
@@ -58,7 +63,10 @@ recomputes, from the frozen code:
    request is byte-identical to the recorded one, and checks that the decisions and verdicts are as recorded;
 7. the **worked example** at held-out boundaries S-dip 9400, t = 60, and S-dip 9425, t = 49, and **how they were
    chosen**;
-8. the **independent replayer** on the development trajectories.
+8. the **independent replayer** on the development trajectories;
+9. **Results S2.10**, from the three development runs of S-dip 1500: it replays them through the frozen re-verifier,
+   which checks every request byte for byte and the decisions and verdicts as recorded, and recomputes grounds,
+   compliance and the citations of the derived quantity (added 23 December 2026).
 
 Finally it compares each output with the committed file. Each JSON file of Table IV and the shortfall split records
 the hash of the script copy that ran on 1 December, before its paths became arguments, so those files match once that
@@ -68,7 +76,9 @@ field is set aside. Every other file must be byte-identical. From a fresh clone 
 37 committed result files: 33 identical, 4 same but script hash
 ```
 
-and took about eight minutes.
+and took about eight minutes. The S2.10 step was added on 23 December 2026 and checked on its own that day, against
+the frozen code: its two files are identical, which makes 39 committed result files. The whole script was not
+rerun then.
 
 ## What is not recomputed
 

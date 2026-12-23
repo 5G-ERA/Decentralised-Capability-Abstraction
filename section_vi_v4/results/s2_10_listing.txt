@@ -1,0 +1,10 @@
+S2.10  S-dip 1500, release C, development: effect of listing a derived quantity
+grounds verified: step 3 (value verified) -> listed -> final object
+  Raw     17/188 -> 8/185 -> 26/189
+  DCA-AP  183/189 -> 157/189 -> 176/185
+  DCA     193/193 -> 146/193 -> 193/193
+compliance: step 3 -> listed -> final object
+  Raw     184/188 -> 184/185 -> 186/189
+  DCA-AP  188/189 -> 187/189 -> 183/185
+  DCA     193/193 -> 193/193 -> 193/193
+DCA, listed: "value" cited 467, false 56, of which about a capability the manager did not choose 52

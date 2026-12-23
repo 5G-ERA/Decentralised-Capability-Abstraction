@@ -19,6 +19,7 @@ H = RESULTS / "heldout"
 committed = sorted(p for p in H.iterdir() if p.is_file() and p.suffix in (".json", ".txt")
                    and p.name != "e2_records_manifest.json")
 committed.append(RESULTS / "independent_replay_at_tag.txt")
+committed += [RESULTS / "s2_10_listing.json", RESULTS / "s2_10_listing.txt"]   # development, S2.10 (23 Dec 2026)
 
 
 def strip(x):

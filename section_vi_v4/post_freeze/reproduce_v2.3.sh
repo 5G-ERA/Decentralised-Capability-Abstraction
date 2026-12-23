@@ -57,5 +57,15 @@ D=$OUT/independent_replay
  python3 replay_families.py compare "$D" > /dev/null)
 cp "$D/comparison_families.txt" "$OUT/independent_replay_at_tag.txt"
 
+echo "== S2.10, development: listing a derived quantity (S-dip 1500, three runs; added 23 December 2026)"
+L=$OUT/s2_10_records
+for s in paso3 humo humo2; do
+  mkdir -p "$L/$s"
+  cp "$REPO/section_vi_v4/results/dev_e2_records_S-dip_1500/$s"/resultado_* \
+     "$REPO/section_vi_v4/results/dev_e2_records_S-dip_1500/$s"/transporte_* "$L/$s/"
+  (cd "$C" && python3 e2_reverify_family.py "$L/$s" --step $s > /dev/null)
+done
+python3 "$PF/s2_10_listing.py" --records "$L" --out "$OUT/s2_10_listing.json" > /dev/null
+
 echo "== Comparison with the committed results"
 python3 "$PF/compare_reproduction.py" "$REPO/section_vi_v4/results" "$OUT"

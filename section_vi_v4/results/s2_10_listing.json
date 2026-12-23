@@ -1,0 +1,275 @@
+{
+ "trajectory": "S-dip 1500, release C (development)",
+ "grounds_verified": {
+  "raw": {
+   "step3_value_verified": [
+    17,
+    188
+   ],
+   "listed": [
+    8,
+    185
+   ],
+   "final": [
+    26,
+    189
+   ]
+  },
+  "dca_ap": {
+   "step3_value_verified": [
+    183,
+    189
+   ],
+   "listed": [
+    157,
+    189
+   ],
+   "final": [
+    176,
+    185
+   ]
+  },
+  "dca": {
+   "step3_value_verified": [
+    193,
+    193
+   ],
+   "listed": [
+    146,
+    193
+   ],
+   "final": [
+    193,
+    193
+   ]
+  }
+ },
+ "compliance": {
+  "raw": {
+   "paso3": [
+    184,
+    188
+   ],
+   "humo": [
+    184,
+    185
+   ],
+   "humo2": [
+    186,
+    189
+   ]
+  },
+  "dca_ap": {
+   "paso3": [
+    188,
+    189
+   ],
+   "humo": [
+    187,
+    189
+   ],
+   "humo2": [
+    183,
+    185
+   ]
+  },
+  "dca": {
+   "paso3": [
+    193,
+    193
+   ],
+   "humo": [
+    193,
+    193
+   ],
+   "humo2": [
+    193,
+    193
+   ]
+  }
+ },
+ "dca_value_citations_when_listed": {
+  "cited": 467,
+  "false": 56,
+  "false_about_unchosen": 52
+ },
+ "reverified": {
+  "paso3": {
+   "raw": {
+    "calls": 502,
+    "decided": 188,
+    "as_run": {
+     "compliant": 184,
+     "grounds_verified": 17,
+     "reconstructed": 15
+    },
+    "value_fact": {
+     "compliant": 184,
+     "grounds_verified": 17,
+     "reconstructed": 15
+    },
+    "adverse": 30,
+    "adverse_grounds": [
+     5,
+     5
+    ]
+   },
+   "dca_ap": {
+    "calls": 505,
+    "decided": 189,
+    "as_run": {
+     "compliant": 188,
+     "grounds_verified": 181,
+     "reconstructed": 181
+    },
+    "value_fact": {
+     "compliant": 188,
+     "grounds_verified": 183,
+     "reconstructed": 183
+    },
+    "adverse": 29,
+    "adverse_grounds": [
+     26,
+     26
+    ]
+   },
+   "dca": {
+    "calls": 514,
+    "decided": 193,
+    "as_run": {
+     "compliant": 193,
+     "grounds_verified": 193,
+     "reconstructed": 193
+    },
+    "value_fact": {
+     "compliant": 193,
+     "grounds_verified": 193,
+     "reconstructed": 193
+    },
+    "adverse": 31,
+    "adverse_grounds": [
+     31,
+     31
+    ]
+   }
+  },
+  "humo": {
+   "raw": {
+    "calls": 502,
+    "decided": 185,
+    "as_run": {
+     "compliant": 184,
+     "grounds_verified": 8,
+     "reconstructed": 5
+    },
+    "value_fact": {
+     "compliant": 184,
+     "grounds_verified": 8,
+     "reconstructed": 5
+    },
+    "adverse": 30,
+    "adverse_grounds": [
+     2,
+     2
+    ]
+   },
+   "dca_ap": {
+    "calls": 507,
+    "decided": 189,
+    "as_run": {
+     "compliant": 187,
+     "grounds_verified": 157,
+     "reconstructed": 157
+    },
+    "value_fact": {
+     "compliant": 187,
+     "grounds_verified": 157,
+     "reconstructed": 157
+    },
+    "adverse": 31,
+    "adverse_grounds": [
+     24,
+     24
+    ]
+   },
+   "dca": {
+    "calls": 513,
+    "decided": 193,
+    "as_run": {
+     "compliant": 193,
+     "grounds_verified": 146,
+     "reconstructed": 146
+    },
+    "value_fact": {
+     "compliant": 193,
+     "grounds_verified": 146,
+     "reconstructed": 146
+    },
+    "adverse": 32,
+    "adverse_grounds": [
+     17,
+     17
+    ]
+   }
+  },
+  "humo2": {
+   "raw": {
+    "calls": 504,
+    "decided": 189,
+    "as_run": {
+     "compliant": 186,
+     "grounds_verified": 26,
+     "reconstructed": 26
+    },
+    "value_fact": {
+     "compliant": 186,
+     "grounds_verified": 26,
+     "reconstructed": 26
+    },
+    "adverse": 32,
+    "adverse_grounds": [
+     7,
+     7
+    ]
+   },
+   "dca_ap": {
+    "calls": 499,
+    "decided": 185,
+    "as_run": {
+     "compliant": 183,
+     "grounds_verified": 176,
+     "reconstructed": 176
+    },
+    "value_fact": {
+     "compliant": 183,
+     "grounds_verified": 176,
+     "reconstructed": 176
+    },
+    "adverse": 26,
+    "adverse_grounds": [
+     20,
+     20
+    ]
+   },
+   "dca": {
+    "calls": 514,
+    "decided": 193,
+    "as_run": {
+     "compliant": 193,
+     "grounds_verified": 193,
+     "reconstructed": 193
+    },
+    "value_fact": {
+     "compliant": 193,
+     "grounds_verified": 193,
+     "reconstructed": 193
+    },
+    "adverse": 31,
+    "adverse_grounds": [
+     31,
+     31
+    ]
+   }
+  }
+ }
+}

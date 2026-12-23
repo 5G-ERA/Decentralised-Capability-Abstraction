@@ -158,6 +158,33 @@ D=/tmp/independent_replay
 The output is `results/independent_replay_at_tag.txt`. In it, "frozen" is release A and "provisional" is the
 parameters of release C.
 
+## `s2_10_listing.py`: Results S2.10 (added 23 December 2026)
+
+Results S2.10 explains one choice in the decision object: "value", the decision-time experience, is verified when
+cited but is not listed for every capability. It comes from one development trajectory, S-dip seed 1500 at release
+C, run three times in the three arms before the freeze, and it supports no claim. Its records were added to the
+repository on 23 December 2026, after the tag `dca-v2.3-reproducible` and before `dca-publication-reproducible`, in
+`results/dev_e2_records_S-dip_1500/`:
+
+- `paso3/`: step 3, without "value" in the object (30 November 2026);
+- `humo/`: the first smoke test, with "value" listed for every capability (30 November 2026);
+- `humo2/`: the second smoke test, with the final object (1 December 2026).
+
+Each folder is replayed with the frozen re-verifier, and the script reads its output:
+
+```
+L=/tmp/s2_10_records                     # a copy: the re-verifier writes beside the records
+for s in paso3 humo humo2; do mkdir -p $L/$s
+  cp section_vi_v4/results/dev_e2_records_S-dip_1500/$s/* $L/$s/
+  (cd ../dca-freeze/section_vi_v4/scripts && python3 e2_reverify_family.py $L/$s --step $s); done
+python3 section_vi_v4/post_freeze/s2_10_listing.py --records $L --out /tmp/s2_10_listing.json
+```
+
+The output is `results/s2_10_listing.{json,txt}`. Every request of the 4,560 calls replays byte for byte, and the
+decisions and verdicts are as recorded. Step 3 is reported with "value" verified by derivation, which is the rule of
+the final object. Under the verifier as it ran on 30 November, DCA-AP had 181 grounds verified in step 3, not 183.
+`results/e2_replicate_report_dev_paso3_humo2.txt` was written before that re-verification and still gives 181.
+
 ## The records
 
 `results/heldout/e2_records/` holds every record of the held-out E2 run, as the run wrote them: `reservado/`,

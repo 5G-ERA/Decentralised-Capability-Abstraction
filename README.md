@@ -8,7 +8,8 @@ Pure-standard-library Python. No dependencies except the optional ROS 2 bridge
 (and `matplotlib` / `reportlab` if you want the figures and PDF reports).
 
 > **The V2.3 paper** ("Decentralised Capability Abstraction: Establishing Governance Across Independently Owned
-> Capabilities") cites tag `dca-v2.3-reproducible`. The code that produced its results is tag `dca-v2.3-freeze`.
+> Capabilities") cites tag `dca-publication-reproducible`. The code that produced its results is tag `dca-v2.3-freeze`.
+> (`dca-v2.3-reproducible`, of 8 December 2026, is the same without the records of Results S2.10.)
 > How to recompute every result from the records: [`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md).
 
 ---
