@@ -37,6 +37,17 @@ the demonstration of Section V.
 
 ## The demonstration (Section V and Supplementary S1, S2 and S4)
 
+![Two edge capabilities serve one corridor from opposite ends; in the boundary region their recorded signals cross at about 0.58, well above the protection floor, so both look deployable while neither is strictly valid](docs/figures/scenario.png)
+
+*The setting behind the demonstration. **Left:** two edge capabilities serve one corridor from opposite ends, and the
+robot either crosses from one to the other or hovers on the boundary. **Right:** the signal of each edge recorded
+during a clean crossing. Outside the boundary region one edge is clearly the valid choice. Inside it, the two signals
+cross at about 0.58, well above the hard protection floor. Both edges therefore look deployable, while neither is
+strictly valid. This is where authority becomes ambiguous, and where history can favour an edge that current evidence
+no longer supports. The figure comes from the earlier boundary-region campaign, with real recorded signals (see
+[Earlier material](#earlier-material)). The paper's demonstration simulates the same kind of setting, with Edge1, Edge2
+and Local. Regenerate it with `python3 experiments/make_scenario_figure.py`.*
+
 The demonstration is a simulated local–edge robot system. A robot moves over a map served by two edge servers, Edge1
 and Edge2, which have different owners. An onboard capability, Local, executes the fallback. Three arms are compared
 under one release:
