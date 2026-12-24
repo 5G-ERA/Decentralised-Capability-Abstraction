@@ -1,5 +1,8 @@
 # Manuscript integration
 
+> **Earlier draft only.** These floats and amendments were written for an earlier draft of the manuscript. The current
+> paper does not use them. See the [repository README](../README.md).
+
 The manuscript already loads `algorithm` + `algpseudocode` (and `amsmath`),
 so both floats are drop-in:
 

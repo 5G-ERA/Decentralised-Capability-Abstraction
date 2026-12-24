@@ -1,271 +1,130 @@
 # Decentralised Capability Abstraction (DCA)
 
-**Executable grounding for the DCA manuscript** — the governance engines, the
-experimental protocol, the recorded data, and every script that turns that data
-into the paper's tables.
+This repository holds the code, prompts, configurations and records for the paper
 
-Pure-standard-library Python. No dependencies except the optional ROS 2 bridge
-(and `matplotlib` / `reportlab` if you want the figures and PDF reports).
+> R. Qiu, D. Pham, A. Lendinez Ibanez and D. Li, **"Decentralised Capability Abstraction: Establishing Structural
+> Governance Across Independently Owned Capabilities"**, prepared for *IEEE Transactions on Systems, Man, and
+> Cybernetics: Systems*.
 
-> **The V2.3 paper** ("Decentralised Capability Abstraction: Establishing Governance Across Independently Owned
-> Capabilities") cites tag `dca-publication-reproducible`. The code that produced its results is tag `dca-v2.3-freeze`.
-> (`dca-v2.3-reproducible`, of 8 December 2026, is the same without the records of Results S2.10.)
-> How to recompute every result from the records: [`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md).
+The paper cites the tag **`dca-publication-reproducible`** (Supplementary Section S1.11). Every result it reports can be
+recomputed from that tag without a model call, without network access and without credentials (see
+[Reproducing the results](#reproducing-the-results)).
 
 ---
 
-## The problem in one paragraph
+## What the paper is about
 
-A connected robot can offload perception or planning to nearby edge services,
-and those services can be perfectly *reachable* while being *invalid to deploy*:
-latency has drifted past the timing budget, results have gone stale, calibration
-no longer holds. Good instantaneous quality indicators (QoE) are **evidence, not
-deployment authority**. DCA formalises the missing layer — a meta-level decision
-about whether to keep the active capability, switch, fall back, ask for help,
-defer, or declare that nothing available is sufficient — and makes every such
-decision reconstructable after the fact.
+Systems assembled from independently owned agents, tools and controllers must determine at runtime which capability may
+act, although no party has a complete model of the others. DCA is a mathematical formalism of structural governance for
+decision processes whose representation is constructed at runtime, from capability-owned interfaces, under a declared
+**release** that states what is permitted. DCA is a problem formalism, not a decision method. A utility, an MDP policy or
+an agentic orchestrator can choose among the permitted decisions.
 
-The sharpest test of that idea is the **boundary region between two edge
-services**, where quality indicators for the two edges flicker in anti-phase, a
-naive controller chatters, and — worse — keeps *certifying* whichever edge
-momentarily looks best. If the thesis works anywhere, it must work there.
+The paper proves the following:
 
-![The boundary-region scenario: two edge capabilities along an 11 m corridor, and the recorded signal evidence showing where neither edge is strictly valid](docs/figures/scenario.png)
+- **An exact test** (Propositions 1 and 2). A representation can govern exactly when all situations that it makes
+  indistinguishable share a permitted decision with compatible successors. The paper calls this closed-loop
+  resolvability.
+- **Sufficient conditions** (Theorem 1). Four conditions, *Contextual Span*, *Semantic Locality*, *Semantic Composition*
+  and *Authority Partitioning*, suffice to recover every declared governance target.
+- **Necessary conditions** (Proposition 4). Each condition is necessary wherever its facts alone change a declared
+  target. Without those facts, no decision method can recover that target.
+- **Revision** (Proposition 8). Keeping or revising the release is a decision process of the same kind, one level up.
+  The same theory therefore applies to revisions by self-improving agents (Section VI).
 
-*The experimental scenario. **Left:** two edge capabilities serve one corridor
-from opposite ends; the robot either crosses from A to B or hovers on the
-boundary. **Right:** the signal evidence actually recorded during a clean
-crossing. Outside the boundary region one edge is clearly the valid choice.
-Inside it the two are indistinguishable — they cross at ≈0.58, well above the
-hard protection floor, so both look perfectly deployable while neither is
-strictly valid. That is the gap between* reachable *and* deployable *that DCA
-governs. Regenerate with `python3 experiments/make_scenario_figure.py`.*
+The proofs are in the paper and in Supplementary Section S3, and there is no code for them. This repository implements
+the demonstration of Section V.
 
-## Two levels of abstraction — DCA and E-DCA
+## The demonstration (Section V and Supplementary S1, S2 and S4)
 
-The manuscript develops two related levels, and the distinction runs through
-this repository:
+The demonstration is a simulated local–edge robot system. A robot moves over a map served by two edge servers, Edge1
+and Edge2, which have different owners. An onboard capability, Local, executes the fallback. Three arms are compared
+under one release:
 
-- **DCA** — *Decentralised Capability Abstraction*: a generic, interface-driven
-  governance abstraction that mathematically scopes and justifies simplification
-  across capability-owned meanings. It replaces dependence on one complete global
-  model with an envelope-bounded factorisation of capability and joint
-  interfaces. Four properties — *Contextual Span*, *Semantic Locality*, *Semantic
-  Composition* and *Authority Partitioning* — are individually necessary for the
-  envelope-wide closed-loop interface-sufficiency guarantee, and *Meta-Decision
-  Resolvability* (MDR) provides runtime reconstruction of realised decisions and
-  transitions.
-- **E-DCA** — *Experience-Grounded DCA*: realises that scoped simplification as a
-  computational abstraction of subjective experience. A Bellman-inspired
-  decomposition motivates revision through a persisted state and signed current
-  and prospective impacts, including switching consequences; the resulting
-  Subjective Experience Revision Equation recursively updates capability-relative
-  experience and derives preference among supported capabilities.
+- **Fixed-eligibility loop:** the capabilities that may act are settled before deployment.
+- **Agentic:** a manager agent decides at runtime from the reports of one agent per capability.
+- **DCA:** the capabilities that may act are established at every boundary from their interfaces.
 
-So E-DCA does not replace DCA — it is what makes DCA executable. The repository
-is named for the framework and contains both: `dca/` and `experiments/` ground
-the abstraction and its benchmark, `section_vi_v4/` implements E-DCA.
+There are two experiments:
+
+- **E1** compares DCA with the fixed-eligibility loop, together with the condition ablations, at releases A, B and C.
+  It uses 450 held-out trajectories in four families (S-base, S-dip, S-load, S-asym), that is, 90,000 boundaries per
+  release, and no language model. Both arms use the same deterministic resolver, **E-DCA**. E-DCA is one possible
+  resolver. It is not part of DCA, nor the best performer in every family (Results S2.5).
+- **E2** compares DCA with the agentic loop, using the same manager, language model and rules in both arms. It ran
+  under release C on 20 held-out trajectories. It is complemented by a replicate of four trajectories and a check with
+  the Magentic framework. All agents and managers use `moonshotai.kimi-k2.5` on Amazon Bedrock, at temperature 0, with
+  at most 2048 output tokens.
+
+The fixed-eligibility loop violated the release at 1,437 of 4,601 boundaries where context had changed, and DCA at none.
+Given the same data, DCA raised the share of agentic decisions with verified grounds from 0.126 to 0.994 (Table III).
+
+The paper's code was written under earlier names, and they remain in the paths. The folder `section_vi_v4/` is named
+after a section of an earlier draft. Its engine is `edca_core.py`. These names are kept because the frozen code and the
+records refer to them.
 
 ## Where things are
 
-| Path | What it is |
+| In the paper | In this repository |
 |---|---|
-| [`section_vi_v4/`](section_vi_v4/) | **The engine under active development** — E-DCA, plus every development result for the v7 protocol |
-| [`experiments/`](experiments/) | The boundary-region campaign: 100 recorded streams, Table III, the final report |
-| [`dca/`](dca/) | The original governance library (Regret–Risk contract, evaluator, arbitrator, baselines, metrics) |
-| [`protocol/`](protocol/) | Campaign protocol and per-machine operator instructions |
-| [`ros2_bridge/`](ros2_bridge/) | ROS 2 Foxy nodes: stream recorder, scenario driver, preflight, netem coupler |
-| [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | **How to reproduce everything**, and the exact platform it was produced on |
-| [`paper/`](paper/) | Manuscript algorithm floats and suggested amendments |
-| [`section_vi_v2/`](section_vi_v2/), [`section_vi_v3/`](section_vi_v3/) | Superseded engines, kept for the record |
+| Protocol S1: system, families, releases, arms, measures | `section_vi_v4/scripts/` and `section_vi_v4/config/`, frozen at tag `dca-v2.3-freeze` |
+| Table S1.8: the script for each part of the protocol | `section_vi_v4/scripts/`; the exact tests, `e2_tests_exacto.py`, are in `section_vi_v4/post_freeze/` |
+| Hashes of every script, prompt and configuration of the held-out run | `section_vi_v4/results/freeze_record.json` |
+| Results S2 and Table III | `section_vi_v4/results/heldout/` (`NOTE_on_provenance.md` says which script wrote each file) |
+| Every record of the E2 run, with the request and response of each model call | `section_vi_v4/results/heldout/e2_records/` (`reservado/`, `replica/`, `magentic_reservado/`) |
+| Results S2.10, development runs of S-dip 1500 | `section_vi_v4/results/dev_e2_records_S-dip_1500/` |
+| Results S2.11, the interface at a held-out boundary | `section_vi_v4/results/heldout/boundary_S-dip_9400_t60.json` |
+| Results marked †, from scripts written after the freeze | `section_vi_v4/post_freeze/` (its `README.md` gives the command for each) |
+| The two replayers of Results S2.3 | `section_vi_v4/scripts/replay_s.py` and `section_vi_v4/scripts/replay_independent.mjs` |
 
-## Quickstart
+`section_vi_v4/results/` also keeps development reports from earlier versions of the protocol. Only `results/heldout/`
+supports a claim of the paper.
 
-**Sanity check the original contract (seconds, no ROS):**
+## The tags
+
+| Tag | What it is |
+|---|---|
+| `dca-publication-reproducible` | **The version the paper cites.** It contains the frozen code plus everything that came after it: the held-out results, every E2 record, the records behind Results S2.10 and the scripts written after the freeze. `scripts/` and `config/` are unchanged from the freeze. |
+| `dca-v2.3-freeze` | The code, configuration and prompts frozen on 1 December 2026, before the held-out run. The held-out run was launched from this commit, and its gate refuses the held-out seeds anywhere else. |
+| `dca-v2.3-postfreeze`, `dca-v2.3-reproducible` | Earlier tags of the same work, kept so that existing references still resolve. |
+
+"v2.3" is the version of the manuscript when the code was frozen.
+
+## Reproducing the results
 
 ```bash
-python3 tests/test_contract.py                # contract invariants of Sec. IV-V
-python3 experiments/run_benchmark.py          # synthetic 100-trial Table III
+git clone https://github.com/5G-ERA/Decentralised-Capability-Abstraction.git dca
+cd dca
+git checkout dca-publication-reproducible
+bash section_vi_v4/post_freeze/reproduce_v2.3.sh /tmp/dca_v2.3_reproduction
 ```
 
-**Reproduce the current study (under a minute, no ROS, no network):**
+The script needs git, Python 3 (standard library only) and Node.js, and takes about eight minutes. It adds a worktree of
+`dca-v2.3-freeze` beside the clone and recomputes every held-out result from the stored records, with the frozen code.
+It then compares each output with the committed file.
+[`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md) lists what each step recomputes and what the
+comparison is expected to report.
 
-```bash
-cd section_vi_v4/scripts
-python3 run_table_iii.py --n 30               # Tables II and III, six methods
-python3 run_noise_robustness.py --n 30 --check  # noise robustness, ±0…20%
-python3 run_table_v_b.py                      # Table V-B, successor witness
-python3 replay_mdr.py                         # independent MDR replay + faults
-```
+E1 is deterministic given its seeds, and the stored E2 records replay exactly. A new E2 run calls a hosted model, which
+can vary between runs even at temperature 0. Such a run should therefore reproduce the results statistically, not
+decision by decision (Supplementary Section S1.11).
 
-**Replay the recorded campaign (deterministic, from archived streams):**
+## Earlier material
 
-```bash
-python3 experiments/run_benchmark.py \
-        --streams experiments/streams_real --tag real
-cat experiments/results/real/table_iii.tex
-```
+Everything below comes from earlier drafts of the manuscript, which framed the work differently. Those drafts described
+a governance layer with an experience-grounded realisation (E-DCA), and they reported a boundary-region campaign
+recorded with a simulated SUMMIT XL over a real network. The current paper does not use any of this material, and the
+code of `section_vi_v4/` imports none of it. It is kept for the record and is not maintained.
 
-The full command list, with what each script writes, is in
-[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
-
----
-
-## Two bodies of evidence
-
-The repository contains two studies. They answer different questions, were
-produced by different means, and carry different reproducibility guarantees —
-telling them apart is the key to navigating the rest of this repository.
-
-| | **Study A — boundary-region campaign** | **Study B — E-DCA simulation study** |
-|---|---|---|
-| Question | Do the mechanisms behave as the theory predicts on *real* network data? | How do six governance methods compare under *matched, repeatable* conditions? |
-| Method | 100 physical trials on three machines, replayed offline | Seeded simulation, 200 s trials, six methods |
-| Produces | Table III of the original manuscript | Tables II–V of the restructured manuscript |
-| Reproducible here | Replay yes; re-recording needs the hardware | Completely, bit-exact |
-| Lives in | `experiments/` | `section_vi_v4/` |
-
-### Study A — the boundary-region campaign
-
-A simulated SUMMIT XL operates between two edge detection services running on
-two separate machines, over a real network. 100 immutable observation streams
-were recorded — 50 direct crossings and 50 boundary-hovering trials, across
-clean, `no_alt`, `degraded` and `jitter` conditions — and five governance
-mechanisms were then replayed **offline over the same streams**.
-
-That offline replay is the point, not a shortcut: it isolates governance logic
-from perception, navigation and networking, so any difference between mechanisms
-comes from the decision logic alone. The campaign's success criterion was
-therefore the **integrity of the data**, explicitly not making any mechanism look
-good.
-
-The result reproduces every qualitative prediction of the theory: the
-QoE-authority baselines falsely certify boundary operation 100% of the time and
-chatter; runtime assurance is purely reactive; both DCA variants never falsely
-certify, suppress micro-chattering entirely, and hand off proactively in 98% of
-crossings.
-
-Start with [`protocol/TESTING_PROTOCOL.md`](protocol/TESTING_PROTOCOL.md) for the
-design, and `experiments/FINAL_REPORT/` for the results.
-
-### Study B — the E-DCA simulation study
-
-The manuscript has since been restructured as **"Decentralised Capability
-Abstraction for Connected Intelligence Governance" (V4)**, which introduces the
-two levels described above. Study A's engine and data remain valid as recorded
-evidence; the engine under development is **E-DCA**, the experience-grounded
-realisation.
-
-A 1-D corridor with one antenna per edge; capabilities Local, Edge1 and Edge2;
-200 s trials with phases stable → hovering → sustained change → recovery. Six
-methods are compared on matched trajectories: QoE-Max, fixed-utility, three
-E-DCA ablations, and a shared global-state predictor.
-
-Everything is generated by named scripts into machine-readable CSVs from a frozen
-configuration — **manual transcription into the manuscript is prohibited by the
-protocol**. Seeds are derived by SHA-256 so runs reproduce across processes and
-machines.
-
-## Reproducibility
-
-[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) is the dedicated specification, and
-the right entry point for anyone auditing the work. It covers:
-
-- the **experimental platform** — three machines, their roles, wired network
-  topology, and the mandatory DDS domain isolation that makes the fault modes
-  meaningful;
-- the **software stack** with versions, and precisely which 5G-ERA components
-  were in the loop (relay network application, object-detection NetApp, in direct
-  mode) and which were **not** (the middleware Task Planner, blocked by a known
-  defect) — so no reader infers the campaign validates the orchestration path;
-- the **experimental design**, fault modes and per-mode trial counts;
-- the **calibration and freeze procedure**, with SHA-256 pins of the frozen
-  artefacts;
-- the **determinism guarantees**, seed banks and held-out gate of Study B;
-- the exact **commands** that regenerate every table;
-- the **known deviations and threats to validity**.
-
-Two verification procedures are built into the code rather than performed by
-hand. `run_noise_robustness.py --check` re-derives overlapping sweep cells and
-asserts they reproduce the archived results exactly. `replay_mdr.py` is an
-independent replayer that consumes only the persisted decision record and the
-frozen mappings, checks nine invariants at 1e-6 tolerance, and injects 25 fault
-types across four classes — it caught a real engine defect during development.
-
-## Key ideas, and where they live in the code
-
-- **QoE is evidence, not authority.** Baselines treat quality indicators as
-  deployment authority; DCA certifies claims through a regime progression
-  (reserve → margin → relaxed envelope) and records *why* each decision was
-  permitted, as reason codes plus replayable logs.
-- **Regret** (Principle 2) is computed from the governance history itself —
-  switch-over, margin collapse, fallback: *"if I switch a couple of times very
-  fast I will have regret"*.
-- **Risk** (Principle 3) is observable contextual strain, including the
-  semantic-map problematic-zone prior: *"the prior knowledge can actually solve
-  the unexpected"*.
-- **Relaxed stability** requires *sustained* envelope exceedance — transient
-  spikes are tolerated; the defensive relaxed selection is argmin tension within
-  a calibrated stability band; re-entry from GovernanceResponse requires a
-  recovered strict set. These three refinements are documented at the point of
-  implementation and as suggested manuscript amendments in
-  [`paper/README.md`](paper/README.md).
-- **SCR (Service Continuity Ratio)** is reported alongside the manuscript's three
-  metrics because PHR/MOS/FCR share a blind spot: a policy that retreats to
-  fallback immediately and never returns scores a perfect 100/0/0 while
-  delivering zero edge service. SCR is what separates DCA-RR from the maximally
-  conservative DCA-NS at equal FCR.
-- **Calibration is data, not code.** All arbitration thresholds live in
-  [`experiments/config/dca_params.json`](experiments/config/dca_params.json) and
-  are frozen before any benchmark run; the E-DCA equivalent is
-  [`section_vi_v4/config/frozen_candidate_v1.json`](section_vi_v4/config/frozen_candidate_v1.json).
-
-### Manuscript ↔ code (original engine, Study A)
-
-| Manuscript | Code |
+| Path | What it was |
 |---|---|
-| Claims `z_it`, `kappa_t`, `Log_t`, reason codes `eta` (Sec. V-A/V-F) | [`dca/types.py`](dca/types.py) |
-| **Principle 2** — Regret `zeta^G`, corrected `tau~`, budget `eps` (Sec. V-B) | [`dca/regret.py`](dca/regret.py) |
-| Local QoE reserve `rhoQ`, strict gate, score `S` (Sec. V-C/V-D) | [`dca/evaluator.py`](dca/evaluator.py) |
-| Margin `mu`, robustness `R_DCA` (Prop. 4, Sec. V-D) | [`dca/arbitrator.py`](dca/arbitrator.py) |
-| **Principle 3** — Risk `Risk^W`, `chi^R`, envelopes (Sec. V-E) | [`dca/risk.py`](dca/risk.py) |
-| GovernanceResponse + priority order (Sec. V-F/V-G) | [`dca/arbitrator.py`](dca/arbitrator.py) |
-| DCA-NS / DCA-RR variants, `e→Q→Z→B→kappa→d→Log` schema (Sec. IV-F, VI-D) | [`dca/governor.py`](dca/governor.py) |
-| Baselines: global utility, QoS hysteresis, runtime assurance (Sec. VI-D) | [`dca/baselines.py`](dca/baselines.py) |
-| PHR / MOS / FCR (Sec. VI-F) + proposed SCR | [`dca/metrics.py`](dca/metrics.py) |
-| Table III generator (same streams for all mechanisms, Sec. VI-E) | [`experiments/run_benchmark.py`](experiments/run_benchmark.py) |
-| Algorithm floats for the manuscript | [`paper/algorithm_principle2.tex`](paper/algorithm_principle2.tex), [`paper/algorithm_principle3.tex`](paper/algorithm_principle3.tex) |
+| `experiments/`, `protocol/`, `ros2_bridge/` | The boundary-region campaign: recorded streams, protocol and ROS 2 nodes |
+| `dca/`, `tests/`, `pyproject.toml` | The original governance library (Regret–Risk contract) |
+| `section_vi_v2/`, `section_vi_v3/` | Superseded engines |
+| `paper/`, `docs/` | Algorithm floats and reports for earlier drafts |
+| [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | How to reproduce those earlier studies |
 
-### Manuscript ↔ code (E-DCA, Study B)
-
-| Manuscript | Code |
-|---|---|
-| World, trajectories, subjective experience (SRE), prospective Risk, shared arbiter | [`section_vi_v4/scripts/edca_core.py`](section_vi_v4/scripts/edca_core.py) |
-| Table II (design record) and Table III (six methods) | [`section_vi_v4/scripts/run_table_iii.py`](section_vi_v4/scripts/run_table_iii.py) |
-| Speed sweep and crossover analysis | [`section_vi_v4/scripts/run_speed_sweep.py`](section_vi_v4/scripts/run_speed_sweep.py) |
-| Transfer-margin boundary study | [`section_vi_v4/scripts/run_margin_boundary.py`](section_vi_v4/scripts/run_margin_boundary.py) |
-| Noise robustness, ±0…20% | [`section_vi_v4/scripts/run_noise_robustness.py`](section_vi_v4/scripts/run_noise_robustness.py) |
-| Attribution of transfer suppression | [`section_vi_v4/scripts/run_suppression_attribution.py`](section_vi_v4/scripts/run_suppression_attribution.py) |
-| Counterfactual-horizon evidence | [`section_vi_v4/scripts/run_cf_horizon.py`](section_vi_v4/scripts/run_cf_horizon.py) |
-| Table V-B, controlled successor witness | [`section_vi_v4/scripts/run_table_v_b.py`](section_vi_v4/scripts/run_table_v_b.py) |
-| MDR replay and fault injection (Table V-A machinery) | [`section_vi_v4/scripts/replay_mdr.py`](section_vi_v4/scripts/replay_mdr.py) |
-
-## Working conventions
-
-These are enforced, not aspirational, and they are why the results can be
-audited:
-
-1. **Recorded data is immutable.** A run that violated a precondition was deleted
-   and re-recorded, never repaired.
-2. **Calibration is frozen before evaluation**, and pinned by hash. No code or
-   configuration changes after the freeze line.
-3. **Tables are generated, never transcribed.** Every published number comes from
-   a CSV written by a named script.
-4. **Held-out data stays held out** until the configuration is frozen.
-5. **Seeds are derived deterministically** (SHA-256, never a per-process hash),
-   and every sweep emits a seed manifest.
-
-## Related 5G-ERA repositories
+Related 5G-ERA repositories, used by the earlier campaign:
 
 - Simulation: [SUMMIT_XL_SWTICHOVER](https://github.com/adrianLIrobotics/SUMMIT_XL_SWTICHOVER)
 - Relay: [relay_network_application](https://github.com/5G-ERA/relay_network_application)

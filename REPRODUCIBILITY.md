@@ -1,5 +1,10 @@
 # Reproducibility
 
+> **Earlier studies only.** This document covers two studies from earlier drafts of the manuscript, which the current
+> paper does not use. To reproduce the results of the paper ("Decentralised Capability Abstraction: Establishing
+> Structural Governance Across Independently Owned Capabilities"), see
+> [`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md).
+
 This document specifies the experimental setup, the procedures used to obtain
 every result reported in the paper, and the exact commands that regenerate them.
 It is written to be sufficient on its own: a reader with the repository and the

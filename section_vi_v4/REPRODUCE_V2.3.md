@@ -1,8 +1,9 @@
 # Reproducing the DCA V2.3 results
 
-This is the version cited by the paper "Decentralised Capability Abstraction: Establishing Governance Across
-Independently Owned Capabilities" (V2.3). Every result it reports can be recomputed from this repository with no model
-call, no network and no credentials.
+This is the version cited by the paper "Decentralised Capability Abstraction: Establishing Structural Governance Across
+Independently Owned Capabilities" (Supplementary Section S1.11). V2.3 is the version of the manuscript when the code was
+frozen, and it names the tags and the script. Every result the paper reports can be recomputed from this repository
+with no model call, no network and no credentials.
 
 ## The tags
 
