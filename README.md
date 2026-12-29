@@ -12,7 +12,7 @@ recomputed from that tag without a model call, without network access and withou
 
 ---
 
-## What the paper is about
+## What the paper is about:
 
 Systems assembled from independently owned agents, tools and controllers must determine at runtime which capability may
 act, although no party has a complete model of the others. DCA is a mathematical formalism of structural governance for
@@ -35,7 +35,7 @@ The paper proves the following:
 The proofs are in the paper and in Supplementary Section S3, and there is no code for them. This repository implements
 the demonstration of Section V.
 
-## The demonstration (Section V and Supplementary S1, S2 and S4)
+## The demonstration (Section V and Supplementary S1, S2 and S4):
 
 ![Two edge capabilities serve one corridor from opposite ends; in the boundary region their recorded signals cross at about 0.58, well above the protection floor, so both look deployable while neither is strictly valid](docs/figures/scenario.png)
 
@@ -74,7 +74,7 @@ The paper's code was written under earlier names, and they remain in the paths. 
 after a section of an earlier draft. Its engine is `edca_core.py`. These names are kept because the frozen code and the
 records refer to them.
 
-## Where things are
+## Where things are:
 
 | In the paper | In this repository |
 |---|---|
@@ -91,7 +91,7 @@ records refer to them.
 `section_vi_v4/results/` also keeps development reports from earlier versions of the protocol. Only `results/heldout/`
 supports a claim of the paper.
 
-## The tags
+## The tags:
 
 | Tag | What it is |
 |---|---|
@@ -101,7 +101,7 @@ supports a claim of the paper.
 
 "v2.3" is the version of the manuscript when the code was frozen.
 
-## Reproducing the results
+## Reproducing the results:
 
 ```bash
 git clone https://github.com/5G-ERA/Decentralised-Capability-Abstraction.git dca
@@ -120,7 +120,7 @@ E1 is deterministic given its seeds, and the stored E2 records replay exactly. A
 can vary between runs even at temperature 0. Such a run should therefore reproduce the results statistically, not
 decision by decision (Supplementary Section S1.11).
 
-## Earlier material
+## Earlier material:
 
 Everything below comes from earlier drafts of the manuscript, which framed the work differently. Those drafts described
 a governance layer with an experience-grounded realisation (E-DCA), and they reported a boundary-region campaign
