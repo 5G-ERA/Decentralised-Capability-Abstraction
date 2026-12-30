@@ -45,8 +45,8 @@ There are two experiments:
   an output limit of 2048 tokens.
 
 In E1, at the 4,601 boundaries where the context had changed, the fixed-eligibility loop broke the release 1,437 times
-and DCA never did. In E2, with the same data, DCA raised the share of agentic decisions whose grounds could be verified
-from 0.126 to 0.994 (Table III).
+and DCA never did. In E2, on the same data, the share of agentic decisions whose grounds could be verified was 0.126
+in the agentic loop and 0.994 under DCA (Table III).
 
 The paper's code was written under earlier names, and they remain in the paths. The folder `section_vi_v4/` is named
 after a section of an earlier draft. Its engine is `edca_core.py`. These names are kept because the frozen code and the
@@ -88,7 +88,8 @@ git checkout dca-publication-reproducible
 bash section_vi_v4/post_freeze/reproduce_v2.3.sh /tmp/dca_v2.3_reproduction
 ```
 
-The script needs git, Python 3 (standard library only) and Node.js, and takes about eight minutes. It adds a worktree of
+The script needs git, Bash, Python 3.9 or later (standard library only) and Node.js. It took about eight minutes on
+8 December 2026, before the step for Results S2.10 was added. It adds a worktree of
 `dca-v2.3-freeze` beside the clone and recomputes every held-out result from the stored records, with the frozen code.
 It then compares each output with the committed file.
 [`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md) lists what each step recomputes and what the
@@ -110,27 +111,33 @@ not a writing tool. The paper states the use of AI tools in its acknowledgments.
 
 ## Licence:
 
-**Code: Apache-2.0** ([`LICENSE`](LICENSE)). This covers `dca/`, `tests/`, `ros2_bridge/`, the scripts, configurations
-and prompts of `section_vi_v2/`, `section_vi_v3/` and `section_vi_v4/` (including `post_freeze/`), and the scripts of
-`experiments/`.<br/>
+**Code: Apache-2.0** ([`LICENSE`](LICENSE)). This covers the software, scripts, configurations and prompts, in `dca/`,
+`tests/`, `ros2_bridge/`, `experiments/`, `section_vi_v2/`, `section_vi_v3/` and `section_vi_v4/` (including
+`post_freeze/`).<br/>
 **Data, figures and documentation: CC BY 4.0** ([`LICENSE-DATA`](LICENSE-DATA)). This covers the results and records
 under `section_vi_v*/results/` (every E2 record included), the recorded streams, results and reports of `experiments/`,
-the reports in `docs/`, the documents in `protocol/`, the figures and the prose.
+the reports in `docs/`, the documents in `protocol/`, the algorithm floats in `paper/`, the figures and all
+documentation, the Markdown files included.
 
 ## Earlier material:
 
 Everything below comes from earlier drafts of the manuscript, which framed the work differently. Those drafts described
 a governance layer with an experience-grounded realisation (E-DCA), and they reported a boundary-region campaign
 recorded with a simulated SUMMIT XL over a real network. The current paper does not use any of this material, and the
-code of `section_vi_v4/` imports none of it. It is kept for the record and is not maintained.
+code of `section_vi_v4/` imports none of it. It is kept for the record and is not maintained. The documents in
+`protocol/`, the campaign logs and kits in `experiments/`, `ros2_bridge/README.md` and the dated development reports
+under `section_vi_v*/results/` describe those earlier stages: their titles, section numbers and claims are not those of
+the current paper.
 
-![The earlier boundary-region campaign: two edges serve one corridor from opposite ends, and their recorded signals cross at about 0.58 in the boundary region](docs/figures/scenario.png)
+![The earlier boundary-region campaign: two edges serve one corridor from opposite ends, and their modelled signals cross at about 0.58 in the boundary region](docs/figures/scenario.png)
 
-*The setting of the earlier boundary-region campaign, with signals recorded over a real network. **Left:** two edges
+*The setting of the earlier boundary-region campaign, which ran over a real network. The signal of each edge is a radial
+model around its antenna, stored in the recorded streams, not a radio measurement (`ros2_bridge/README.md`). **Left:** two edges
 serve one corridor from opposite ends, and the robot either crosses from one to the other or hovers on the boundary.
-**Right:** the signal of each edge recorded during a clean crossing; in the boundary region the two cross at about
-0.58, above that campaign's protection floor. Its data, edge names and floor differ from those of the paper's
-demonstration. Regenerate it with `python3 experiments/make_scenario_figure.py`.*
+**Right:** the signal of each edge along a clean crossing; in the boundary region the two cross at about 0.58, above
+that campaign's protection floor. Its data, edge names and floor differ from those of the paper's demonstration, and
+the phrase "neither is strictly valid" in the image belongs to that campaign's strict rule, not to the paper's support
+rule. Regenerate it with `python3 experiments/make_scenario_figure.py`.*
 
 | Path | What it was |
 |---|---|

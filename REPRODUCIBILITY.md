@@ -1,12 +1,11 @@
 # Reproducibility
 
 > **Earlier studies only.** This document covers two studies from earlier drafts of the manuscript, which the current
-> paper does not use. To reproduce the results of the paper ("Decentralised Capability Abstraction: Establishing
-> Structural Governance Across Independently Owned Capabilities"), see
+> paper does not use. For the paper cited in the [repository README](README.md), see
 > [`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md).
 
-This document specifies the experimental setup, the procedures used to obtain
-every result reported in the paper, and the exact commands that regenerate them.
+This historical account describes the experimental setup, results and commands
+of those earlier drafts. Its table numbers do not refer to the current paper.
 It is written to be sufficient on its own: a reader with the repository and the
 hardware description below should be able to re-derive the tables without
 consulting the authors.
@@ -246,14 +245,13 @@ instruction files (`protocol/AGENT_SIM_PC.md`,
 
 ## 7. What it is
 
-Study B evaluates the decision logic of **E-DCA** (*Experience-Grounded DCA*,
-the experience-based realisation of the DCA abstraction) against five
+Study B evaluated **E-DCA**, then called *Experience-Grounded DCA*, against five
 comparators, in a controlled, fully-seeded simulation under the v7 experimental
 protocol. It requires no ROS, no network
 and no hardware: pure-standard-library Python, and the complete set of results
 regenerates in under a minute on a laptop. Its purpose is to compare six
 governance methods under matched conditions, which the physical campaign cannot
-do at the required scale or repeatability.
+do at the required scale or repeatability. In the current paper, E-DCA is one possible resolver, not part of DCA.
 
 The world is a 1-D corridor with one antenna per edge and published pre-noise
 bandwidth maps; capabilities are Local (fixed QoE 0.25), Edge1 and Edge2.
@@ -263,9 +261,9 @@ sustained change → recovery. Observation noise enters as
 
 ## 8. Determinism
 
-Every result in `section_vi_v4/results/` is bit-reproducible. Three properties
-make that true and are worth stating because each corrects a defect found during
-development:
+The historical simulations described here are deterministic. This is not a claim that new hosted-model calls
+reproduce the stored E2 responses, or that superseded files in `results/legacy/` reproduce from the current code.
+Three properties address defects found during development:
 
 1. **Seeds are derived by SHA-256**, never by Python's `hash()`. Seeding a
    `Random` with a tuple was per-process randomised and silently broke exact
@@ -293,17 +291,15 @@ construction rather than by convention:
 | Development | 1000–1029 / 1100–1129 / 1200–1229 | Table III, calibration, suppression attribution |
 | Speed / noise sweep | 3000–3029 | Speed sweep, crossover, noise robustness |
 | Margin boundary | 4000–4029 | ε_sw boundary study |
-| **Held-out** | **9000–9299** | **Table IV and Table V-A — never executed** |
+| **Held-out** | **9000–9299** | **Earlier Tables IV and V-A — not yet executed at that stage** |
 
-**The held-out bank has never been run.** The protocol's gate forbids touching
-it until the development parameters are signed off and the configuration is
-frozen. Everything currently in `section_vi_v4/results/` is development-bank
-evidence, and the two tables that depend on held-out data are absent rather than
-provisional. A reader can verify this: no script writes any file whose seed
-manifest references the 9000-range.
+**Historical status, before the held-out run.** At that stage, the gate required sign-off and a frozen configuration
+before held-out seeds could be used. The current held-out evaluation ran on 1 December 2026 and is stored in
+`section_vi_v4/results/heldout/`; its banks and reproduction procedure are described in
+[`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md).
 
-Frozen candidate parameters (`section_vi_v4/config/frozen_candidate_v1.json`),
-pending sign-off: α_X = 0.15, ε_sw = 0.10, T_K = 4, W_R = 6, X0 = 0.5,
+Parameters recorded at that historical stage (not a description of the current file at
+`section_vi_v4/config/frozen_candidate_v1.json`), then pending sign-off: α_X = 0.15, ε_sw = 0.10, T_K = 4, W_R = 6, X0 = 0.5,
 hovering amplitude 0.6 m, primary noise ±5%. The configuration hash covering
 these and the contract constants is `4dd36c4427c85b3c`.
 

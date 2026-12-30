@@ -1,7 +1,7 @@
 # Scripts written after the freeze
 
 These scripts were written after the held-out run of `dca-v2.3-freeze` (`dfa1d16`). They are not part of the
-tagged commit. They run the tagged code from a separate checkout, and they only read records.
+tagged commit. They run the tagged code from a separate checkout. They read stored records or rerun the frozen engine, and write derived outputs.
 
 **To recompute everything at once:** `reproduce_v2.3.sh`, which runs every command below and the frozen E1 script,
 then compares each output with the committed one (`compare_reproduction.py`). See `../REPRODUCE_V2.3.md`.
@@ -58,7 +58,7 @@ It asks whether the grounds-verified rate depends on the strictness of the verif
 arm of the 20 held-out trajectories, as `boundary_record.py` does, and checks that the decisions and the verdicts equal
 the recorded ones. It then reports:
 
-- the declared sensitivity measure of S1 section 3, grounds restricted to observable facts, with $\Delta_1$;
+- the declared sensitivity measure of S1.7, grounds restricted to observable facts, with $\Delta_1$;
 - for each arm, the absolute error of every false citation, by fact type;
 - post hoc, grounds verified with the tolerance for a cited number at 0.05 instead of 0.011.
 
@@ -69,7 +69,13 @@ python3 section_vi_v4/post_freeze/e2_grounds_sensitivity.py --code ../dca-freeze
 
 The output is `results/heldout/grounds_sensitivity.{json,txt}`.
 
-## Table IV, the shortfall split, Table V and the exact tests
+## Resolver operation, the shortfall split, E2 summaries and the exact tests
+
+The script and output names retain earlier table numbers. In the paper, `table_iv_*` supplies
+Results S2.2 (Table S2.1), the shortfall split belongs to S2.5, and `table_v*` supplies the E2 analyses in S2.6–S2.9.
+They are not Tables IV and V of the main text, which concern release revision and published self-improving agents.
+The historical section references in `results/heldout/NOTE_on_provenance.md` are also retained: its S1 section 3
+corresponds to S1.7.
 
 Written on 1 December 2026, after the held-out run, in the authors' analysis folder. Added here on 8 December 2026
 with only their paths made arguments. Each recorded `script_sha256` in their JSON outputs hashes the copy that ran on 1
@@ -86,13 +92,13 @@ python3 section_vi_v4/post_freeze/tabla_v_reservado.py $R/reservado reservado $R
 python3 section_vi_v4/post_freeze/e2_tests_exacto.py $R/reservado reservado --out /tmp/out/table_v_tests_exact.json
 ```
 
-- `tabla_iv_reservado.py`: Table IV at release A, B or C on the held-out banks, per resolver. Output
+- `tabla_iv_reservado.py`: resolver operation at release A, B or C on the held-out banks (Table S2.1). Output
   `table_iv_{A,B,C}_resolvers.*`.
-- `shortfall_split_reservado.py`: each resolver's median shortfall and reasoning shortfall (S1 section 24). Output
+- `shortfall_split_reservado.py`: each resolver's median shortfall and reasoning shortfall (Results S2.5). Output
   `shortfall_split.*`.
-- `tabla_v_reservado.py`: Table V from the E2 records. It also runs the frozen `e2_tests.py`, `h2_estimate.py` and
+- `tabla_v_reservado.py`: E2 summaries from the records (Results S2.6–S2.9). It also runs the frozen `e2_tests.py`, `h2_estimate.py` and
   `e2_replicate_report.py`. Output `table_v.*`, `table_v_tests.*` and `table_v_replicate.*`.
-- `e2_tests_exacto.py`: the sign-flip tests of `e2_tests.py` in exact arithmetic (see `NOTE_on_provenance.md`).
+- `e2_tests_exacto.py`: the sign-flip tests of `e2_tests.py` in exact arithmetic (see `../results/heldout/NOTE_on_provenance.md`).
   Output `table_v_tests_exact.*`.
 
 ## `boundary_choice.py`
@@ -141,7 +147,7 @@ No new script: this runs the released `replay_families.py` and `replay_independe
 2026). They read development trajectories only.
 
 The independent replayer first ran on 29 November at 20:02, before construction v2 of S-load (S1 section 17: the
-load level drawn from 0.05–0.30 instead of 0.15–0.40). Its S-load records were therefore construction v1. The other
+load level drawn from 0.05–0.30 instead of 0.15–0.40; the final family is specified in S1.3). Its S-load records were therefore construction v1. The other
 three families had the same values as at the tag; only the configuration hash recorded in each record differs.
 
 At the tag, on the final construction:
