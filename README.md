@@ -6,69 +6,47 @@ This repository holds the code, prompts, configurations and records for the pape
 > Governance Across Independently Owned Capabilities"**, prepared for *IEEE Transactions on Systems, Man, and
 > Cybernetics: Systems*.
 
-The paper cites the tag **`dca-publication-reproducible`** (Supplementary Section S1.11). Every result it reports can be
-recomputed from that tag without a model call, without network access and without credentials (see
-[Reproducing the results](#reproducing-the-results)).
+The paper cites the archived version of the tag `dca-publication-reproducible` (Supplementary Section S1.11). Every
+held-out result can be recomputed from the stored records without a model call, network access or credentials, once the
+repository has been cloned (see [Reproducing the results](#reproducing-the-results)).
 
 ---
 
 ## What the paper is about:
 
-Systems assembled from independently owned agents, tools and controllers must determine at runtime which capability may
-act, although no party has a complete model of the others. DCA is a mathematical formalism of structural governance for
-decision processes whose representation is constructed at runtime, from capability-owned interfaces, under a declared
-**release** that states what is permitted. DCA is a problem formalism, not a decision method. A utility, an MDP policy or
-an agentic orchestrator can choose among the permitted decisions.
-
-The paper proves the following:
-
-- **An exact test** (Propositions 1 and 2). A representation can govern exactly when all situations that it makes
-  indistinguishable share a permitted decision with compatible successors. The paper calls this closed-loop
-  resolvability.
-- **Sufficient conditions** (Theorem 1). Four conditions, *Contextual Span*, *Semantic Locality*, *Semantic Composition*
-  and *Authority Partitioning*, suffice to recover every declared governance target.
-- **Necessary conditions** (Proposition 4). Each condition is necessary wherever its facts alone change a declared
-  target. Without those facts, no decision method can recover that target.
-- **Revision** (Proposition 8). Keeping or revising the release is a decision process of the same kind, one level up.
-  The same theory therefore applies to revisions by self-improving agents (Section VI).
+The paper studies how to govern a system whose parts belong to different owners, when nobody holds a full model of all
+of them. It gives an exact test for when this is possible (Propositions 1 and 2), four conditions that are enough to
+guarantee it for everything the release declares, up to a check on successors (Theorem 1), a result on what cannot be
+left out (Proposition 4), and an extension to changing the rules themselves (Proposition 8). See the paper for the
+precise statements.
 
 The proofs are in the paper and in Supplementary Section S3, and there is no code for them. This repository implements
 the demonstration of Section V.
 
 ## The demonstration (Section V and Supplementary S1, S2 and S4):
 
-![Two edge capabilities serve one corridor from opposite ends; in the boundary region their recorded signals cross at about 0.58, well above the protection floor, so both look deployable while neither is strictly valid](docs/figures/scenario.png)
+The code simulates a robot that travels through an area covered by two edge servers, Edge1 and Edge2, run by different
+owners, with an onboard fallback called Local. It implements three arms, all under one release:
 
-*The setting behind the demonstration. **Left:** two edge capabilities serve one corridor from opposite ends, and the
-robot either crosses from one to the other or hovers on the boundary. **Right:** the signal of each edge recorded
-during a clean crossing. Outside the boundary region one edge is clearly the valid choice. Inside it, the two signals
-cross at about 0.58, well above the hard protection floor. Both edges therefore look deployable, while neither is
-strictly valid. This is where authority becomes ambiguous, and where history can favour an edge that current evidence
-no longer supports. The figure comes from the earlier boundary-region campaign, with real recorded signals (see
-[Earlier material](#earlier-material)). The paper's demonstration simulates the same kind of setting, with Edge1, Edge2
-and Local. Regenerate it with `python3 experiments/make_scenario_figure.py`.*
-
-The demonstration is a simulated local–edge robot system. A robot moves over a map served by two edge servers, Edge1
-and Edge2, which have different owners. An onboard capability, Local, executes the fallback. Three arms are compared
-under one release:
-
-- **Fixed-eligibility loop:** the capabilities that may act are settled before deployment.
-- **Agentic:** a manager agent decides at runtime from the reports of one agent per capability.
-- **DCA:** the capabilities that may act are established at every boundary from their interfaces.
+- **Fixed-eligibility loop:** which capabilities may act is decided once, before deployment.
+- **Agentic:** at run time, a manager agent chooses, using reports from one agent for each capability.
+- **DCA:** at each boundary, which capabilities may act is worked out again from their interfaces.
 
 There are two experiments:
 
-- **E1** compares DCA with the fixed-eligibility loop, together with the condition ablations, at releases A, B and C.
-  It uses 450 held-out trajectories in four families (S-base, S-dip, S-load, S-asym), that is, 90,000 boundaries per
-  release, and no language model. Both arms use the same deterministic resolver, **E-DCA**. E-DCA is one possible
-  resolver. It is not part of DCA, nor the best performer in every family (Results S2.5).
-- **E2** compares DCA with the agentic loop, using the same manager, language model and rules in both arms. It ran
-  under release C on 20 held-out trajectories. It is complemented by a replicate of four trajectories and a check with
-  the Magentic framework. All agents and managers use `moonshotai.kimi-k2.5` on Amazon Bedrock, at temperature 0, with
-  at most 2048 output tokens.
+- **E1** compares DCA with the fixed-eligibility loop, together with the other ablations, at release C. The reference
+  resolver is also run at releases A and B. E1 runs 450 held-out trajectories from four families (S-base, S-dip,
+  S-load, S-asym), 90,000 boundaries per release, with no language model. DCA and the fixed-eligibility loop run the
+  same deterministic resolver, **E-DCA**, which is only one of the possible resolvers: it is not part of DCA, and it
+  does not do best in every family (Results S2.5).
+- **E2** compares DCA with the agentic loop; both arms have the same manager, language model and rules. It ran under
+  release C on 20 held-out trajectories, with a replicate of four trajectories and a check with the Magentic framework
+  beside it. Every agent and manager in E2 calls `moonshotai.kimi-k2.5` through Amazon Bedrock, with temperature 0 and
+  an output limit of 2048 tokens.
 
-The fixed-eligibility loop violated the release at 1,437 of 4,601 boundaries where context had changed, and DCA at none.
-Given the same data, DCA raised the share of agentic decisions with verified grounds from 0.126 to 0.994 (Table III).
+In E1, at the 4,601 boundaries where the context had changed, the fixed-eligibility loop broke the release 1,437 times
+and DCA never did. In E2, with the same data, DCA raised the share of agentic decisions whose grounds could be verified
+from 0.126 to 0.994 (Table III).
 
 The paper's code was written under earlier names, and they remain in the paths. The folder `section_vi_v4/` is named
 after a section of an earlier draft. Its engine is `edca_core.py`. These names are kept because the frozen code and the
@@ -116,9 +94,19 @@ It then compares each output with the committed file.
 [`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md) lists what each step recomputes and what the
 comparison is expected to report.
 
-E1 is deterministic given its seeds, and the stored E2 records replay exactly. A new E2 run calls a hosted model, which
-can vary between runs even at temperature 0. Such a run should therefore reproduce the results statistically, not
-decision by decision (Supplementary Section S1.11).
+Run the script from a clone of this repository. The archived copy on Zenodo is a snapshot without the Git history,
+which the script needs.
+
+E1 is deterministic given its seeds, and the stored E2 records replay exactly. A new E2 run calls a hosted model, whose
+answers may differ from one run to the next even at temperature 0, so it should match the results statistically rather
+than decision by decision (Supplementary Section S1.11).
+
+## Use of AI tools:
+
+The code and documentation in this repository were written with the help of Claude (Anthropic), used through Claude
+Code. That is why GitHub lists Claude as a contributor: almost every commit names it in a `Co-Authored-By` line, as
+Claude Opus 5, Claude Opus 5.5 or Claude Fable 5. The language model in E2, Kimi K2.5, is part of the experiment and
+not a writing tool. The paper states the use of AI tools in its acknowledgments.
 
 ## Earlier material:
 
@@ -126,6 +114,14 @@ Everything below comes from earlier drafts of the manuscript, which framed the w
 a governance layer with an experience-grounded realisation (E-DCA), and they reported a boundary-region campaign
 recorded with a simulated SUMMIT XL over a real network. The current paper does not use any of this material, and the
 code of `section_vi_v4/` imports none of it. It is kept for the record and is not maintained.
+
+![The earlier boundary-region campaign: two edges serve one corridor from opposite ends, and their recorded signals cross at about 0.58 in the boundary region](docs/figures/scenario.png)
+
+*The setting of the earlier boundary-region campaign, with signals recorded over a real network. **Left:** two edges
+serve one corridor from opposite ends, and the robot either crosses from one to the other or hovers on the boundary.
+**Right:** the signal of each edge recorded during a clean crossing; in the boundary region the two cross at about
+0.58, above that campaign's protection floor. Its data, edge names and floor differ from those of the paper's
+demonstration. Regenerate it with `python3 experiments/make_scenario_figure.py`.*
 
 | Path | What it was |
 |---|---|

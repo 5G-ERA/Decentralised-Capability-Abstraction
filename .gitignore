@@ -5,3 +5,4 @@ experiments/results/*/logs/
 
 # Generated reports: rebuild with section_vi_v4/scripts/make_noise_report.py
 section_vi_v4/*.pdf
+.DS_Store
