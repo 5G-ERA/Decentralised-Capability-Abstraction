@@ -2,9 +2,22 @@
   "title": "Decentralised Capability Abstraction: Code, Prompts, Configurations and Records",
   "upload_type": "software",
   "creators": [
-    {"name": "Qiu, Renxi", "affiliation": "University of Bedfordshire"},
-    {"name": "Pham, Duc", "affiliation": "University of Birmingham"},
-    {"name": "Lendinez Ibanez, Adrian", "affiliation": "University of Bedfordshire"},
-    {"name": "Li, Dayou", "affiliation": "University of Bedfordshire"}
-  ]
+    {
+      "name": "Qiu, Renxi",
+      "affiliation": "University of Bedfordshire"
+    },
+    {
+      "name": "Pham, Duc",
+      "affiliation": "University of Birmingham"
+    },
+    {
+      "name": "Lendinez Ibanez, Adrian",
+      "affiliation": "University of Bedfordshire"
+    },
+    {
+      "name": "Li, Dayou",
+      "affiliation": "University of Bedfordshire"
+    }
+  ],
+  "license": "Apache-2.0"
 }

@@ -108,6 +108,15 @@ Code. That is why GitHub lists Claude as a contributor: almost every commit name
 Claude Opus 5, Claude Opus 5.5 or Claude Fable 5. The language model in E2, Kimi K2.5, is part of the experiment and
 not a writing tool. The paper states the use of AI tools in its acknowledgments.
 
+## Licence:
+
+**Code: Apache-2.0** ([`LICENSE`](LICENSE)). This covers `dca/`, `tests/`, `ros2_bridge/`, the scripts, configurations
+and prompts of `section_vi_v2/`, `section_vi_v3/` and `section_vi_v4/` (including `post_freeze/`), and the scripts of
+`experiments/`.<br/>
+**Data, figures and documentation: CC BY 4.0** ([`LICENSE-DATA`](LICENSE-DATA)). This covers the results and records
+under `section_vi_v*/results/` (every E2 record included), the recorded streams, results and reports of `experiments/`,
+the reports in `docs/`, the documents in `protocol/`, the figures and the prose.
+
 ## Earlier material:
 
 Everything below comes from earlier drafts of the manuscript, which framed the work differently. Those drafts described
