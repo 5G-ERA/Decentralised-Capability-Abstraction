@@ -1,0 +1,188 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Reproducing the held-out results",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": {
+          "label": "Git checkout"
+        },
+        "backend": {
+          "label": "Computation"
+        },
+        "security": {
+          "label": "Check"
+        },
+        "database": {
+          "label": "Stored files"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "clone",
+      "label": "Clone at dca-publication-reproducible"
+    },
+    {
+      "id": "freeze",
+      "label": "Worktree of dca-v2.3-freeze"
+    },
+    {
+      "id": "recompute",
+      "label": "Recompute: no model call, no network"
+    },
+    {
+      "id": "compare",
+      "label": "Comparison"
+    }
+  ],
+  "mainPath": [
+    "checkout",
+    "worktree",
+    "gate",
+    "e1",
+    "e2",
+    "others",
+    "comparator"
+  ],
+  "nodes": [
+    {
+      "id": "checkout",
+      "lane": "clone",
+      "col": 0,
+      "type": "frontend",
+      "label": "Clone + checkout",
+      "sublabel": "full Git history",
+      "width": 156
+    },
+    {
+      "id": "records",
+      "lane": "clone",
+      "col": 3,
+      "type": "database",
+      "label": "Stored records",
+      "sublabel": "model requests and responses",
+      "width": 148
+    },
+    {
+      "id": "committed",
+      "lane": "compare",
+      "col": 4,
+      "type": "database",
+      "label": "Committed results",
+      "sublabel": "section_vi_v4/results/",
+      "width": 156
+    },
+    {
+      "id": "worktree",
+      "lane": "freeze",
+      "col": 1,
+      "type": "backend",
+      "label": "Frozen code",
+      "sublabel": "scripts/ and config/",
+      "width": 140
+    },
+    {
+      "id": "gate",
+      "lane": "freeze",
+      "col": 2,
+      "type": "security",
+      "label": "Held-out gate",
+      "sublabel": "clean checkout only",
+      "width": 140
+    },
+    {
+      "id": "e1",
+      "lane": "recompute",
+      "col": 2,
+      "type": "backend",
+      "label": "E1",
+      "sublabel": "held-out banks, ablations",
+      "width": 140
+    },
+    {
+      "id": "e2",
+      "lane": "recompute",
+      "col": 3,
+      "type": "backend",
+      "label": "E2",
+      "sublabel": "summaries, exact tests",
+      "width": 140
+    },
+    {
+      "id": "others",
+      "lane": "recompute",
+      "col": 4,
+      "type": "backend",
+      "label": "S2.3, S2.10, S2.11",
+      "sublabel": "replayer, listing, examples",
+      "width": 172
+    },
+    {
+      "id": "comparator",
+      "lane": "compare",
+      "col": 5,
+      "type": "security",
+      "label": "compare_reproduction.py",
+      "sublabel": "outputs vs committed",
+      "width": 200
+    }
+  ],
+  "edges": [
+    {
+      "from": "checkout",
+      "to": "worktree",
+      "label": "git worktree add",
+      "variant": "emphasis",
+      "route": "drop",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "worktree",
+      "to": "gate"
+    },
+    {
+      "from": "gate",
+      "to": "e1",
+      "label": "open",
+      "variant": "emphasis"
+    },
+    {
+      "from": "e1",
+      "to": "e2"
+    },
+    {
+      "from": "e2",
+      "to": "others"
+    },
+    {
+      "from": "others",
+      "to": "comparator",
+      "label": "outputs",
+      "variant": "emphasis",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "route": "drop"
+    },
+    {
+      "from": "records",
+      "to": "e2",
+      "label": "replayed",
+      "variant": "dashed",
+      "role": "branch"
+    },
+    {
+      "from": "committed",
+      "to": "comparator",
+      "label": "expected",
+      "variant": "dashed",
+      "role": "branch"
+    }
+  ]
+}

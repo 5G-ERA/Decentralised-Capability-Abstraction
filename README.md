@@ -90,6 +90,12 @@ git checkout dca-publication-reproducible
 bash section_vi_v4/post_freeze/reproduce_v2.3.sh /tmp/dca_v2.3_reproduction
 ```
 
+![How the reproduction script works: a clone at the publication tag adds a worktree of the freeze tag, whose held-out gate opens only in a clean checkout; E1, E2 and Results S2.3, S2.10 and S2.11 are recomputed from the stored records; compare_reproduction.py compares each output with the committed result](docs/figures/reproduction_flow.png)
+
+*What `reproduce_v2.3.sh` does. The recomputation calls no model and uses no network: the E2 and S2.10 steps replay
+the stored model requests and responses. The comparison covers the result files listed in `REPRODUCE_V2.3.md`, not
+every file in the repository. Drawn with archify from `docs/figures/reproduction_flow.workflow.json`.*
+
 The script needs git, Bash, Python 3.9 or later (standard library only) and Node.js. It writes into the directory given
 (by default `/tmp/dca_v2.3_reproduction`) and adds a worktree of `dca-v2.3-freeze` at `../dca-freeze`, or at `$FREEZE`
 if set, because the held-out gate opens only in a clean checkout of that tag. It recomputes every held-out result from
