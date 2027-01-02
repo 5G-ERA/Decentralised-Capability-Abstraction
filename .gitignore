@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
-experiments/streams_synthetic/
-experiments/results/*/logs/
+earlier_drafts/experiments/streams_synthetic/
+earlier_drafts/experiments/results/*/logs/
 
 # Generated reports: rebuild with section_vi_v4/scripts/make_noise_report.py
 section_vi_v4/*.pdf

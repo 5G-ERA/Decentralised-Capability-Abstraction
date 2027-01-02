@@ -1,8 +1,11 @@
 # Reproducibility
 
 > **Earlier studies only.** This document covers two studies from earlier drafts of the manuscript, which the current
-> paper does not use. For the paper cited in the [repository README](README.md), see
-> [`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md).
+> paper does not use. For the paper cited in the [repository README](../README.md), see
+> [`section_vi_v4/REPRODUCE_V2.3.md`](../section_vi_v4/REPRODUCE_V2.3.md).
+>
+> Since 2 January 2027 the material of those drafts is in `earlier_drafts/`. Run the commands below from that folder,
+> and read every path under `section_vi_v4/` as `../section_vi_v4/`.
 
 This historical account describes the experimental setup, results and commands
 of those earlier drafts. Its table numbers do not refer to the current paper.
@@ -296,7 +299,7 @@ construction rather than by convention:
 **Historical status, before the held-out run.** At that stage, the gate required sign-off and a frozen configuration
 before held-out seeds could be used. The current held-out evaluation ran on 1 December 2026 and is stored in
 `section_vi_v4/results/heldout/`; its banks and reproduction procedure are described in
-[`section_vi_v4/REPRODUCE_V2.3.md`](section_vi_v4/REPRODUCE_V2.3.md).
+[`section_vi_v4/REPRODUCE_V2.3.md`](../section_vi_v4/REPRODUCE_V2.3.md).
 
 Parameters recorded at that historical stage (not a description of the current file at
 `section_vi_v4/config/frozen_candidate_v1.json`), then pending sign-off: α_X = 0.15, ε_sw = 0.10, T_K = 4, W_R = 6, X0 = 0.5,
