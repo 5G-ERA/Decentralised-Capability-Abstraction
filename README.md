@@ -128,6 +128,9 @@ code of `section_vi_v4/` imports none of it. It is kept for the record and is no
 `protocol/`, the campaign logs and kits in `experiments/`, `ros2_bridge/README.md` and the dated development reports
 under `section_vi_v*/results/` describe those earlier stages: their titles, section numbers and claims are not those of
 the current paper.
+In the campaign's logs and scripts, the local-network addresses of the machines and the hardware addresses of their
+network adapters have been replaced by documentation values (`192.0.2.0/24`, RFC 5737, and locally administered MAC
+addresses), consistently across files.
 
 ![The earlier boundary-region campaign: two edges serve one corridor from opposite ends, and their modelled signals cross at about 0.58 in the boundary region](docs/figures/scenario.png)
 

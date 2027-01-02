@@ -3,7 +3,7 @@
 # heal SOLO client A por-run. Guardarrail 3-INVALID.
 START=$1; TOTAL=$2
 SCRATCH="/tmp/claude-1000/-home-ros/247f1b63-2559-4913-a21a-61e97bfa1cac/scratchpad"
-BUS="http://192.168.1.148:8484/campaign"
+BUS="http://192.0.2.13:8484/campaign"
 DONE=0
 while [ $DONE -lt $TOTAL ]; do
   S=$((START+DONE)); CNT=$((TOTAL-DONE)); [ $CNT -gt 4 ] && CNT=4

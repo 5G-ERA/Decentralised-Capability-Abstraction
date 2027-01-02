@@ -4,7 +4,7 @@
 set -euo pipefail
 export MSYS_NO_PATHCONV=1
 cd "$(dirname "$0")"
-BUS="http://192.168.1.148:8484/campaign"
+BUS="http://192.0.2.13:8484/campaign"
 
 post() { curl -s -H "Title: edge-B" --data-raw "$1" "$BUS" >/dev/null; }
 

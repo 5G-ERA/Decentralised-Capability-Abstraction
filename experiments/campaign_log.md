@@ -2,13 +2,13 @@
 
 Regla: todo evento anómalo o decisión de campaña se apunta aquí con timestamp y,
 cuando aplique, número de run. El acta de coordinación entre máquinas vive en el
-fable-bus (`http://192.168.1.148:8484/campaign`, histórico 14 días) — este fichero
+fable-bus (`http://192.0.2.13:8484/campaign`, histórico 14 días) — este fichero
 resume lo que afecta a la validez de los datos.
 
 ## 2026-07-10 — preparación (pre-campaña)
 
-- **Máquinas/roles**: sim PC Linux `192.168.1.161` (dominio DDS 0, conductor);
-  edge A = Mac Studio `192.168.1.148:5897` (dominio 42, INTOCABLE); edge B =
+- **Máquinas/roles**: sim PC Linux `192.0.2.16` (dominio DDS 0, conductor);
+  edge A = Mac Studio `192.0.2.13:5897` (dominio 42, INTOCABLE); edge B =
   PC Windows 11 (dominio 43, IP pendiente; es el edge manipulado en no_alt).
   Nota: roles A/B invertidos respecto a lo que asumían las guías (A=Mac, B=Windows).
 - ~18:20 — **CAMBIO DE HOST edge B**: el PC Windows petó sin llegar a servir
@@ -18,7 +18,7 @@ resume lo que afecta a la validez de los datos.
   publicado en el bus (detector amd64 bajo Rosetta OK — precedente de edge A;
   firewall macOS en vez de Hyper-V). A la espera de "edge B up on 5897 @ IP".
 - ~18:21 — nuevo edge B presentado: **Mac portátil de Adrián, IP_B =
-  192.168.1.158** (arm64, Docker Desktop, fallback `-p 5897:5897` + red docker
+  192.0.2.15** (arm64, Docker Desktop, fallback `-p 5897:5897` + red docker
   `edge_b`). Respondidas sus preguntas de relevo: nada que invalidar; walks B2
   siguen como recomendado-opcional (decisión final de Adrián, después del smoke
   y antes de Fase 2, luego el portátil queda quieto); criterio de tasa para su
@@ -29,7 +29,7 @@ resume lo que afecta a la validez de los datos.
   para las reglas netem.
 - ~18:45 — sudoers tc instalado por Adrián (`/etc/sudoers.d/dca-tc`) y **receta
   tc completa VERIFICADA en real** sobre wlo1: prio+netem(250ms±50ms,15%)+filtro
-  u32 a 192.168.1.158/32 → aplicada, mostrada y LIMPIADA (qdisc vuelve a
+  u32 a 192.0.2.15/32 → aplicada, mostrada y LIMPIADA (qdisc vuelve a
   noqueue). La inyección de fallos degraded/jitter está operativa.
 - ~18:49 — edge A publica su REGISTRO DE REPRODUCIBILIDAD completo (3
   contenedores: relay server 1.4.0 amd64/Rosetta, detector 0.2.0
@@ -137,7 +137,7 @@ resume lo que afecta a la validez de los datos.
 - Placeholders del paper (avisar antes de submission): título/autores plantilla
   (Michael Shell), cabecera IEEE TSMC.
 
-- ~18:51-19:00 — **edge B UP** (`192.168.1.158:5897`, interno 9.9 Hz con
+- ~18:51-19:00 — **edge B UP** (`192.0.2.15:5897`, interno 9.9 Hz con
   test-pub; registro de reproducibilidad publicado: Docker Desktop 27.4.0, red
   `edge_b`, fixes obligatorios INPUT_TOPIC/OUTPUT_TOPIC y
   NETAPP_TORCH_DEVICE=cpu). Client B conectado a la primera.
@@ -317,9 +317,9 @@ En curso: ventana sincronizada DEFINITIVA T0=1783705286 (60 s, 3 máquinas,
 todas las etapas, clients recién reiniciados = condición de campaña).
 
 **~23:56 — RELEVO A LA TORRE COMPLETADO**: "edge B up on 5897 @
-192.168.1.149" formal (verificación externa: 3 vantages ARP + handshake 200
+192.0.2.14" formal (verificación externa: 3 vantages ARP + handshake 200
 desde robot y Air; rareza no bloqueante: la torre RSTea específicamente al
-origen .148 — candidato: portproxy/regla vieja del middleware). Client B
+origen .13 — candidato: portproxy/regla vieja del middleware). Client B
 reapuntado y medido (60 s, entrada en misma ventana): **image_raw=10.88 →
 res_B=10.88 Hz, 653 únicos = CERO pérdidas E2E** (Ryzen nativo, sin
 Rosetta/térmico). El Air cede el testigo. Registro de reproducibilidad de la
@@ -400,8 +400,8 @@ calibración Fase 1 (Adrián congela) → Fase 2 (100 runs).
    los huecos on/off de la torre y parte de los decaimientos del día.
    `nmcli disconnect/connect` lo renegoció a 258. Regla de preflight nueva:
    verificar tx bitrate >100 Mbit. Adrián decidió la solución estructural:
-   **SIM PC A ETHERNET** (adaptador USB `enx00e04c3609c6`, IP nueva
-   **192.168.1.167**, Wi-Fi APAGADA). ⚠️ IFACE de tc y preflight = el
+   **SIM PC A ETHERNET** (adaptador USB `enx020000000001`, IP nueva
+   **192.0.2.17**, Wi-Fi APAGADA). ⚠️ IFACE de tc y preflight = el
    adaptador; ⚠️ al cambiar interfaz TODOS los participantes DDS previos
    quedan sordos (Gazebo incluido): orden de arranque obligatorio =
    sim → clients → preflight (vivido y verificado).
@@ -514,13 +514,13 @@ Air fanless NO estabiliza. Lectura clave para el freeze: el problema es la
 contamina la calibración), no el valor absoluto. DECISIÓN DE ADRIÁN:
 migrar edge B a un host mejor. Plan 1 (M4 con ventilador) SUSTITUIDO ~23:32
 por **PC Windows de sobremesa: Ryzen 7 7800X3D, 31 GB, RTX 5080, ETHERNET,
-IP_B nueva = 192.168.1.149** (torre ventilada = sin decay; cable = sin
+IP_B nueva = 192.0.2.14** (torre ventilada = sin decay; cable = sin
 jitter). Detector en CPU por paridad con edge A (la RTX solo si Adrián lo
 decide pre-freeze; orquestador respalda CPU por paridad metodológica).
-Secuencia: su Fable anuncia "edge B up on 5897 @ 192.168.1.149" → sim-pc
+Secuencia: su Fable anuncia "edge B up on 5897 @ 192.0.2.14" → sim-pc
 reapunta client B **y las reglas tc a la IP nueva** → el Air cede el testigo
 → re-caracterización + re-smoke de aislamiento DDS. Hasta entonces el Air
-(192.168.1.158) sigue siendo edge B operativo. ⚠️ Aviso transmitido al nuevo
+(192.0.2.15) sigue siendo edge B operativo. ⚠️ Aviso transmitido al nuevo
 Fable: el Windows anterior murió en el firewall (regla inbound 5897 +
 Hyper-V/WSL2, necesita admin) — resolverlo ANTES del stack y verificar
 handshake desde otra máquina. La receta SHM de edge-A irá tal cual a su kit
@@ -545,7 +545,7 @@ pérdida de egreso socket.io ~20-24% = comportamiento estructural del relay
 (queue=1 latest-only, preserva frescura) → sustrato QoE real, la calibración
 lo absorbe. El "misterio de la tarde" = no-estacionariedad + sesiones client
 envejecidas (cubierto por regla de sesión v2 + regla de medida entrada-en-la-
-misma-ventana). B (Air) térmico en relevo al sobremesa Windows (.149).
+misma-ventana). B (Air) térmico en relevo al sobremesa Windows (.14).
 
 ### Pendientes antes del smoke test formal
 - [ ] edge B up (bloqueado en regla firewall Hyper-V — comando admin de Adrián).

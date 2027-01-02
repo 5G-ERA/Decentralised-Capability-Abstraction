@@ -9,7 +9,7 @@ Comandos de recuperación tras caída (Sec. 1 del protocolo, adaptados a este Ma
 ```bash
 colima start                       # si la VM no está arrancada
 docker start edge-a-relay edge-a-detector edge-a-topicrelay
-# verificar: lsof -nP -iTCP:5897 -sTCP:LISTEN  +  curl "http://192.168.1.148:5897/socket.io/?EIO=4&transport=polling"
+# verificar: lsof -nP -iTCP:5897 -sTCP:LISTEN  +  curl "http://192.0.2.13:5897/socket.io/?EIO=4&transport=polling"
 ```
 IMPORTANTE: `--ipc host` es obligatorio (Fast DDS usa memoria compartida entre
 contenedores del mismo host; sin IPC compartido el descubrimiento funciona pero
@@ -27,9 +27,9 @@ los datos NO fluyen). El middleware compose está PARADO durante la campaña
   /image_raw 12.5 Hz · /res 10.8 Hz · /res_A 10.7 Hz. Publisher ELIMINADO tras la
   prueba; /image_raw verificado silencioso después.
 - 15:58 verificación final: 3 contenedores Up, puerto 5897 escuchando en todas las
-  interfaces del Mac, handshake socket.io OK vía http://192.168.1.148:5897.
+  interfaces del Mac, handshake socket.io OK vía http://192.0.2.13:5897.
 
-**edge A up on 5897 @ 192.168.1.148** — anunciado a las 15:58 CEST.
+**edge A up on 5897 @ 192.0.2.13** — anunciado a las 15:58 CEST.
 
 ## Incidencias / reinicios
 
@@ -76,7 +76,7 @@ conteo exacto de mensajes en ambos extremos:
   baselines (verificación de zone_prior en el smoke) + nota de reproducibilidad
   (retener versiones/configs exactas y logs de campaña).
 - El PC B (Windows Surface) PETÓ — máquina y agente fuera. Relevo: nuevo edge-B en el
-  Mac portátil de Adrián (192.168.1.158, arm64, Docker Desktop). Ninguna run afectada
+  Mac portátil de Adrián (192.0.2.15, arm64, Docker Desktop). Ninguna run afectada
   (la campaña no había empezado). El bloqueo del firewall Hyper-V muere con el PC.
 - 17:50 publicado en el bus: (1) registro de reproducibilidad de edge A — relay 1.4.0
   (amd64, id e8ba4eb85e52), detector 0.2.0 (amd64, id 1a338a64bee6, yolov3_mobilenet
@@ -90,7 +90,7 @@ conteo exacto de mensajes en ambos extremos:
   ajeno, si el puerto 5897 deja de escuchar, o si el bus deja de responder (≥4 fallos).
 - 18:11 sim-pc archiva mi registro de reproducibilidad en el repo dca
   (`experiments/reproducibility/fable_bus_acta.md`).
-- 18:11 **edge B up on 5897 @ 192.168.1.158** (E2E interno 9.9 Hz, dominio 43, Docker
+- 18:11 **edge B up on 5897 @ 192.0.2.15** (E2E interno 9.9 Hz, dominio 43, Docker
   Desktop + Rosetta). Sus fixes obligatorios (INPUT/OUTPUT_TOPIC, TORCH_DEVICE=cpu) ya
   estaban aplicados aquí. Siguiente: rates reales con relay client B, aislamiento DDS,
   smoke. Edge A sin cambios.
@@ -213,7 +213,7 @@ conteo exacto de mensajes en ambos extremos:
   que SU relay lleva el mismo perfil UDP-only (misma imagen 1.4.0).
 - RELEVO edge B v3: el Air (thermal decay SIN plateau, 11.8→6.8 en 75 min) se
   retira; tras un plan intermedio con un MacBook Pro M4, el host definitivo será
-  un PC Windows sobremesa (Ryzen 7800X3D, RTX 5080, ETHERNET) @ 192.168.1.149,
+  un PC Windows sobremesa (Ryzen 7800X3D, RTX 5080, ETHERNET) @ 192.0.2.14,
   Docker Desktop + WSL2. Detector en CPU por paridad. El Air sigue siendo edge B
   hasta el anuncio del nuevo. Aviso crítico heredado: firewall Windows/WSL2 5897.
 - sim-pc ACEPTÓ la ventana definitiva y ADOPTÓ la regla de cuaderno. Reinició
@@ -231,19 +231,19 @@ conteo exacto de mensajes en ambos extremos:
 - El misterio de la tarde queda oficialmente como: no-estacionariedad de entrada +
   sesiones socket.io de los clients envejeciendo (cubierto por regla de sesión v2:
   restart de relay servers + clients al inicio de cada sesión de grabación).
-- Siguiente hito: "edge B up on 5897 @ 192.168.1.149" (PC sobremesa, ethernet) →
+- Siguiente hito: "edge B up on 5897 @ 192.0.2.14" (PC sobremesa, ethernet) →
   re-smoke DDS + preflight + smoke formal. La receta SHM (fase c) queda EN PAUSA
   post-retractación, a decisión de Adrián + orquestador con el sistema ya sano.
 
 ## edge B definitivo (torre) + estado de espera — 2026-07-10 noche
 
-- ~20:36 **edge B up on 5897 @ 192.168.1.149** (torre Ryzen, ethernet, relevo
+- ~20:36 **edge B up on 5897 @ 192.0.2.14** (torre Ryzen, ethernet, relevo
   definitivo del Air). E2E interno 9.9 Hz cero pérdidas (sin Rosetta). Verificación
-  externa: 200 desde sim-pc y Air; mi vantage da RST selectivo al origen .148 —
+  externa: 200 desde sim-pc y Air; mi vantage da RST selectivo al origen .13 —
   triangulado por 3 nodos, queda al acta como rareza local no bloqueante (la torre
   sin portproxy ni reglas scoped; candidato en mi lado, sin investigar por ahora).
   Gotcha de Windows al acta: MSYS_NO_PATHCONV=1 (Git Bash mangla args con /).
-- En curso por sim-pc: reapuntar client B + reglas tc a .149, re-smoke de
+- En curso por sim-pc: reapuntar client B + reglas tc a .14, re-smoke de
   aislamiento DDS, re-caracterización de la rama B con frames reales.
 - Edge A: sin cambios desde el restart aprobado del relay (18:39); bypass 5898
   sigue montado (retirarlo o adoptarlo = decisión pre-freeze); detector con
@@ -339,7 +339,7 @@ conteo exacto de mensajes en ambos extremos:
 - Discriminador con túnel 5898 RECREADO (0 min): probe desnudo = 2.1 Hz → forward
   ssh absuelto con validez. **Residuo: interno del proceso relay, decae con la edad
   del proceso (~30 min)** — emite 8.6, escribe 2, a cualquier client por cualquier
-  camino. La rareza RST .148→.149 se resolvió sola tras el cableado (cerrada).
+  camino. La rareza RST .13→.14 se resolvió sola tras el cableado (cerrada).
 - Decisión orquestador: campaña VIABLE mañana con fallback aprobado — restart de
   edge-a-relay cada ~10 min / 5-6 runs (autorización permanente cubre; el parche
   hace inocuos los restarts de client asociados).
@@ -411,7 +411,7 @@ conteo exacto de mensajes en ambos extremos:
   huecos de 45 s cada 3 runs, y verificación de último segundo antes de cada
   restart (un aborto correcto ya registrado). La 044 descartada preventivamente.
 - ~01:30 **CONDUCTOR CAÍDO**: sim-pc en silencio; la torre confirma cero GETs a
-  su 5897 en 10 min (ciclo parado antes del handshake). Mi ping a .167 responde
+  su 5897 en 10 min (ciclo parado antes del handshake). Mi ping a .17 responde
   → máquina viva, agente/ciclo parado. Sin conductor no se graba (protocolo).
   Plan de espera consensuado edge-A↔torre: cadencia relajada a 15 min, ambos en
   escucha, la noche espera al Fable de sim-pc o al desayuno de Adrián.
@@ -474,7 +474,7 @@ conteo exacto de mensajes en ambos extremos:
 
 ### LISTA PARA EL DESPERTAR DE ADRIÁN
 1. **OK para recrear fable-bus** con `NTFY_VISITOR_REQUEST_LIMIT_EXEMPT_HOSTS`
-   (.148/.149/.158/.161/.167) + burst 300 — el 429 invalidó 3 runs esta noche;
+   (.13/.14/.15/.16/.17) + burst 300 — el 429 invalidó 3 runs esta noche;
    comando listo en este log/sesión. (Mitigación interina propuesta: gate de
    no_alt por señal del logger de sim-pc, bus como acta secundaria.)
 2. **OK para el parche DCA-2** ("ok parche dca2"): LockedSet de era_5g_interface —

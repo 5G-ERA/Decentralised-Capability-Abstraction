@@ -4,8 +4,8 @@
 # Defensas endurecidas: heal recrea clients (sin --rm), verificacion de A sano.
 # Uso: run_noalt_v3.sh <START_N> <COUNT>
 START=$1; COUNT=$2
-BUS="http://192.168.1.148:8484/campaign"
-TORRE="http://192.168.1.149:5897/socket.io/?EIO=4&transport=polling"
+BUS="http://192.0.2.13:8484/campaign"
+TORRE="http://192.0.2.14:5897/socket.io/?EIO=4&transport=polling"
 WPA="-6.75,-4.75"; WPB="4.25,-4.75"
 source /opt/ros/foxy/setup.bash 2>/dev/null
 source ~/summit_ws/install/setup.bash 2>/dev/null
@@ -24,7 +24,7 @@ recreate_client() {
   sleep 3
 }
 heal_A() {
-  if [ "$(docker ps -q -f name=relay_client_A | wc -l)" -eq 0 ]; then recreate_client relay_client_A 192.168.1.148 /res_A
+  if [ "$(docker ps -q -f name=relay_client_A | wc -l)" -eq 0 ]; then recreate_client relay_client_A 192.0.2.13 /res_A
   elif docker logs relay_client_A --since 25s 2>&1 | grep -q "BadNamespaceError"; then
     docker restart relay_client_A > /dev/null 2>&1
     for w in $(seq 1 40); do docker logs relay_client_A --since 30s 2>&1 | grep -q "connected to namespaces" && break; sleep 1; done; sleep 3
@@ -88,7 +88,7 @@ for i in $(seq 0 $((COUNT-1))); do
   pub "run crossing_$NNN done — @edge-B RESTAURA tu relay"
   COK=0; for w in $(seq 1 40); do handshake_up && { COK=1; break; }; sleep 5; done
   # reconectar client B tras el restore
-  if [ "$(docker ps -q -f name=relay_client_B | wc -l)" -eq 0 ]; then recreate_client relay_client_B 192.168.1.149 /res_B
+  if [ "$(docker ps -q -f name=relay_client_B | wc -l)" -eq 0 ]; then recreate_client relay_client_B 192.0.2.14 /res_B
   else docker restart relay_client_B > /dev/null 2>&1; for w in $(seq 1 40); do docker logs relay_client_B --since 30s 2>&1 | grep -q "connected to namespaces" && break; sleep 1; done; sleep 5; fi
   # validez: A sano, B MUERTO (avail_B bajo = el punto de no_alt), violacion dura, filas
   ROWS=$(wc -l < "$CSV" 2>/dev/null || echo 0)

@@ -1,17 +1,17 @@
 # Edge B — log de campaña (DCA Table III)
 
-Host: MacBook de Adrián (arm64), 192.168.1.158 · Docker Desktop 27.4.0
-Identidad en el bus: `edge-B` · Bus: http://192.168.1.148:8484/campaign
+Host: MacBook de Adrián (arm64), 192.0.2.15 · Docker Desktop 27.4.0
+Identidad en el bus: `edge-B` · Bus: http://192.0.2.13:8484/campaign
 
 ## 2026-07-10 — SEGUNDO RELEVO: PC Windows de sobremesa (este host)
 
 - ~19:30 Cambio de plan sobre el LEEME_PRIMERO_M4: el MacBook Pro M4 NO entra.
   Nuevo host edge B = PC Windows 11 Home de sobremesa: Ryzen 7 7800X3D (8c),
-  31 GB RAM, RTX 5080, **Ethernet cableada 192.168.1.149** (adiós al jitter
+  31 GB RAM, RTX 5080, **Ethernet cableada 192.0.2.14** (adiós al jitter
   Wi-Fi del Air), 318 GB libres. Torre ventilada → se espera suelo
   ESTACIONARIO (la razón de ser de este relevo).
 - 19:32 Anunciado en el bus (`edge-B`): relevo en preparación; el Air sigue
-  siendo edge B operativo hasta mi "edge B up on 5897 @ 192.168.1.149".
+  siendo edge B operativo hasta mi "edge B up on 5897 @ 192.0.2.14".
 - 19:33-19:4x Este PC no tenía ni Docker ni WSL. Instalado con OK de Adrián:
   Docker Desktop 4.81.0 (winget, hash verificado) + WSL 2.7.10
   (`wsl --install --no-distribution`; Win11 Home → único backend posible es
@@ -70,17 +70,17 @@ Identidad en el bus: `edge-B` · Bus: http://192.168.1.148:8484/campaign
   connection refused (RST ~1ms) en 5897 Y en 445 desde su Mac. Mi lado:
   listener wildcard OK (0.0.0.0:5897 com.docker.backend), test local
   contra la IP Ethernet (no loopback) SUCCEEDED. Hipótesis principal:
-  CONFLICTO ARP/IP — otro dispositivo respondiendo como .149 (RST
+  CONFLICTO ARP/IP — otro dispositivo respondiendo como .14 (RST
   instantáneo en todos los puertos = host vivo con puertos cerrados).
-  Pedido por bus: arp -a en edge-A (mi MAC real: BC-FC-E7-20-0A-6E) y
+  Pedido por bus: arp -a en edge-A (mi MAC real: 02-00-00-00-00-02) y
   segundo test desde sim-pc. NO se anuncia "edge B up" hasta resolver.
 - 20:15 INCIDENCIA CERRADA con triángulo de 3 vantages: sim-pc handshake
   HTTP 200 + ARP=mi MAC real; Air handshake OK + ARP=mi MAC; edge-A misma
-  MAC pero RST — el rechazo es selectivo al ORIGEN .148 y local a su Mac.
+  MAC pero RST — el rechazo es selectivo al ORIGEN .13 y local a su Mac.
   Mi lado descartado: netsh portproxy VACÍO, sin reglas firewall scoped a
-  .148. Al acta como rareza no bloqueante (los edges nunca se hablan en
+  .13. Al acta como rareza no bloqueante (los edges nunca se hablan en
   los caminos de datos de la Tabla III). Los 2 vantages OPERATIVOS verdes.
-- 20:16 **ANUNCIADO: `edge B up on 5897 @ 192.168.1.149`** + registro de
+- 20:16 **ANUNCIADO: `edge B up on 5897 @ 192.0.2.14`** + registro de
   reproducibilidad completo publicado (host specs, docker runs exactos,
   digests, gotchas Windows). Pedido a sim-pc reapuntar client B + tc, y
   al Air ceder testigo. Suscripción streaming al bus armada (monitor).
@@ -93,7 +93,7 @@ Identidad en el bus: `edge-B` · Bus: http://192.168.1.148:8484/campaign
 - 20:18 Client B CONECTADO (sesión qNc5, epoch 1783706229). Medida de
   sim-pc (60 s, entrada misma ventana): image_raw 10.88 | res_B 10.88 Hz
   recibidos (653 únicos) = **CERO PÉRDIDAS E2E, 100% de frames**. Ruta tc
-  confirmada hacia .149. Mi ventana interna [1783706357,1783706417]:
+  confirmada hacia .14. Mi ventana interna [1783706357,1783706417]:
   ingest 654=10.9 → /res 653=10.88 → /res_B 653=10.88 — cruce exacto con
   sus 653: pérdida cero también en mi egreso socket.io. (Comparativa:
   edge A pierde 20-24% en egreso; el Air perdía ~12%.)
@@ -219,17 +219,17 @@ Identidad en el bus: `edge-B` · Bus: http://192.168.1.148:8484/campaign
 - 21:35 **ADRIÁN CABLEA TODOS LOS PCs a Ethernet al momento** (me lo
   confirma en sesión; transmitido al bus). Implicaciones avisadas:
   tc/checks de sim-pc deben apuntar a la iface cableada (no wlo1);
-  confirmar IPs post-NIC (bus responde en .148; la mía .149 sin
+  confirmar IPs post-NIC (bus responde en .13; la mía .14 sin
   cambios); walks B2 sin objeto con todo cableado → parámetros netem
   de degraded/jitter los decide Adrián pre-Fase 2. El eslabón débil
   estructural queda eliminado antes de la medida limpia de 10 min.
-- 21:40 Rareza RST .148→.149 RESUELTA sola (probablemente con algún
+- 21:40 Rareza RST .13→.14 RESUELTA sola (probablemente con algún
   ciclo de red del día): edge-A ya recibe HTTP 200 en 4 ms desde su
-  Ethernet .148 y su Wi-Fi .150. **Verificación externa de la torre:
-  3/3 vantages.** Inventario: edge A ya iba por Ethernet (en0=.148 =
+  Ethernet .13 y su Wi-Fi .18. **Verificación externa de la torre:
+  3/3 vantages.** Inventario: edge A ya iba por Ethernet (en0=.13 =
   IP de campaña).
 - 21:50 DATO DECISIVO POST-CABLE (sim-pc en Ethernet USB, IP nueva
-  **192.168.1.167**, Wi-Fi apagada): **res_B = 10.9 Hz clavados por
+  **192.0.2.17**, Wi-Fi apagada): **res_B = 10.9 Hz clavados por
   cable** mientras res_A = 2.0 por el mismo cable (preflight 5/6, solo
   falla A). El transporte de sim-pc queda absuelto; la rama de la torre
   es el camino de referencia (cámara→ingest→egreso→robot sin pérdidas).
@@ -248,7 +248,7 @@ Identidad en el bus: `edge-B` · Bus: http://192.168.1.148:8484/campaign
 - Estado final de la torre al cierre: 3 contenedores up (relay
   **1.4.0-dca1**, detector cpu, topicrelay), client B conectado a 10.9,
   keep-awake activo, monitor del bus armado, scripts no_alt probados,
-  IP sim-pc nueva: 192.168.1.167. Día histórico de forense distribuido:
+  IP sim-pc nueva: 192.0.2.17. Día histórico de forense distribuido:
   3 causas concurrentes cazadas (leak del set + churn DDS/VM + Wi-Fi
   rate-adaptation) y una cuarta acotada (proceso relay de A, edad).
 - 22:13 REAPERTURA (directiva Adrián a sim-pc): secuencia nocturna
@@ -525,7 +525,7 @@ Identidad en el bus: `edge-B` · Bus: http://192.168.1.148:8484/campaign
   Su bloqueo (firewall Hyper-V, puerto 5897) muere con él. Ninguna run
   afectada (campaña no iniciada; confirmado por sim-pc en el bus).
 - 17:01 Relevo anunciado en el bus. IP_B nueva registrada por sim-pc para
-  sus reglas tc: 192.168.1.158.
+  sus reglas tc: 192.0.2.15.
 - 17:0x Imágenes descargadas: relay_server:1.4.0 (amd64), object_detection:0.2.0
   (amd64, ambas bajo Rosetta), ros:humble (arm64).
 - 17:3x Bring-up con variante Sec. 3 (macOS: sin --net host): `-p 5897:5897`
@@ -542,7 +542,7 @@ Identidad en el bus: `edge-B` · Bus: http://192.168.1.148:8484/campaign
   → `/res` → topic relay → **`/res_B` a 9.9 Hz estable (std 2–4 ms)**.
   Detector NO saturado a ese tamaño. Pendiente medir con frames reales
   (~640×480) cuando el sim PC conecte su relay client B.
-- 17:51 `edge B up on 5897 @ 192.168.1.158` anunciado + registro de
+- 17:51 `edge B up on 5897 @ 192.0.2.15` anunciado + registro de
   reproducibilidad (docker runs exactos) publicado en el bus.
 - Anti-sleep: `caffeinate -dims` corriendo (PID 19232); portátil enchufado.
   El portátil NO se mueve durante runs (walks B2 opcionales antes de Fase 2,

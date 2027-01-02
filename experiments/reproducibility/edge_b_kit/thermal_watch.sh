@@ -5,7 +5,7 @@
 # estacionario" (±0.3 Hz) lo publica el Fable tras revisar.
 set -euo pipefail
 export MSYS_NO_PATHCONV=1
-BUS="http://192.168.1.148:8484/campaign"
+BUS="http://192.0.2.13:8484/campaign"
 post() { curl -s -H "Title: edge-B" --data-raw "$1" "$BUS" >/dev/null; }
 measure() { docker exec -e ROS_DOMAIN_ID=43 edge_b_topicrelay bash -c "source /opt/ros/humble/setup.bash && python3 /tmp/ratecount2.py"; }
 

@@ -3,9 +3,9 @@
 # Uso: run_batch_crossing.sh <START_N> <COUNT> <MODE>
 # MODE: clean | no_alt | degraded  (los fallos los coordina/aplica el conductor FUERA de este script para no_alt; degraded aplica tc aquí)
 START=$1; COUNT=$2; MODE=$3
-BUS="http://192.168.1.148:8484/campaign"
+BUS="http://192.0.2.13:8484/campaign"
 WPA="-6.75,-4.75"; WPB="4.25,-4.75"
-IFACE="enx00e04c3609c6"; IPB="192.168.1.149"
+IFACE="enx020000000001"; IPB="192.0.2.14"
 source /opt/ros/foxy/setup.bash 2>/dev/null
 source ~/summit_ws/install/setup.bash 2>/dev/null
 export ROS_DOMAIN_ID=0
@@ -78,7 +78,7 @@ for i in $(seq 0 $((COUNT-1))); do
     done
     [ $FRESH -ne 1 ] && sleep 30  # fallback temporal: dar tiempo sobrado al rebirth aunque el post se pierda
     for w in $(seq 1 30); do
-      curl -s -m 3 -o /dev/null -w "%{http_code}" "http://192.168.1.149:5897/socket.io/?EIO=4&transport=polling" 2>/dev/null | grep -q 200 && break
+      curl -s -m 3 -o /dev/null -w "%{http_code}" "http://192.0.2.14:5897/socket.io/?EIO=4&transport=polling" 2>/dev/null | grep -q 200 && break
       sleep 3
     done
     docker restart relay_client_B > /dev/null 2>&1

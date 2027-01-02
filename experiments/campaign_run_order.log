@@ -54,7 +54,7 @@ carrera dca1 (locked_iter vs discard) documentada; dca2 al desayuno
 043 degraded OK rows=377
 043 degraded OK rows=378
 044 degraded OK rows=377
-PUB_FAIL: fault applied: tc degraded hacia 192.168.1.149 (run crossing_045)
+PUB_FAIL: fault applied: tc degraded hacia 192.0.2.14 (run crossing_045)
 045 degraded INVALID:  edgeB muerto al inicio (avB0=0.00) edgeB sin vida en todo el run (avail=0.00)
 === PIVOTE DE CONDUCTOR (01:00, ~run 34) ===
 Los bloques que degradan a edge B (degraded 045-049, jitter, no_alt restantes 031-041) chocan repetidamente con la carrera dca1 (Set changed size / crash del emisor) del relay 1.4.0-dca1 — cada docker stop de B tira el dado. FIX REAL = parche dca2 (kit construido y verificado en AMBOS edges, pendiente OK de Adrian al desayuno). DECISION: esta noche solo bloques RACE-SAFE (hovering clean, ambos edges sanos, cero manipulacion de B, solo cadencia de edge-A que es inmune probada). DIFERIDO a la manana post-dca2: degraded 045-049 (5), no_alt 031-041 (11), jitter h040-049 (10) = 26 runs (~1h). Validos en disco ahora: 30 crossing clean + 030 no_alt + 042/043/044 degraded = 34.

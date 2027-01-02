@@ -2,9 +2,9 @@
 # Ejecutor de batch de runs HOVERING para la campaña DCA (Fase 2).
 # Uso: run_batch_hovering.sh <START_N> <COUNT> <MODE>   MODE: clean | jitter
 START=$1; COUNT=$2; MODE=$3
-BUS="http://192.168.1.148:8484/campaign"
+BUS="http://192.0.2.13:8484/campaign"
 WPA="-6.75,-4.75"; WPB="4.25,-4.75"
-IFACE="enx00e04c3609c6"; IPB="192.168.1.149"
+IFACE="enx020000000001"; IPB="192.0.2.14"
 source /opt/ros/foxy/setup.bash 2>/dev/null
 source ~/summit_ws/install/setup.bash 2>/dev/null
 export ROS_DOMAIN_ID=0

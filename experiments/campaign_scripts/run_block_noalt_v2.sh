@@ -4,8 +4,8 @@
 # cleared := handshake HTTP 200 directo a la torre :5897
 # Uso: run_block_noalt_v2.sh <START_N> <COUNT>
 START=$1; COUNT=$2
-BUS="http://192.168.1.148:8484/campaign"
-TORRE="http://192.168.1.149:5897/socket.io/?EIO=4&transport=polling"
+BUS="http://192.0.2.13:8484/campaign"
+TORRE="http://192.0.2.14:5897/socket.io/?EIO=4&transport=polling"
 WPA="-6.75,-4.75"; WPB="4.25,-4.75"
 source /opt/ros/foxy/setup.bash 2>/dev/null
 source ~/summit_ws/install/setup.bash 2>/dev/null
@@ -32,7 +32,7 @@ for i in $(seq 0 $((COUNT-1))); do
     sleep 20
     AOK=0
     for w in $(seq 1 30); do
-      curl -s -m 3 -o /dev/null -w "%{http_code}" "http://192.168.1.148:5897/socket.io/?EIO=4&transport=polling" 2>/dev/null | grep -q 200 && { AOK=1; break; }
+      curl -s -m 3 -o /dev/null -w "%{http_code}" "http://192.0.2.13:5897/socket.io/?EIO=4&transport=polling" 2>/dev/null | grep -q 200 && { AOK=1; break; }
       sleep 3
     done
     [ $AOK -ne 1 ] && { pub "no_alt v2 PAUSADO: 5897 de edge A no responde pre-run $NNN"; echo "NOALT2_ABORT_A"; exit 2; }

@@ -51,9 +51,9 @@ and two as edge compute sites:
 
 | Role | Machine | Network | DDS domain | Function |
 |---|---|---|---|---|
-| Simulation PC | Ubuntu 20.04 workstation, `192.168.1.167` | Wired Ethernet (USB adapter `enx00e04c3609c6`; Wi-Fi disabled for the campaign) | 0 | Gazebo simulation, both relay clients, scenario driver, stream recorder, traffic shaping |
-| Edge A | Apple Mac Studio, `192.168.1.148:5897` | Same LAN | 42 | Relay server + object-detection NetApp; held healthy for the whole campaign |
-| Edge B | Desktop PC, AMD Ryzen 7 7800X3D, 31 GB RAM, `192.168.1.149:5897` | Wired Ethernet | 43 | Relay server + object-detection NetApp; target of all fault injection |
+| Simulation PC | Ubuntu 20.04 workstation, `192.0.2.17` | Wired Ethernet (USB adapter `enx020000000001`; Wi-Fi disabled for the campaign) | 0 | Gazebo simulation, both relay clients, scenario driver, stream recorder, traffic shaping |
+| Edge A | Apple Mac Studio, `192.0.2.13:5897` | Same LAN | 42 | Relay server + object-detection NetApp; held healthy for the whole campaign |
+| Edge B | Desktop PC, AMD Ryzen 7 7800X3D, 31 GB RAM, `192.0.2.14:5897` | Wired Ethernet | 43 | Relay server + object-detection NetApp; target of all fault injection |
 
 Wi-Fi was disabled on the simulation PC and edge B ran on a wired tower
 specifically to remove two confounds observed during bring-up: link jitter, and
@@ -61,7 +61,7 @@ a drifting throughput floor. Both are documented in §11 because they shaped the
 final topology.
 
 Edge B was migrated mid-bring-up. The original edge B host (a fanless MacBook
-Air M3 at `192.168.1.158`, over Wi-Fi) exhibited monotonic thermal decay —
+Air M3 at `192.0.2.15`, over Wi-Fi) exhibited monotonic thermal decay —
 sustained emission fell 11.8 → 8.4 → 7.5 → 6.8 Hz over roughly 75 minutes of
 continuous load, with ingest stable. The problem for the experiment was not the
 absolute rate but the **non-stationarity**: a drifting floor biases early runs

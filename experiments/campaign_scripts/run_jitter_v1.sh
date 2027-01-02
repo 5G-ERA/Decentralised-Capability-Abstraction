@@ -4,9 +4,9 @@
 # al inicio, jitter durante la ventana). Defensas endurecidas (heal recrea, dca2).
 # Uso: run_jitter_v1.sh <START_N> <COUNT>
 START=$1; COUNT=$2
-BUS="http://192.168.1.148:8484/campaign"
+BUS="http://192.0.2.13:8484/campaign"
 WPA="-6.75,-4.75"; WPB="4.25,-4.75"
-IFACE="enx00e04c3609c6"; IPB="192.168.1.149"
+IFACE="enx020000000001"; IPB="192.0.2.14"
 source /opt/ros/foxy/setup.bash 2>/dev/null
 source ~/summit_ws/install/setup.bash 2>/dev/null
 export ROS_DOMAIN_ID=0
@@ -43,8 +43,8 @@ for i in $(seq 0 $((COUNT-1))); do
   N=$((START+i)); NNN=$(printf "%03d" $N)
   CSV="experiments/streams_real/hovering_${NNN}_jitter.csv"
   # clients sanos
-  heal relay_client_A 192.168.1.148 /res_A
-  heal relay_client_B 192.168.1.149 /res_B
+  heal relay_client_A 192.0.2.13 /res_A
+  heal relay_client_B 192.0.2.14 /res_B
   for a in 1 2 3; do BHZ=$(res_hz /res_B); AHZ=$(res_hz /res_A); { [ "${BHZ:-0}" -ge 5 ] && [ "${AHZ:-0}" -ge 5 ]; } && break
     [ "${BHZ:-0}" -lt 5 ] && docker restart relay_client_B > /dev/null 2>&1; [ "${AHZ:-0}" -lt 5 ] && docker restart relay_client_A > /dev/null 2>&1
     for w in $(seq 1 40); do docker logs relay_client_B --since 30s 2>&1 | grep -q "connected to namespaces" && break; sleep 1; done; sleep 5; done
@@ -79,7 +79,7 @@ for i in $(seq 0 $((COUNT-1))); do
   wait $RECPID; RRC=$?
   wait $DRVPID; DRC=$?
   sudo -n tc qdisc del dev $IFACE root 2>/dev/null
-  heal relay_client_B 192.168.1.149 /res_B
+  heal relay_client_B 192.0.2.14 /res_B
   # validez: A sano, B sano al inicio (avB0), jitter durante (latencia B elevada)
   ROWS=$(wc -l < "$CSV" 2>/dev/null || echo 0)
   AVA=$(awk -F, 'NR>1{a+=$13; n++} END{printf "%.2f", a/n}' "$CSV" 2>/dev/null || echo 0)

@@ -18,8 +18,8 @@ Ctrl-C restores a clean qdisc.  Requires passwordless sudo for tc:
 
 Usage:
   python3 dca_netem_coupler.py --iface wlp2s0 \
-      --edge "C_edge_A:192.168.1.10:-6.0,0.0" \
-      --edge "C_edge_B:192.168.1.11:6.5,0.0" \
+      --edge "C_edge_A:192.0.2.11:-6.0,0.0" \
+      --edge "C_edge_B:192.0.2.12:6.5,0.0" \
       --full-radius 3.0 --zero-radius 9.0 \
       --max-delay-ms 250 --jitter-frac 0.3 --max-loss-pct 15
   (calibrate --max-* from the Wi-Fi characterization walks; see

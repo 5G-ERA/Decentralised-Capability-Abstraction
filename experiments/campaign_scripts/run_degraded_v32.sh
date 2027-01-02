@@ -3,10 +3,10 @@
 # Bus a baja frecuencia (polls 15s); señal directa (handshake) como respaldo.
 # Uso: run_degraded_v32.sh <START_N> <COUNT>
 START=$1; COUNT=$2
-BUS="http://192.168.1.148:8484/campaign"
-TORRE="http://192.168.1.149:5897/socket.io/?EIO=4&transport=polling"
+BUS="http://192.0.2.13:8484/campaign"
+TORRE="http://192.0.2.14:5897/socket.io/?EIO=4&transport=polling"
 WPA="-6.75,-4.75"; WPB="4.25,-4.75"
-IFACE="enx00e04c3609c6"; IPB="192.168.1.149"
+IFACE="enx020000000001"; IPB="192.0.2.14"
 source /opt/ros/foxy/setup.bash 2>/dev/null
 source ~/summit_ws/install/setup.bash 2>/dev/null
 export ROS_DOMAIN_ID=0

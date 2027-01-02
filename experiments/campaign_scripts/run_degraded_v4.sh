@@ -4,9 +4,9 @@
 # emisor. Client B estable: heal SOLO si muere de verdad. Heal client A por cadencia.
 # Uso: run_degraded_v4.sh <START_N> <COUNT>
 START=$1; COUNT=$2
-BUS="http://192.168.1.148:8484/campaign"
+BUS="http://192.0.2.13:8484/campaign"
 WPA="-6.75,-4.75"; WPB="4.25,-4.75"
-IFACE="enx00e04c3609c6"; IPB="192.168.1.149"
+IFACE="enx020000000001"; IPB="192.0.2.14"
 source /opt/ros/foxy/setup.bash 2>/dev/null
 source ~/summit_ws/install/setup.bash 2>/dev/null
 export ROS_DOMAIN_ID=0
@@ -27,7 +27,7 @@ recreate_client() {  # $1=name $2=ip $3=res_topic  — docker run limpio (SIN --
 heal_client() {  # $1=name — recrea si falta, reinicia si BadNamespace
   local CL=$1
   if [ "$(docker ps -q -f name=$CL | wc -l)" -eq 0 ]; then
-    [ "$CL" = "relay_client_A" ] && recreate_client relay_client_A 192.168.1.148 /res_A || recreate_client relay_client_B 192.168.1.149 /res_B
+    [ "$CL" = "relay_client_A" ] && recreate_client relay_client_A 192.0.2.13 /res_A || recreate_client relay_client_B 192.0.2.14 /res_B
   elif docker logs $CL --since 25s 2>&1 | grep -q "BadNamespaceError"; then
     docker restart $CL > /dev/null 2>&1
     for w in $(seq 1 40); do docker logs $CL --since 30s 2>&1 | grep -q "connected to namespaces" && break; sleep 1; done
