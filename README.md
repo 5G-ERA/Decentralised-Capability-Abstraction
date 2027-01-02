@@ -141,9 +141,6 @@ In the campaign's logs and scripts, the local-network addresses of the machines 
 network adapters have been replaced by documentation values (`192.0.2.0/24`, RFC 5737, and locally administered MAC
 addresses), consistently across files.
 
-<details>
-<summary>The earlier campaign: figure, files and related repositories</summary>
-
 ![The earlier boundary-region campaign: two edges serve one corridor from opposite ends, and their modelled signals cross at about 0.58 in the boundary region](docs/figures/scenario.png)
 
 *The earlier boundary-region campaign, not the demonstration of Section V. It ran over a real network, but the signal
@@ -151,6 +148,10 @@ of each edge is a radial model stored in the recorded streams, not a radio measu
 **Left:** two edges serve one corridor from opposite ends. **Right:** their signals along a clean crossing. The edge
 names, the protection floor and the phrase "neither is strictly valid" belong to that campaign's protocol, not to the
 paper. Regenerate it with `python3 experiments/make_scenario_figure.py`.*
+
+<details>
+<summary>Files of the earlier campaign and related repositories</summary>
+
 
 | Path | What it was |
 |---|---|
