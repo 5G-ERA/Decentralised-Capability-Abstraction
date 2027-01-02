@@ -81,8 +81,9 @@ field is set aside. Every other file must be byte-identical. From a fresh clone 
 ```
 
 and took about eight minutes. The S2.10 step was added on 23 December 2026 and checked on its own that day, against
-the frozen code: its two files are identical, which makes 39 committed result files. The whole script was not
-rerun then. The expected total is 39: 35 byte-identical and 4 equal apart from the recorded script hash.
+the frozen code: its two files are identical, which makes 39 committed result files. The whole script, that step
+included, was run again from a fresh clone on 30 December 2026 (Python 3.14.7, Node.js 26.5.0): of the 39 files, 35
+were byte-identical and 4 equal apart from the recorded script hash, in 7 min 7 s.
 
 The comparator accepts any JSON pair whose parsed values agree after every `script_sha256` key is removed,
 including a pair that differs only in formatting. It does not restrict this exception to those four files. It checks
