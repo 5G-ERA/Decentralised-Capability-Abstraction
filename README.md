@@ -10,7 +10,7 @@ The paper cites the archived version of the tag `dca-publication-reproducible` (
 held-out result can be recomputed from the stored records without a model call, network access or credentials, once the
 repository has been cloned (see [Reproducing the results](#reproducing-the-results)).
 
-**Contents:** [The paper](#what-the-paper-is-about) · [The demonstration](#the-demonstration-section-v-and-supplementary-s1-s2-and-s4) · [Where things are](#where-things-are) · [Tags](#the-tags) · [Reproducing the results](#reproducing-the-results) · [AI tools](#use-of-ai-tools) · [Licence](#licence) · [Earlier material](#earlier-material)
+**Contents:** [The paper](#what-the-paper-is-about) · [The demonstration](#the-demonstration-section-v-and-supplementary-s1-s2-and-s4) · [Where things are](#where-things-are) · [Tags](#the-tags) · [Reproducing the results](#reproducing-the-results) · [AI tools](#use-of-ai-tools) · [Licence](#licence) · [Earlier drafts](#material-from-earlier-drafts-not-used-by-the-paper)
 
 ---
 
@@ -52,6 +52,10 @@ verified was 0.126 in the agentic loop and 0.994 under DCA (Table III).
 
 
 ## Where things are:
+
+The paper's code, configuration and records are all in `section_vi_v4/`; the table below identifies the
+relevant paths. The repository root also contains material from earlier drafts, including the `dca/` package (see
+[Material from earlier drafts](#material-from-earlier-drafts-not-used-by-the-paper)).
 
 The paths keep the names of earlier drafts: `section_vi_v4/` is named after a section of an earlier draft, and its
 engine is `edca_core.py`. The frozen code and the records refer to these names, so they stay.
@@ -116,7 +120,7 @@ than decision by decision (Supplementary Section S1.11).
 
 Claude (Anthropic), used through Claude Code, helped write the code and documentation of this repository. Most commits
 name it in a `Co-Authored-By` line, as Claude Opus 5, Claude Opus 5.5 or Claude Fable 5, which is why GitHub lists
-Claude as a contributor. In the earlier boundary-region campaign (see [Earlier material](#earlier-material)), Claude
+Claude as a contributor. In the earlier boundary-region campaign (see [Material from earlier drafts](#material-from-earlier-drafts-not-used-by-the-paper)), Claude
 Fable 5 agents also conducted the runs, following the instructions in `protocol/`.
 
 GPT-6 Astra (OpenAI), used through Codex, reviewed the documentation against the paper and the code, and reviewed the
@@ -133,19 +137,20 @@ Kimi K2.5, the language model in E2, is part of the experiment, not a writing or
   the reports in `docs/`, the documents in `protocol/`, the algorithm floats in `paper/`, the figures and all
   documentation, the Markdown files included.
 
-## Earlier material:
+## Material from earlier drafts (not used by the paper):
 
-Everything below comes from earlier drafts of the manuscript, which framed the work differently. Those drafts described
-a governance layer with an experience-grounded realisation (E-DCA), and they reported a boundary-region campaign
-recorded with a simulated SUMMIT XL over a real network. The current paper does not use any of this material, and the
-code of `section_vi_v4/` imports none of it. It is kept for the record and is not maintained. The documents in
-`protocol/`, the campaign logs and kits in `experiments/`, `ros2_bridge/README.md` and the dated development reports
-under `section_vi_v*/results/` (other than the files named in [Where things are](#where-things-are)) describe those
-earlier stages: their titles, section numbers and claims are not those of
-the current paper.
-In the campaign's logs and scripts, the local-network addresses of the machines and the hardware addresses of their
-network adapters have been replaced by documentation values (`192.0.2.0/24`, RFC 5737, and locally administered MAC
-addresses), consistently across files.
+This section lists code, documents and records kept from earlier drafts of the manuscript, which framed the work
+differently. The current paper does not use this material, `section_vi_v4/` does not import it, and it is kept for the
+record without maintenance.
+
+<details>
+<summary>The earlier drafts: their campaign, its figure, the files and related repositories</summary>
+
+Those drafts described a governance layer and reported a boundary-region campaign recorded with a simulated SUMMIT XL
+over a real network. The documents in `protocol/`, the campaign logs and kits in `experiments/`, `ros2_bridge/README.md`
+and the dated development reports under `section_vi_v*/results/` (other than the files named in
+[Where things are](#where-things-are)) describe those earlier stages: their titles, section numbers and claims are not
+those of the current paper.
 
 ![The earlier boundary-region campaign: two edges serve one corridor from opposite ends, and their modelled signals cross at about 0.58 in the boundary region](docs/figures/scenario.png)
 
@@ -155,17 +160,17 @@ of each edge is a radial model stored in the recorded streams, not a radio measu
 names, the protection floor and the phrase "neither is strictly valid" belong to that campaign's protocol, not to the
 paper. Regenerate it with `python3 experiments/make_scenario_figure.py`.*
 
-<details>
-<summary>Files of the earlier campaign and related repositories</summary>
-
-
 | Path | What it was |
 |---|---|
 | `experiments/`, `protocol/`, `ros2_bridge/` | The boundary-region campaign: recorded streams, protocol and ROS 2 nodes |
 | `dca/`, `tests/`, `pyproject.toml` | The original governance library (Regret–Risk contract) |
 | `section_vi_v2/`, `section_vi_v3/` | Superseded engines |
-| `paper/`, `docs/` | Algorithm floats and reports for earlier drafts |
+| `paper/` and the reports in `docs/` | Algorithm floats and reports for earlier drafts |
 | [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | How to reproduce those earlier studies |
+
+In the campaign's logs and scripts, the local-network addresses of the machines and the hardware addresses of their
+network adapters have been replaced by documentation values (`192.0.2.0/24`, RFC 5737, and locally administered MAC
+addresses), consistently across files.
 
 Related 5G-ERA repositories, used by the earlier campaign:
 
